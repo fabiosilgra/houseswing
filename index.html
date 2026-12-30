@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House Swing | Casa de Swing e Balada Liberal Sofisticada</title>
+<meta name="description" content="House Swing é uma casa de swing e balada liberal exclusiva, discreta e segura. Confira a agenda de festas temáticas, regras de vestimenta, guia para iniciantes e programação completa.">
+<meta name="keywords" content="casa de swing, balada liberal, troca de casais, festa liberal, house swing, clube liberal, festas temáticas, primeira vez casa de swing">
+<meta name="theme-color" content="#080809">
+<meta property="og:title" content="House Swing | Casa de Swing e Balada Liberal">
+<meta property="og:description" content="Elegância, discrição e liberdade em uma experiência noturna exclusiva para casais e solteiros.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
+
+<script>
+const HOUSE_CONFIG = {
+  nome: "HOUSE SWING",
+  logoImg: "",
+  whatsapp: {
+    numero: "5511947485529",
+    mensagem: "Olá! Vim pelo site da House Swing e gostaria de informações sobre a programação e valores."
+  },
+  cidade: "São Paulo, SP",
+  endereco: "Localização discreta com acesso facilitado e valet no local",
+  horarios: "Quarta e Quinta: 21h às 04h | Sexta e Sábado: 22h às 06h",
+  redes: {
+    instagram: "https://instagram.com",
+    x: "https://x.com"
+  },
+  eventos: [
+    {
+      id: "baile-mascaras",
+      dia: "09",
+      mes: "JAN",
+      diaSemana: "Sexta-Feira",
+      titulo: "Noite de Máscaras & Mistério",
+      subtitulo: "O clássico baile liberal em clima de sedução e anonimato",
+      traje: "Esporte fino obrigatório. Máscara veneziana recomendada (disponível na recepção).",
+      horario: "A partir das 22h00",
+      banner: "https://unsplash.com",
+      lamina: [
+        "✨ NOITE DE MÁSCARAS & MISTÉRIO NA HOUSE SWING ✨",
+        "Uma noite inspirada nos tradicionais bailes venezianos, criada para despertar a curiosidade, o mistério e a liberdade entre casais e solteiros selecionados.",
+        "🎭 O que esperar da noite: Pista principal com DJ residente, iluminação intimista, lounge de boas-vindas para integração inicial e ambientes reservados climatizados.",
+        "🥂 Drinks autorais e coquetelaria clássica disponíveis durante toda a madrugada.",
+        "👗 Dress Code: Traje esporte fino obrigatório. Não é permitida a entrada com roupas esportivas, bonés ou chinelos.",
+        "🎟️ Valores e Lista VIP: Para consultar os valores atualizados desta edição e incluir nomes na lista, entre em contato diretamente com nossa recepção oficial pelo WhatsApp."
+      ]
+    },
+    {
+      id: "sabado-velvet",
+      dia: "10",
+      mes: "JAN",
+      diaSemana: "Sábado",
+      titulo: "Velvet Night: Edição Casais",
+      subtitulo: "Elegância, música envolvente e conexões reais",
+      traje: "Social ou esporte fino. Tons escuros e dourados sugeridos.",
+      horario: "A partir das 22h00",
+      banner: "https://unsplash.com",
+      lamina: [
+        "🔥 VELVET NIGHT: EDIÇÃO CASAIS NA HOUSE SWING 🔥",
+        "O sábado mais aguardado da semana reúne casais liberais e mulheres solteiras em uma atmosfera sofisticada, segura e livre de julgamentos.",
+        "🎶 Programação Musical: Deep house, pop sofisticado e hits dançantes que aquecem a pista até o amanhecer.",
+        "🛋️ Estrutura Completa: Camarotes reservados, cabines privativas higienizadas continuamente e bar completo.",
+        "🔒 Discrição Absoluta: Uso estrito de celulares proibidos nas áreas internas para preservar a privacidade de todos os frequentadores.",
+        "🎟️ Valores e Reservas: Entre em contato diretamente com a equipe da House Swing pelo WhatsApp para verificar condições de entrada e disponibilidade de camarotes."
+      ]
+    },
+    {
+      id: "quinta-desejos",
+      dia: "15",
+      mes: "JAN",
+      diaSemana: "Quinta-Feira",
+      titulo: "Quinta das Primeiras Impressões",
+      subtitulo: "Noite especial para casais iniciantes conhecerem a casa",
+      traje: "Esporte fino.",
+      horario: "A partir das 21h00",
+      banner: "https://unsplash.com",
+      lamina: [
+        "🥂 QUINTA DAS PRIMEIRAS IMPRESSÕES — HOUSE SWING 🥂",
+        "Pensada especialmente para casais que desejam conhecer o universo liberal pela primeira vez com tranquilidade, acolhimento e total respeito.",
+        "🧭 Tour Guiado: Nossa equipe apresenta todos os ambientes da casa logo na chegada para que você se sinta à vontade desde o primeiro minuto.",
+        "💬 Clima Descontraído: Música em volume agradável no lounge para facilitar conversas e novas amizades antes da pista esquentar.",
+        "🤝 Regra de Ouro: Na House Swing tudo é permitido com consentimento, mas absolutamente nada é obrigatório.",
+        "🎟️ Valores e Lista: Consulte os valores diretamente com a casa pelo nosso canal oficial de atendimento no WhatsApp."
+      ]
+    },
+    {
+      id: "sexta-gold",
+      dia: "16",
+      mes: "JAN",
+      diaSemana: "Sexta-Feira",
+      titulo: "Gold & Black Celebration",
+      subtitulo: "Festa temática em homenagem à identidade da casa",
+      traje: "Preto ou dourado obrigatório no vestuário.",
+      horario: "A partir das 22h00",
+      banner: "https://unsplash.com",
+      lamina: [
+        "✨ GOLD & BLACK CELEBRATION — HOUSE SWING ✨",
+        "Uma celebração visualmente marcante onde o preto e o dourado ditam o ritmo da noite em um ambiente digno dos melhores clubes privados.",
+        "🍸 Welcome Drink: Recepção especial para casais que chegarem até a meia-noite.",
+        "🔥 Pista & Interação: Performances temáticas discretas e iluminação cênica exclusiva.",
+        "🎟️ Valores e Informações: Fale diretamente com nossa equipe pelo WhatsApp para consultar valores e garantir seu nome na lista."
+      ]
+    }
+  ],
+  artigos: [
+    {
+      categoria: "Guia da Primeira Vez",
+      titulo: "Como funciona uma casa de swing: guia completo para casais iniciantes",
+      resumo: "Entenda o passo a passo desde a chegada na recepção, o tour pelos ambientes, a etiqueta de abordagem e como aproveitar a noite sem pressão.",
+      leitura: "5 min de leitura"
+    },
+    {
+      categoria: "Etiqueta & Vestimenta",
+      titulo: "O que vestir em uma balada liberal: dicas de traje esporte fino e sensualidade",
+      resumo: "Saiba como escolher roupas elegantes que valorizam o estilo do casal e respeitam o código de vestimenta exigido nos clubes liberais.",
+      leitura: "4 min de leitura"
+    },
+    {
+      categoria: "Relacionamento Liberal",
+      titulo: "Regras de ouro e consentimento: por que o respeito torna o meio liberal tão seguro",
+      resumo: "Descubra como funcionam os acordos entre o casal, a importância do diálogo prévio e as normas de privacidade que protegem os frequentadores.",
+      leitura: "6 min de leitura"
+    }
+  ]
+};
+</script>
+
+<style>
+:root{
+  --bg:#080809;
+  --bg-elevated:#101013;
+  --bg-card:#141418;
+  --gold:#D6BA82;
+  --gold-light:#E8D3A7;
+  --gold-dark:#A88B52;
+  --text:#F5F2EB;
+  --muted:#A39E93;
+  --border:rgba(214,186,130,0.22);
+  --border-strong:rgba(214,186,130,0.48);
+  --font-display:"Cinzel",Georgia,serif;
+  --font-body:"Plus Jakarta Sans",system-ui,sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font-body);
+  font-size:16px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;position:relative}
+.gold-text{color:var(--gold)}
+.font-display{font-family:var(--font-display);letter-spacing:0.06em}
+
+.topbar{
+  background:#040405;
+  border-bottom:1px solid rgba(214,186,130,0.14);
+  font-size:12.5px;
+  color:var(--muted);
+  padding:8px 0;
+}
+.topbar-inner{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+.topbar span strong{color:var(--gold);font-weight:600}
+
+header.navbar{
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:rgba(8,8,9,0.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+}
+.nav-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:82px;
+}
+.brand-logo{
+  display:inline-flex;
+  align-items:center;
+  gap:14px;
+}
+.brand-logo svg{width:46px;height:46px;flex:none}
+.brand-logo img{height:52px;width:auto}
+.brand-title{
+  font-family:var(--font-display);
+  font-size:20px;
+  font-weight:600;
+  letter-spacing:0.16em;
+  color:var(--gold);
+}
+.nav-menu{
+  display:none;
+  align-items:center;
+  gap:24px;
+  font-size:13.5px;
+  font-weight:500;
+  letter-spacing:0.04em;
+  text-transform:uppercase;
+}
+.nav-menu a{
+  color:var(--text);
+  position:relative;
+  padding:4px 0;
+  transition:color .25s;
+}
+.nav-menu a:hover{color:var(--gold)}
+.nav-menu a::after{
+  content:"";
+  position:absolute;
+  left:0;bottom:0;width:100%;height:1px;
+  background:var(--gold);
+  transform:scaleX(0);
+  transform-origin:right;
+  transition:transform .3s;
+}
+.nav-menu a:hover::after{transform:scaleX(1);transform-origin:left}
+
+.btn-gold{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:13px 26px;
+  background:linear-gradient(135deg,var(--gold),var(--gold-dark));
+  color:#080809;
+  font-weight:700;
+  font-size:13.5px;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  border-radius:4px;
+  transition:transform .25s,box-shadow .25s,filter .25s;
+}
+.btn-gold:hover{
+  transform:translateY(-2px);
+  box-shadow:0 12px 30px -8px rgba(214,186,130,0.45);
+  filter:brightness(1.06);
+}
+.btn-outline{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:13px 26px;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  font-weight:600;
+  font-size:13.5px;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  border-radius:4px;
+  transition:background .25s,color .25s;
+}
+.btn-outline:hover{
+  background:var(--gold);
+  color:#080809;
+}
+
+.mobile-toggle{
+  display:flex;
+  color:var(--gold);
+  font-size:26px;
+  padding:6px;
+}
+
+.hero{
+  position:relative;
+  min-height:82vh;
+  display:flex;
+  align-items:center;
+  padding:80px 0;
+  background:
+    radial-gradient(circle at 75% 35%, rgba(214,186,130,0.12) 0%, rgba(8,8,9,0.92) 55%),
+    linear-gradient(to right, #080809 38%, rgba(8,8,9,0.65) 100%),
+    url('https://unsplash.com') center/cover no-repeat;
+  border-bottom:1px solid var(--border);
+}
+.hero-content{max-width:650px}
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:18px;
+}
+.eyebrow::before{
+  content:"";
+  width:32px;
+  height:1px;
+  background:var(--gold);
+}
+.hero h1{
+  font-family:var(--font-display);
+  font-size:clamp(34px,5.2vw,58px);
+  font-weight:600;
+  line-height:1.15;
+  color:var(--text);
+  margin-bottom:22px;
+}
+.hero h1 span{color:var(--gold)}
+.hero p{
+  font-size:clamp(16px,1.9vw,18px);
+  color:#D2CEC4;
+  margin-bottom:34px;
+  font-weight:300;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+
+section.sec{padding:92px 0;border-bottom:1px solid rgba(214,186,130,0.12)}
+section.sec-alt{background:var(--bg-elevated)}
+.sec-head{
+  text-align:center;
+  max-width:720px;
+  margin:0 auto 56px;
+}
+.sec-head h2{
+  font-family:var(--font-display);
+  font-size:clamp(26px,3.8vw,38px);
+  color:var(--gold);
+  margin-bottom:14px;
+}
+.sec-head p{color:var(--muted);font-size:16px}
+
+.about-grid{
+  display:grid;
+  gap:44px;
+  align-items:center;
+}
+.about-text h3{
+  font-family:var(--font-display);
+  font-size:24px;
+  color:var(--text);
+  margin-bottom:16px;
+}
+.about-text p{color:#C8C3B8;margin-bottom:18px}
+.pillars{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:18px;
+  margin-top:28px;
+}
+.pillar{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  padding:22px;
+  border-radius:6px;
+}
+.pillar h4{
+  font-family:var(--font-display);
+  color:var(--gold);
+  font-size:16px;
+  margin-bottom:8px;
+}
+.pillar p{font-size:14px;color:var(--muted);margin:0}
+.about-visual{
+  position:relative;
+  border:1px solid var(--border-strong);
+  padding:14px;
+  border-radius:8px;
+  background:var(--bg-card);
+}
+.about-visual img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  border-radius:4px;
+}
+
+.events-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(265px,1fr));
+  gap:24px;
+}
+.event-card{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:8px;
+  overflow:hidden;
+  transition:transform .3s,border-color .3s,box-shadow .3s;
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+}
+.event-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--gold);
+  box-shadow:0 20px 40px -15px rgba(0,0,0,0.8);
+}
+.event-poster{
+  position:relative;
+  aspect-ratio:3/4;
+  overflow:hidden;
+  background:#050506;
+}
+.event-poster img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .5s;
+}
+.event-card:hover .event-poster img{transform:scale(1.04)}
+.event-date-badge{
+  position:absolute;
+  top:14px;
+  left:14px;
+  background:rgba(8,8,9,0.9);
+  border:1px solid var(--gold);
+  padding:8px 12px;
+  text-align:center;
+  border-radius:4px;
+}
+.event-date-badge strong{
+  display:block;
+  font-family:var(--font-display);
+  font-size:20px;
+  line-height:1;
+  color:var(--gold);
+}
+.event-date-badge span{
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:0.1em;
+  color:var(--text);
+}
+.event-info{
+  padding:20px;
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.event-info small{
+  color:var(--gold);
+  text-transform:uppercase;
+  font-size:11.5px;
+  letter-spacing:0.12em;
+  font-weight:600;
+}
+.event-info h3{
+  font-family:var(--font-display);
+  font-size:19px;
+  margin:6px 0 8px;
+  color:var(--text);
+}
+.event-info p{
+  font-size:13.5px;
+  color:var(--muted);
+  margin-bottom:16px;
+}
+.event-cta{
+  font-size:12.5px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:0.1em;
+  color:var(--gold);
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+
+.modal-backdrop{
+  position:fixed;
+  inset:0;
+  z-index:100;
+  background:rgba(4,4,5,0.92);
+  backdrop-filter:blur(8px);
+  display:none;
+  overflow-y:auto;
+  padding:24px 16px;
+}
+.modal-backdrop.open{display:block}
+.modal-box{
+  max-width:1080px;
+  margin:20px auto;
+  background:var(--bg-elevated);
+  border:1px solid var(--border-strong);
+  border-radius:10px;
+  overflow:hidden;
+  position:relative;
+}
+.modal-close{
+  position:absolute;
+  top:16px;
+  right:16px;
+  z-index:10;
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  background:#080809;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  font-size:22px;
+  display:grid;
+  place-items:center;
+}
+.modal-main{
+  display:grid;
+  gap:32px;
+  padding:28px;
+}
+.modal-poster{
+  border:1px solid var(--border);
+  border-radius:6px;
+  overflow:hidden;
+  background:#050506;
+}
+.modal-poster img{
+  width:100%;
+  height:auto;
+  object-fit:contain;
+}
+.modal-sheet h2{
+  font-family:var(--font-display);
+  font-size:clamp(22px,3vw,30px);
+  color:var(--gold);
+  margin:8px 0 14px;
+}
+.sheet-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-bottom:20px;
+  font-size:13px;
+  color:var(--text);
+}
+.sheet-meta span{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  padding:6px 12px;
+  border-radius:4px;
+}
+.lamina-box{
+  background:var(--bg-card);
+  border-left:3px solid var(--gold);
+  padding:20px;
+  border-radius:4px;
+  margin-bottom:24px;
+}
+.lamina-box p{
+  font-size:14.5px;
+  color:#DFDBD2;
+  margin-bottom:12px;
+}
+.lamina-box p:last-child{margin-bottom:0}
+
+.modal-carousel-sec{
+  border-top:1px solid var(--border);
+  padding:24px 28px 32px;
+  background:#0B0B0D;
+}
+.carousel-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:16px;
+}
+.carousel-head h4{
+  font-family:var(--font-display);
+  color:var(--gold);
+  font-size:16px;
+}
+.carousel-controls{display:flex;gap:8px}
+.carousel-btn{
+  width:36px;
+  height:36px;
+  border:1px solid var(--border-strong);
+  color:var(--gold);
+  border-radius:4px;
+  display:grid;
+  place-items:center;
+}
+.carousel-btn:hover{background:var(--gold);color:#080809}
+.carousel-track{
+  display:flex;
+  gap:16px;
+  overflow-x:auto;
+  scroll-behavior:smooth;
+  padding-bottom:8px;
+}
+.carousel-track::-webkit-scrollbar{height:6px}
+.carousel-track::-webkit-scrollbar-thumb{background:var(--gold-dark);border-radius:3px}
+.mini-event{
+  flex:0 0 185px;
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:6px;
+  overflow:hidden;
+  cursor:pointer;
+  transition:border-color .25s;
+}
+.mini-event:hover,.mini-event.active{border-color:var(--gold)}
+.mini-event img{
+  width:100%;
+  aspect-ratio:3/4;
+  object-fit:cover;
+}
+.mini-event div{padding:10px}
+.mini-event small{color:var(--gold);font-size:11px;display:block}
+.mini-event strong{font-size:13px;color:var(--text);display:block;line-height:1.3;margin-top:2px}
+
+.rules-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:22px;
+}
+.rule-card{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  padding:28px;
+  border-radius:8px;
+}
+.rule-card h3{
+  font-family:var(--font-display);
+  color:var(--gold);
+  font-size:18px;
+  margin-bottom:12px;
+}
+.rule-card ul{list-style:none;display:grid;gap:10px}
+.rule-card li{
+  font-size:14.5px;
+  color:#C8C3B8;
+  padding-left:18px;
+  position:relative;
+}
+.rule-card li::before{
+  content:"◆";
+  position:absolute;
+  left:0;
+  color:var(--gold);
+  font-size:10px;
+  top:3px;
+}
+
+.faq-list{
+  max-width:840px;
+  margin:0 auto;
+  display:grid;
+  gap:14px;
+}
+details.faq-item{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:6px;
+  padding:20px 24px;
+}
+details.faq-item[open]{border-color:var(--gold)}
+details.faq-item summary{
+  font-weight:600;
+  font-size:16px;
+  color:var(--text);
+  cursor:pointer;
+  list-style:none;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{
+  content:"+";
+  color:var(--gold);
+  font-size:22px;
+  font-weight:400;
+}
+details.faq-item[open] summary::after{content:"−"}
+details.faq-item p{
+  margin-top:14px;
+  padding-top:14px;
+  border-top:1px solid rgba(214,186,130,0.14);
+  font-size:14.5px;
+  color:#C8C3B8;
+}
+
+.blog-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:24px;
+}
+.blog-card{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:28px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.blog-card span{
+  font-size:11.5px;
+  text-transform:uppercase;
+  letter-spacing:0.12em;
+  color:var(--gold);
+  font-weight:600;
+}
+.blog-card h3{
+  font-family:var(--font-display);
+  font-size:19px;
+  color:var(--text);
+  margin:10px 0 12px;
+  line-height:1.35;
+}
+.blog-card p{font-size:14.5px;color:var(--muted);margin-bottom:20px}
+.blog-foot{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:12.5px;
+  color:var(--gold-light);
+  border-top:1px solid rgba(214,186,130,0.12);
+  padding-top:14px;
+}
+
+.contact-box{
+  background:var(--bg-card);
+  border:1px solid var(--border-strong);
+  border-radius:10px;
+  padding:44px 32px;
+  display:grid;
+  gap:32px;
+  align-items:center;
+}
+.contact-details{display:grid;gap:14px;margin-top:18px;font-size:15px;color:#D2CEC4}
+.contact-details strong{color:var(--gold)}
+
+footer.site-footer{
+  position:relative;
+  background:#050506;
+  border-top:1px solid var(--border);
+  padding:72px 0 32px;
+  overflow:hidden;
+}
+.footer-watermark{
+  position:absolute;
+  left:50%;
+  bottom:38px;
+  transform:translateX(-50%);
+  font-family:var(--font-display);
+  font-size:clamp(54px,13vw,165px);
+  font-weight:700;
+  letter-spacing:0.14em;
+  color:transparent;
+  -webkit-text-stroke:1px rgba(214,186,130,0.08);
+  white-space:nowrap;
+  pointer-events:none;
+  user-select:none;
+}
+.footer-grid{
+  position:relative;
+  z-index:2;
+  display:grid;
+  gap:36px;
+  margin-bottom:56px;
+}
+.footer-about p{
+  font-size:13.5px;
+  color:var(--muted);
+  margin:16px 0 22px;
+  max-width:290px;
+}
+.social-links{display:flex;gap:10px}
+.social-links a{
+  width:36px;
+  height:36px;
+  border:1px solid var(--border-strong);
+  display:grid;
+  place-items:center;
+  color:var(--gold);
+  border-radius:4px;
+  font-size:14px;
+  transition:background .2s,color .2s;
+}
+.social-links a:hover{background:var(--gold);color:#080809}
+.footer-col h4{
+  font-family:var(--font-display);
+  font-size:13.5px;
+  letter-spacing:0.12em;
+  color:var(--gold);
+  margin-bottom:16px;
+  text-transform:uppercase;
+}
+.footer-col ul{list-style:none;display:grid;gap:9px}
+.footer-col a{
+  font-size:13.5px;
+  color:var(--muted);
+  transition:color .2s;
+}
+.footer-col a:hover{color:var(--gold)}
+.footer-bottom{
+  position:relative;
+  z-index:2;
+  border-top:1px solid rgba(214,186,130,0.14);
+  padding-top:22px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:12px;
+  font-size:12.5px;
+  color:var(--muted);
+}
+.footer-bottom strong{color:var(--gold)}
+
+.wa-float{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  z-index:90;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  background:#25D366;
+  color:#fff;
+  display:grid;
+  place-items:center;
+  box-shadow:0 12px 28px rgba(0,0,0,0.65);
+  transition:transform .25s;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px}
+
+@media(min-width:960px){
+  .nav-menu{display:flex}
+  .mobile-toggle{display:none}
+  .about-grid{grid-template-columns:1.15fr 0.85fr}
+  .modal-main{grid-template-columns:0.95fr 1.05fr;padding:36px}
+  .contact-box{grid-template-columns:1.2fr 0.8fr;padding:52px}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr 1fr}
+}
+@media(max-width:959px){
+  .nav-menu.open{
+    display:flex;
+    flex-direction:column;
+    position:absolute;
+    top:82px;
+    left:0;
+    right:0;
+    background:#080809;
+    border-bottom:1px solid var(--border-strong);
+    padding:24px;
+    gap:16px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <span>Atendimento Oficial: <strong id="topPhone"></strong></span>
+    <span>Funcionamento: <strong id="topHours"></strong></span>
+  </div>
+</div>
+
+<header class="navbar">
+  <div class="wrap nav-inner">
+    <a href="#home" class="brand-logo" id="headerLogo" aria-label="House Swing"></a>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#quem-somos">Quem Somos</a>
+      <a href="#eventos">Festas e Agenda</a>
+      <a href="#regras">Regras</a>
+      <a href="#faq">Perguntas e Respostas</a>
+      <a href="#blog">Blog</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div style="display:flex;align-items:center;gap:12px">
+      <a class="btn-gold" data-wa target="_blank" rel="noopener">Lista & Info</a>
+      <button class="mobile-toggle" id="menuBtn" aria-label="Abrir menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-content">
+        <div class="eyebrow">Casa de Swing & Balada Liberal</div>
+        <h1>Elegância, mistério e liberdade na <span>House Swing</span></h1>
+        <p>Um clube liberal sofisticado, discreto e seguro, projetado para casais e solteiros viverem fantasias, conexões reais e noites inesquecíveis em clima de baile de máscaras.</p>
+        <div class="hero-actions">
+          <a href="#eventos" class="btn-gold">Ver Agenda de Festas</a>
+          <a href="#quem-somos" class="btn-outline">Conhecer a Casa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="quem-somos">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Quem Somos</h2>
+        <p>Uma nova referência em entretenimento adulto de alto padrão, unindo arquitetura intimista, coquetelaria autoral e discrição absoluta.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>Uma experiência liberal com alma de baile clássico</h3>
+          <p>A <strong>House Swing</strong> nasceu para elevar o padrão das casas de swing e baladas liberais. Inspirada na atmosfera sedutora dos bailes de máscaras, nossa casa oferece ambientes planejados para que casais liberais, iniciantes e solteiros selecionados explorem seus desejos com conforto e segurança.</p>
+          <p>Do lounge acolhedor para os primeiros drinks à pista com iluminação cênica e cabines privativas higienizadas continuamente, cada detalhe favorece a troca de olhares, o respeito mútuo e a liberdade sem julgamentos.</p>
+
+          <div class="pillars">
+            <div class="pillar">
+              <h4>Discrição Total</h4>
+              <p>Sigilo absoluto sobre a identidade dos frequentadores e proibição rigorosa de fotos nas áreas internas.</p>
+            </div>
+            <div class="pillar">
+              <h4>Consentimento</h4>
+              <p>Ambiente livre de pressões: na House Swing tudo é permitido entre adultos, mas nada é obrigatório.</p>
+            </div>
+            <div class="pillar">
+              <h4>Alta Coquetelaria</h4>
+              <p>Carta de drinks clássicos e autorais preparada por bartenders especializados para aquecer a noite.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <img src="https://unsplash.com" alt="Ambiente sofisticado e lounge da House Swing" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="eventos">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Festas & Agenda</h2>
+        <p>Clique em qualquer flyer abaixo para ampliar o banner e ler a lâmina completa com informações sobre traje, programação e atendimento.</p>
+      </div>
+
+      <div class="events-grid" id="eventsGrid"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="regras">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Regras & Código de Conduta</h2>
+        <p>Nossas normas existem para preservar a elegância do ambiente, o conforto dos casais e a segurança de todos os convidados.</p>
+      </div>
+
+      <div class="rules-grid">
+        <div class="rule-card">
+          <h3>Código de Vestimenta</h3>
+          <ul>
+            <li>Traje esporte fino ou social obrigatório para todos os frequentadores.</li>
+            <li>Proibida a entrada com chinelos, rasteirinhas, bermudas, regatas, moletons ou camisas de time.</li>
+            <li>Não é permitido o uso de bonés, gorros, toucas ou mochilas grandes na pista.</li>
+            <li>Em noites temáticas, consulte a lâmina do evento para detalhes de cores ou máscaras.</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>Respeito e Convivência</h3>
+          <ul>
+            <li>O não é sempre não. Nenhuma abordagem insistente ou toque sem consentimento é tolerado.</li>
+            <li>Proibido o uso de câmeras ou gravação de vídeos em qualquer espaço interno do clube.</li>
+            <li>Entrada estritamente proibida para menores de 18 anos (documento original obrigatório).</li>
+            <li>Nossa equipe de segurança e recepção circula discretamente para auxiliar sempre que necessário.</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>Acesso e Valores</h3>
+          <ul>
+            <li>A casa recebe casais (ele e ela), mulheres solteiras e homens solteiros conforme a programação da noite.</li>
+            <li>Os valores de entrada e condições de lista VIP variam conforme o dia e o evento temático.</li>
+            <li>Para informações sobre valores atualizados, entre em contato diretamente com a casa pelo WhatsApp oficial.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Perguntas e Respostas</h2>
+        <p>Tire suas principais dúvidas antes de visitar a House Swing pela primeira vez.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Nunca fomos a uma casa de swing. Somos obrigados a interagir com outros casais?</summary>
+          <p>De forma alguma. Muitos casais frequentam a House Swing apenas para dançar, beber bons drinks, observar e apimentar a relação a dois. Toda interação acontece apenas se houver vontade e consentimento mútuo.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Como funciona a entrada de solteiros e solteiras?</summary>
+          <p>Mulheres solteiras são bem-vindas em todas as noites da programação. Homens solteiros têm acesso em dias específicos e sob critérios rigorosos de elegância e comportamento. Consulte nossa equipe no WhatsApp antes de vir.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Preciso colocar o nome na lista com antecedência?</summary>
+          <p>Recomendamos enviar os nomes pelo nosso canal oficial de WhatsApp para agilizar o atendimento na recepção e garantir as condições especiais válidas até o horário limite da noite.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Como faço para saber os valores de entrada da festa de hoje?</summary>
+          <p>Para garantir informações sempre corretas de acordo com a temática da noite, os valores são informados diretamente pela nossa equipe de atendimento oficial no WhatsApp.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="blog">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Conteúdo & Guia Liberal</h2>
+        <p>Artigos preparados para orientar casais e solteiros sobre etiqueta, comportamento e cultura liberal.</p>
+      </div>
+
+      <div class="blog-grid" id="blogGrid"></div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="contato">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <span class="eyebrow">Atendimento Discreto</span>
+          <h2 class="font-display" style="font-size:32px;color:var(--gold);margin-bottom:14px">Fale com a House Swing</h2>
+          <p style="color:#C8C3B8">Quer tirar dúvidas sobre a programação da semana, comemorar seu aniversário em camarote reservado ou consultar os valores de entrada? Nossa equipe responde rapidamente.</p>
+          <div class="contact-details">
+            <div><strong>Região:</strong> <span id="contactCity"></span></div>
+            <div><strong>Acesso:</strong> <span id="contactAddress"></span></div>
+            <div><strong>Horários:</strong> <span id="contactHours"></span></div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <a class="btn-gold" data-wa target="_blank" rel="noopener">Chamar no WhatsApp Oficial</a>
+          <a href="#eventos" class="btn-outline">Ver Programação Completa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-watermark" aria-hidden="true">HOUSE SWING</div>
+
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="#home" class="brand-logo" id="footerLogo"></a>
+        <p>Casa de swing e balada liberal sofisticada. Uma experiência discreta, segura e elegante para viver o universo liberal com respeito e liberdade.</p>
+        <div class="social-links" id="footerSocial"></div>
+      </div>
+
+      <div class="footer-col">
+        <h4>A Casa</h4>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#quem-somos">Quem Somos</a></li>
+          <li><a href="#eventos">Festas e Agenda</a></li>
+          <li><a href="#contato">Comemore seu Aniversário</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Guia Primeira Vez</h4>
+        <ul>
+          <li><a href="#faq">Guia para Iniciantes</a></li>
+          <li><a href="#regras">Como se Vestir</a></li>
+          <li><a href="#regras">Regras da Casa</a></li>
+          <li><a href="#regras">Código de Conduta</a></li>
+          <li><a href="#faq">Perguntas Frequentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Conteúdo Liberal</h4>
+        <ul>
+          <li><a href="#blog">Casa de Swing para Casais</a></li>
+          <li><a href="#blog">Balada Liberal</a></li>
+          <li><a href="#blog">Troca de Casais</a></li>
+          <li><a href="#blog">Como Funciona uma Casa de Swing</a></li>
+          <li><a href="#blog">Guia para Mulheres e Homens</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Informações</h4>
+        <ul>
+          <li><a href="#contato">Contato Oficial</a></li>
+          <li><a data-wa target="_blank" rel="noopener">Lista VIP WhatsApp</a></li>
+          <li><a href="#regras">Política de Privacidade</a></li>
+          <li><a href="#regras">Termos de Uso</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Copyright © <span id="yearNow"></span> <strong>HOUSE SWING</strong>. Todos os direitos reservados.</span>
+      <span>Conteúdo destinado a maiores de 18 anos.</span>
+      <span>Desenvolvido por <a href="https://sgrdigital.com.br" target="_blank" rel="noopener"><strong>SGRDigital</strong></a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="eventModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal" aria-label="Fechar janela">×</button>
+
+    <div class="modal-main">
+      <div class="modal-poster">
+        <img id="modalImg" src="" alt="">
+      </div>
+
+      <div class="modal-sheet">
+        <small class="gold-text" id="modalDate" style="text-transform:uppercase;letter-spacing:0.14em;font-weight:700"></small>
+        <h2 id="modalTitle"></h2>
+        <div class="sheet-meta">
+          <span id="modalTime"></span>
+          <span id="modalDress"></span>
+        </div>
+
+        <div class="lamina-box" id="modalLamina"></div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <a class="btn-gold" id="modalWaBtn" target="_blank" rel="noopener">Consultar Valores e Lista no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-carousel-sec">
+      <div class="carousel-head">
+        <h4>Outros Eventos na House Swing</h4>
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevCarousel" aria-label="Anterior">‹</button>
+          <button class="carousel-btn" id="nextCarousel" aria-label="Próximo">›</button>
+        </div>
+      </div>
+      <div class="carousel-track" id="modalCarousel"></div>
+    </div>
+  </div>
+</div>
+
+<a class="wa-float" data-wa target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.33-2 1.38-.53.05-1.03.24-3.46-.72-2.92-1.15-4.77-4.14-4.91-4.33-.14-.2-1.17-1.56-1.17-2.97 0-1.42.74-2.11 1-2.4.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.6.84 2.04.91 2.19.08.14.12.31.03.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.5-.14.15-.29.3-.12.6.17.29.75 1.24 1.6 2 1.1.98 2.03 1.28 2.32 1.43.29.14.46.12.63-.08.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.26.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.18 1.38Z"/></svg>
+</a>
+
+<script>
+(function(){
+  const HS_SVG = `
+    <svg viewBox="0 0 200 200" fill="none" aria-hidden="true">
+      <path d="M100 14L22 58L32 62L100 26L168 62L178 58L100 14Z" fill="#D6BA82"/>
+      <path d="M52 58H68V154H52V58Z" fill="#D6BA82"/>
+      <path d="M132 58H148V154H132V58Z" fill="#D6BA82"/>
+      <path d="M64 98H102V112H64V98Z" fill="#D6BA82"/>
+      <path d="M128 54C118 46 105 42 92 44C74 47 64 60 66 76C68 92 84 99 102 107C119 115 129 122 128 136C127 149 114 157 98 156C83 155 71 147 64 136L58 148C68 160 83 166 100 166C124 166 142 152 142 132C142 113 127 104 108 95C91 87 80 81 80 69C80 58 90 52 103 53C113 54 121 59 126 65L128 54Z" fill="#E8D3A7" stroke="#080809" stroke-width="3"/>
+    </svg>
+  `;
+
+  const logoMarkup = HOUSE_CONFIG.logoImg
+    ? `<img src="${HOUSE_CONFIG.logoImg}" alt="${HOUSE_CONFIG.nome}">`
+    : `${HS_SVG}<span class="brand-title">${HOUSE_CONFIG.nome}</span>`;
+
+  document.getElementById("headerLogo").innerHTML = logoMarkup;
+  document.getElementById("footerLogo").innerHTML = logoMarkup;
+
+  const formatPhone = num => num.replace(/^55(\d{2})(\d{5})(\d{4})$/, "($1) $2-$3");
+  document.getElementById("topPhone").textContent = formatPhone(HOUSE_CONFIG.whatsapp.numero);
+  document.getElementById("topHours").textContent = HOUSE_CONFIG.horarios;
+  document.getElementById("contactCity").textContent = HOUSE_CONFIG.cidade;
+  document.getElementById("contactAddress").textContent = HOUSE_CONFIG.endereco;
+  document.getElementById("contactHours").textContent = HOUSE_CONFIG.horarios;
+  document.getElementById("yearNow").textContent = new Date().getFullYear();
+
+  const defaultWaUrl = `https://wa.me{HOUSE_CONFIG.whatsapp.numero}?text=${encodeURIComponent(HOUSE_CONFIG.whatsapp.mensagem)}`;
+  document.querySelectorAll("[data-wa]").forEach(el => el.href = defaultWaUrl);
+
+  const socialWrap = document.getElementById("footerSocial");
+  if(HOUSE_CONFIG.redes.instagram){
+    socialWrap.innerHTML += `<a href="${HOUSE_CONFIG.redes.instagram}" target="_blank" rel="noopener" aria-label="Instagram">IG</a>`;
+  }
+  if(HOUSE_CONFIG.redes.x){
+    socialWrap.innerHTML += `<a href="${HOUSE_CONFIG.redes.x}" target="_blank" rel="noopener" aria-label="X">X</a>`;
+  }
+
+  const menuBtn = document.getElementById("menuBtn");
+  const navMenu = document.getElementById("navMenu");
+  menuBtn.addEventListener("click", () => navMenu.classList.toggle("open"));
+  navMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => navMenu.classList.remove("open")));
+
+  const eventsGrid = document.getElementById("eventsGrid");
+  HOUSE_CONFIG.eventos.forEach((ev, idx) => {
+    const card = document.createElement("article");
+    card.className = "event-card";
+    card.innerHTML = `
+      <div class="event-poster">
+        <img src="${ev.banner}" alt="Flyer ${ev.titulo} - House Swing" loading="lazy">
+        <div class="event-date-badge">
+          <strong>${ev.dia}</strong>
+          <span>${ev.mes}</span>
+        </div>
+      </div>
+      <div class="event-info">
+        <div>
+          <small>${ev.diaSemana}</small>
+          <h3>${ev.titulo}</h3>
+          <p>${ev.subtitulo}</p>
+        </div>
+        <span class="event-cta">Ver lâmina completa →</span>
+      </div>
+    `;
+    card.addEventListener("click", () => openEventModal(idx));
+    eventsGrid.appendChild(card);
+  });
+
+  const blogGrid = document.getElementById("blogGrid");
+  HOUSE_CONFIG.artigos.forEach(art => {
+    const item = document.createElement("article");
+    item.className = "blog-card";
+    item.innerHTML = `
+      <div>
+        <span>${art.categoria}</span>
+        <h3>${art.titulo}</h3>
+        <p>${art.resumo}</p>
+      </div>
+      <div class="blog-foot">
+        <em>${art.leitura}</em>
+        <a href="#faq" style="font-weight:600">Ler guia →</a>
+      </div>
+    `;
+    blogGrid.appendChild(item);
+  });
+
+  const modal = document.getElementById("eventModal");
+  const carouselTrack = document.getElementById("modalCarousel");
+
+  function openEventModal(index){
+    const ev = HOUSE_CONFIG.eventos[index];
+    document.getElementById("modalImg").src = ev.banner;
+    document.getElementById("modalImg").alt = `Banner ${ev.titulo}`;
+    document.getElementById("modalDate").textContent = `${ev.dia} de ${ev.mes} • ${ev.diaSemana}`;
+    document.getElementById("modalTitle").textContent = ev.titulo;
+    document.getElementById("modalTime").textContent = `🕒 ${ev.horario}`;
+    document.getElementById("modalDress").textContent = `👔 ${ev.traje}`;
+
+    const laminaEl = document.getElementById("modalLamina");
+    laminaEl.innerHTML = ev.lamina.map(paragrafo => `<p>${paragrafo}</p>`).join("");
+
+    const msgEvento = `Olá! Gostaria de consultar os valores e colocar nome na lista para o evento "${ev.titulo}" (${ev.dia}/${ev.mes}) na House Swing.`;
+    document.getElementById("modalWaBtn").href = `https://wa.me{HOUSE_CONFIG.whatsapp.numero}?text=${encodeURIComponent(msgEvento)}`;
+
+    carouselTrack.innerHTML = "";
+    HOUSE_CONFIG.eventos.forEach((other, i) => {
+      const mini = document.createElement("div");
+      mini.className = `mini-event ${i === index ? "active" : ""}`;
+      mini.innerHTML = `
+        <img src="${other.banner}" alt="${other.titulo}">
+        <div>
+          <small>${other.dia}/${other.mes} • ${other.diaSemana}</small>
+          <strong>${other.titulo}</strong>
+        </div>
+      `;
+      mini.addEventListener("click", () => openEventModal(i));
+      carouselTrack.appendChild(mini);
+    });
+
+    modal.classList.add("open");
+    modal.scrollTop = 0;
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeEventModal(){
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  document.getElementById("closeModal").addEventListener("click", closeEventModal);
+  modal.addEventListener("click", e => { if(e.target === modal) closeEventModal(); });
+  document.addEventListener("keydown", e => { if(e.key === "Escape") closeEventModal(); });
+
+  document.getElementById("prevCarousel").addEventListener("click", () => {
+    carouselTrack.scrollBy({ left: -240, behavior: "smooth" });
+  });
+  document.getElementById("nextCarousel").addEventListener("click", () => {
+    carouselTrack.scrollBy({ left: 240, behavior: "smooth" });
+  });
+})();
+</script>
+</body>
+</html>

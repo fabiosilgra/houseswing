@@ -3,12 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>House Swing | Casa de Swing e Balada Liberal Sofisticada</title>
-<meta name="description" content="House Swing é uma casa de swing e balada liberal exclusiva, discreta e segura. Confira a agenda de festas temáticas, regras de vestimenta, guia para iniciantes e programação completa.">
-<meta name="keywords" content="casa de swing, balada liberal, troca de casais, festa liberal, house swing, clube liberal, festas temáticas, primeira vez casa de swing">
+<title>House Swing | Encontros Liberais Privados para Casais e Solteiras</title>
+<meta name="description" content="House Swing é uma residência privada adaptada para encontros liberais exclusivos e quinzenais, restritos a até 10 casais e 5 mulheres solteiras convidados. Elegância, discrição e segurança.">
+<meta name="keywords" content="encontro liberal privado, festa privada casais, house swing, clube privado liberal, baile de máscaras liberal, encontro quinzenal swing">
 <meta name="theme-color" content="#080809">
-<meta property="og:title" content="House Swing | Casa de Swing e Balada Liberal">
-<meta property="og:description" content="Elegância, discrição e liberdade em uma experiência noturna exclusiva para casais e solteiros.">
+<link rel="icon" type="image/png" href="/logo-hs.png">
+<link rel="apple-touch-icon" href="/logo-hs.png">
+<meta property="og:title" content="House Swing | Encontros Privados para Convidados">
+<meta property="og:description" content="Residência privada com 3 quartos, american bar, pole dance e área externa para encontros quinzenais de até 10 casais e 5 solteiras.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 
@@ -19,112 +21,150 @@
 <script>
 const HOUSE_CONFIG = {
   nome: "HOUSE SWING",
-  logoImg: "",
+  logoImg: "/logo-hs.png",
+  avisoRecesso: "✨ Em recesso até 09/01/2027 • Reservas e convites abertos para a temporada 2027 (Limite: 10 casais e 5 solteiras)",
   whatsapp: {
     numero: "5511947485529",
-    mensagem: "Olá! Vim pelo site da House Swing e gostaria de informações sobre a programação e valores."
+    mensagem: "Olá! Vim pelo site da House Swing e gostaria de solicitar convite e informações sobre os encontros privados."
   },
-  cidade: "São Paulo, SP",
-  endereco: "Localização discreta com acesso facilitado e valet no local",
-  horarios: "Quarta e Quinta: 21h às 04h | Sexta e Sábado: 22h às 06h",
+  cidade: "Residência Privada • São Paulo, SP",
+  endereco: "Endereço residencial exclusivo enviado apenas aos convidados confirmados",
+  horarios: "Encontros quinzenais aos sábados e datas especiais • A partir das 22h00",
   redes: {
     instagram: "https://instagram.com",
     x: "https://x.com"
   },
+
+  /* FOTOS DOS AMBIENTES DA CASA (CARROSSEL COM BORDAS DOURADAS) */
+  ambientes: [
+    {
+      titulo: "Ampla Sala & Pole Dance Central",
+      descricao: "Ambiente principal climatizado com iluminação intimista, som ambiente envolvente e palco com pole dance para entreter os convidados.",
+      foto: "https://unsplash.com"
+    },
+    {
+      titulo: "American Bar Exclusivo",
+      descricao: "Balcão integrado à sala com coquetelaria selecionada, drinks autorais e espaço perfeito para quebrar o gelo entre os casais.",
+      foto: "https://unsplash.com"
+    },
+    {
+      titulo: "Suíte & Quartos Privativos (03 Quartos)",
+      descricao: "Três quartos confortáveis, reservados e higienizados continuamente para total privacidade dos casais e solteiras.",
+      foto: "https://unsplash.com"
+    },
+    {
+      titulo: "Área Externa & Lounge ao Ar Livre",
+      descricao: "Espaço externo reservado e discreto para conversar, relaxar entre um drink e outro e aproveitar a noite com tranquilidade.",
+      foto: "https://unsplash.com"
+    }
+  ],
+
+  /* AGENDA QUINZENAL 2027 (Sem valores exibidos) */
   eventos: [
     {
-      id: "baile-mascaras",
-      dia: "09",
-      mes: "JAN",
-      diaSemana: "Sexta-Feira",
-      titulo: "Noite de Máscaras & Mistério",
-      subtitulo: "O clássico baile liberal em clima de sedução e anonimato",
-      traje: "Esporte fino obrigatório. Máscara veneziana recomendada (disponível na recepção).",
-      horario: "A partir das 22h00",
-      banner: "https://unsplash.com",
-      lamina: [
-        "✨ NOITE DE MÁSCARAS & MISTÉRIO NA HOUSE SWING ✨",
-        "Uma noite inspirada nos tradicionais bailes venezianos, criada para despertar a curiosidade, o mistério e a liberdade entre casais e solteiros selecionados.",
-        "🎭 O que esperar da noite: Pista principal com DJ residente, iluminação intimista, lounge de boas-vindas para integração inicial e ambientes reservados climatizados.",
-        "🥂 Drinks autorais e coquetelaria clássica disponíveis durante toda a madrugada.",
-        "👗 Dress Code: Traje esporte fino obrigatório. Não é permitida a entrada com roupas esportivas, bonés ou chinelos.",
-        "🎟️ Valores e Lista VIP: Para consultar os valores atualizados desta edição e incluir nomes na lista, entre em contato diretamente com nossa recepção oficial pelo WhatsApp."
-      ]
-    },
-    {
-      id: "sabado-velvet",
-      dia: "10",
-      mes: "JAN",
-      diaSemana: "Sábado",
-      titulo: "Velvet Night: Edição Casais",
-      subtitulo: "Elegância, música envolvente e conexões reais",
-      traje: "Social ou esporte fino. Tons escuros e dourados sugeridos.",
-      horario: "A partir das 22h00",
-      banner: "https://unsplash.com",
-      lamina: [
-        "🔥 VELVET NIGHT: EDIÇÃO CASAIS NA HOUSE SWING 🔥",
-        "O sábado mais aguardado da semana reúne casais liberais e mulheres solteiras em uma atmosfera sofisticada, segura e livre de julgamentos.",
-        "🎶 Programação Musical: Deep house, pop sofisticado e hits dançantes que aquecem a pista até o amanhecer.",
-        "🛋️ Estrutura Completa: Camarotes reservados, cabines privativas higienizadas continuamente e bar completo.",
-        "🔒 Discrição Absoluta: Uso estrito de celulares proibidos nas áreas internas para preservar a privacidade de todos os frequentadores.",
-        "🎟️ Valores e Reservas: Entre em contato diretamente com a equipe da House Swing pelo WhatsApp para verificar condições de entrada e disponibilidade de camarotes."
-      ]
-    },
-    {
-      id: "quinta-desejos",
-      dia: "15",
-      mes: "JAN",
-      diaSemana: "Quinta-Feira",
-      titulo: "Quinta das Primeiras Impressões",
-      subtitulo: "Noite especial para casais iniciantes conhecerem a casa",
-      traje: "Esporte fino.",
-      horario: "A partir das 21h00",
-      banner: "https://unsplash.com",
-      lamina: [
-        "🥂 QUINTA DAS PRIMEIRAS IMPRESSÕES — HOUSE SWING 🥂",
-        "Pensada especialmente para casais que desejam conhecer o universo liberal pela primeira vez com tranquilidade, acolhimento e total respeito.",
-        "🧭 Tour Guiado: Nossa equipe apresenta todos os ambientes da casa logo na chegada para que você se sinta à vontade desde o primeiro minuto.",
-        "💬 Clima Descontraído: Música em volume agradável no lounge para facilitar conversas e novas amizades antes da pista esquentar.",
-        "🤝 Regra de Ouro: Na House Swing tudo é permitido com consentimento, mas absolutamente nada é obrigatório.",
-        "🎟️ Valores e Lista: Consulte os valores diretamente com a casa pelo nosso canal oficial de atendimento no WhatsApp."
-      ]
-    },
-    {
-      id: "sexta-gold",
+      id: "reabertura-janeiro",
       dia: "16",
       mes: "JAN",
-      diaSemana: "Sexta-Feira",
-      titulo: "Gold & Black Celebration",
-      subtitulo: "Festa temática em homenagem à identidade da casa",
-      traje: "Preto ou dourado obrigatório no vestuário.",
+      ano: "2027",
+      diaSemana: "Sábado",
+      titulo: "Reabertura 2027: Encontro Privado",
+      subtitulo: "Primeiro encontro quinzenal do ano após o recesso da casa",
+      traje: "Esporte fino ou social elegante.",
       horario: "A partir das 22h00",
+      lotacao: "Restrito a 10 casais e 5 solteiras",
       banner: "https://unsplash.com",
       lamina: [
-        "✨ GOLD & BLACK CELEBRATION — HOUSE SWING ✨",
-        "Uma celebração visualmente marcante onde o preto e o dourado ditam o ritmo da noite em um ambiente digno dos melhores clubes privados.",
-        "🍸 Welcome Drink: Recepção especial para casais que chegarem até a meia-noite.",
-        "🔥 Pista & Interação: Performances temáticas discretas e iluminação cênica exclusiva.",
-        "🎟️ Valores e Informações: Fale diretamente com nossa equipe pelo WhatsApp para consultar valores e garantir seu nome na lista."
+        "🥂 REABERTURA DA TEMPORADA 2027 — HOUSE SWING 🥂",
+        "Após nosso recesso até 09/01/2027, abrimos novamente as portas da nossa residência para um encontro íntimo, selecionado e acolhedor.",
+        "🏡 O Espaço: Casa residencial adaptada pelo casal anfitrião com ampla sala, american bar, pole dance para entreter os convidados, 03 quartos privativos e área externa.",
+        "👥 Lotação Exclusiva: Evento fechado apenas para convidados, rigorosamente limitado a 10 casais e 5 mulheres solteiras.",
+        "👗 Dress Code: Esporte fino elegante. Não é permitida a entrada com trajes esportivos ou chinelos.",
+        "🎟️ Convites e Valores: Para solicitar aprovação na lista de convidados e consultar os valores de contribuição desta edição, fale diretamente com o casal anfitrião pelo WhatsApp oficial."
+      ]
+    },
+    {
+      id: "encontro-quinzenal-jan",
+      dia: "30",
+      mes: "JAN",
+      ano: "2027",
+      diaSemana: "Sábado",
+      titulo: "Encontro Quinzenal: Velvet & Pole",
+      subtitulo: "Noite de integração no american bar e apresentações no pole dance",
+      traje: "Social ou esporte fino em tons escuros.",
+      horario: "A partir das 22h00",
+      lotacao: "Restrito a 10 casais e 5 solteiras",
+      banner: "https://unsplash.com",
+      lamina: [
+        "🔥 ENCONTRO QUINZENAL: VELVET & POLE — HOUSE SWING 🔥",
+        "Uma noite pensada para quem prefere o clima acolhedor de uma reunião privada entre amigos liberais em vez de grandes casas noturnas.",
+        "🍸 American Bar & Sala: Drinks preparados na hora e palco central com pole dance liberado para performances espontâneas dos convidados.",
+        "🛏️ Privacidade: 03 quartos climatizados à disposição dos casais e solteiras com total discrição.",
+        "🔒 Acesso Restrito: Apenas 10 casais e 5 mulheres solteiras previamente confirmados.",
+        "🎟️ Convites e Valores: Consulte disponibilidade de vagas e valores diretamente com a casa pelo WhatsApp."
+      ]
+    },
+    {
+      id: "carnaval-mascaras",
+      dia: "09",
+      mes: "FEV",
+      ano: "2027",
+      diaSemana: "Terça de Carnaval",
+      titulo: "Carnaval: Baile de Máscaras Elegante",
+      subtitulo: "O mistério dos bailes venezianos em nosso encontro especial de Carnaval",
+      traje: "Esporte fino ou gala sensual + máscara veneziana.",
+      horario: "A partir das 22h00",
+      lotacao: "Restrito a 10 casais e 5 solteiras",
+      banner: "https://unsplash.com",
+      lamina: [
+        "🎭 CARNAVAL: BAILE DE MÁSCARAS ELEGANTE — HOUSE SWING 🎭",
+        "Fuja da agitação tradicional e viva uma noite de Carnaval sofisticada, sensual e repleta de mistério em nossa residência privada.",
+        "✨ Clima Veneziano: Iluminação dourada, máscaras elegantes, drinks especiais no american bar e música envolvente na sala principal.",
+        "💃 Pole Dance & Integração: Entretenimento na sala e acesso livre aos 03 quartos privativos e área externa.",
+        "👥 Vagas Limitadíssimas: Apenas 10 casais e 5 solteiras convidados.",
+        "🎟️ Convites e Valores: Entre em contato diretamente pelo WhatsApp oficial para reservar sua vaga e consultar os valores."
+      ]
+    },
+    {
+      id: "pos-carnaval-folia",
+      dia: "20",
+      mes: "FEV",
+      ano: "2027",
+      diaSemana: "Sábado",
+      titulo: "Pós-Carnaval: Folia Privada",
+      subtitulo: "A ressaca mais desejada da temporada em clima descontraído e sensual",
+      traje: "Esporte fino com toque festivo ou brilho.",
+      horario: "A partir das 22h00",
+      lotacao: "Restrito a 10 casais e 5 solteiras",
+      banner: "https://unsplash.com",
+      lamina: [
+        "✨ PÓS-CARNAVAL: FOLIA PRIVADA — HOUSE SWING ✨",
+        "Para encerrar o mês de fevereiro em grande estilo, preparamos nossa edição Pós-Carnaval Folia com clima leve, elegante e muito envolvente.",
+        "🍹 Coquetelaria & Área Externa: Drinks refrescantes no american bar, bate-papo na área externa e animação garantida no pole dance da sala.",
+        "🤝 Respeito e Discrição: Proibido o uso de celulares nas áreas de convivência e quartos.",
+        "👥 Lotação Máxima: 10 casais e 5 mulheres solteiras mediante convite.",
+        "🎟️ Convites e Valores: Fale diretamente com o casal anfitrião pelo WhatsApp para consultar valores e confirmar presença."
       ]
     }
   ],
+
+  /* ARTIGOS DO BLOG SEO */
   artigos: [
     {
-      categoria: "Guia da Primeira Vez",
-      titulo: "Como funciona uma casa de swing: guia completo para casais iniciantes",
-      resumo: "Entenda o passo a passo desde a chegada na recepção, o tour pelos ambientes, a etiqueta de abordagem e como aproveitar a noite sem pressão.",
+      categoria: "Encontros Privados",
+      titulo: "Casa aberta ou encontro privado em residência: qual a diferença na experiência liberal?",
+      resumo: "Entenda por que encontros limitados a poucos casais e solteiras em ambiente residencial oferecem mais acolhimento, segurança e conexões genuínas.",
       leitura: "5 min de leitura"
     },
     {
-      categoria: "Etiqueta & Vestimenta",
-      titulo: "O que vestir em uma balada liberal: dicas de traje esporte fino e sensualidade",
-      resumo: "Saiba como escolher roupas elegantes que valorizam o estilo do casal e respeitam o código de vestimenta exigido nos clubes liberais.",
+      categoria: "Etiqueta & Convites",
+      titulo: "Como funciona a aprovação de convites e a etiqueta em reuniões liberais fechadas",
+      resumo: "Saiba como se apresentar aos anfitriões, respeitar o limite de convidados e manter a discrição absoluta em encontros residenciais.",
       leitura: "4 min de leitura"
     },
     {
-      categoria: "Relacionamento Liberal",
-      titulo: "Regras de ouro e consentimento: por que o respeito torna o meio liberal tão seguro",
-      resumo: "Descubra como funcionam os acordos entre o casal, a importância do diálogo prévio e as normas de privacidade que protegem os frequentadores.",
+      categoria: "Guia da Primeira Vez",
+      titulo: "Primeira vez em um encontro liberal privado: dicas para casais e mulheres solteiras",
+      resumo: "Descubra como aproveitar o american bar para conversar sem pressa, entender os sinais de consentimento e curtir a noite no seu próprio ritmo.",
       leitura: "6 min de leitura"
     }
   ]
@@ -141,8 +181,8 @@ const HOUSE_CONFIG = {
   --gold-dark:#A88B52;
   --text:#F5F2EB;
   --muted:#A39E93;
-  --border:rgba(214,186,130,0.22);
-  --border-strong:rgba(214,186,130,0.48);
+  --border:rgba(214,186,130,0.25);
+  --border-strong:rgba(214,186,130,0.55);
   --font-display:"Cinzel",Georgia,serif;
   --font-body:"Plus Jakarta Sans",system-ui,sans-serif;
 }
@@ -166,27 +206,23 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .gold-text{color:var(--gold)}
 .font-display{font-family:var(--font-display);letter-spacing:0.06em}
 
-.topbar{
-  background:#040405;
-  border-bottom:1px solid rgba(214,186,130,0.14);
-  font-size:12.5px;
-  color:var(--muted);
-  padding:8px 0;
+/* FAIXA DE RECESSO E AVISO */
+.recess-banner{
+  background:linear-gradient(90deg,#120F0A,#1F1910,#120F0A);
+  border-bottom:1px solid var(--border-strong);
+  text-align:center;
+  padding:9px 16px;
+  font-size:13px;
+  color:var(--gold-light);
+  letter-spacing:0.03em;
 }
-.topbar-inner{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  align-items:center;
-  gap:8px;
-}
-.topbar span strong{color:var(--gold);font-weight:600}
 
+/* CABEÇALHO */
 header.navbar{
   position:sticky;
   top:0;
   z-index:50;
-  background:rgba(8,8,9,0.92);
+  background:rgba(8,8,9,0.94);
   backdrop-filter:blur(12px);
   border-bottom:1px solid var(--border);
 }
@@ -194,7 +230,7 @@ header.navbar{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  height:82px;
+  height:86px;
 }
 .brand-logo{
   display:inline-flex;
@@ -202,7 +238,7 @@ header.navbar{
   gap:14px;
 }
 .brand-logo svg{width:46px;height:46px;flex:none}
-.brand-logo img{height:52px;width:auto}
+.brand-logo img{height:64px;width:auto;object-fit:contain}
 .brand-title{
   font-family:var(--font-display);
   font-size:20px;
@@ -213,10 +249,10 @@ header.navbar{
 .nav-menu{
   display:none;
   align-items:center;
-  gap:24px;
-  font-size:13.5px;
+  gap:22px;
+  font-size:13px;
   font-weight:500;
-  letter-spacing:0.04em;
+  letter-spacing:0.05em;
   text-transform:uppercase;
 }
 .nav-menu a{
@@ -242,11 +278,11 @@ header.navbar{
   align-items:center;
   justify-content:center;
   gap:10px;
-  padding:13px 26px;
+  padding:13px 24px;
   background:linear-gradient(135deg,var(--gold),var(--gold-dark));
   color:#080809;
   font-weight:700;
-  font-size:13.5px;
+  font-size:13px;
   letter-spacing:0.08em;
   text-transform:uppercase;
   border-radius:4px;
@@ -262,11 +298,11 @@ header.navbar{
   align-items:center;
   justify-content:center;
   gap:10px;
-  padding:13px 26px;
+  padding:13px 24px;
   border:1px solid var(--gold);
   color:var(--gold);
   font-weight:600;
-  font-size:13.5px;
+  font-size:13px;
   letter-spacing:0.08em;
   text-transform:uppercase;
   border-radius:4px;
@@ -284,6 +320,7 @@ header.navbar{
   padding:6px;
 }
 
+/* HERO SECTION */
 .hero{
   position:relative;
   min-height:82vh;
@@ -291,12 +328,12 @@ header.navbar{
   align-items:center;
   padding:80px 0;
   background:
-    radial-gradient(circle at 75% 35%, rgba(214,186,130,0.12) 0%, rgba(8,8,9,0.92) 55%),
-    linear-gradient(to right, #080809 38%, rgba(8,8,9,0.65) 100%),
+    radial-gradient(circle at 75% 35%, rgba(214,186,130,0.14) 0%, rgba(8,8,9,0.93) 55%),
+    linear-gradient(to right, #080809 42%, rgba(8,8,9,0.65) 100%),
     url('https://unsplash.com') center/cover no-repeat;
   border-bottom:1px solid var(--border);
 }
-.hero-content{max-width:650px}
+.hero-content{max-width:680px}
 .eyebrow{
   display:inline-flex;
   align-items:center;
@@ -316,7 +353,7 @@ header.navbar{
 }
 .hero h1{
   font-family:var(--font-display);
-  font-size:clamp(34px,5.2vw,58px);
+  font-size:clamp(32px,5vw,54px);
   font-weight:600;
   line-height:1.15;
   color:var(--text);
@@ -326,17 +363,32 @@ header.navbar{
 .hero p{
   font-size:clamp(16px,1.9vw,18px);
   color:#D2CEC4;
-  margin-bottom:34px;
+  margin-bottom:26px;
   font-weight:300;
+}
+.hero-badges{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:32px;
+}
+.hero-badges span{
+  background:rgba(20,20,24,0.85);
+  border:1px solid var(--border-strong);
+  color:var(--gold-light);
+  font-size:12.5px;
+  padding:6px 14px;
+  border-radius:999px;
 }
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
 
+/* SEÇÕES PADRÃO */
 section.sec{padding:92px 0;border-bottom:1px solid rgba(214,186,130,0.12)}
 section.sec-alt{background:var(--bg-elevated)}
 .sec-head{
   text-align:center;
-  max-width:720px;
-  margin:0 auto 56px;
+  max-width:740px;
+  margin:0 auto 54px;
 }
 .sec-head h2{
   font-family:var(--font-display);
@@ -346,6 +398,7 @@ section.sec-alt{background:var(--bg-elevated)}
 }
 .sec-head p{color:var(--muted);font-size:16px}
 
+/* QUEM SOMOS */
 .about-grid{
   display:grid;
   gap:44px;
@@ -377,20 +430,136 @@ section.sec-alt{background:var(--bg-elevated)}
   margin-bottom:8px;
 }
 .pillar p{font-size:14px;color:var(--muted);margin:0}
-.about-visual{
-  position:relative;
-  border:1px solid var(--border-strong);
-  padding:14px;
-  border-radius:8px;
+.about-specs{
   background:var(--bg-card);
+  border:1px solid var(--border-strong);
+  border-radius:8px;
+  padding:32px;
 }
-.about-visual img{
+.about-specs h4{
+  font-family:var(--font-display);
+  color:var(--gold);
+  font-size:19px;
+  margin-bottom:18px;
+  border-bottom:1px solid var(--border);
+  padding-bottom:12px;
+}
+.spec-list{
+  list-style:none;
+  display:grid;
+  gap:14px;
+}
+.spec-list li{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  font-size:14.5px;
+  color:#DFDBD2;
+}
+.spec-list li strong{color:var(--gold)}
+
+/* CARROSSEL DE FOTOS DA CASA COM BORDAS DOURADAS */
+.house-carousel-wrap{
+  position:relative;
+  max-width:1040px;
+  margin:0 auto;
+}
+.house-stage{
+  position:relative;
+  border:2px solid var(--gold);
+  border-radius:10px;
+  padding:10px;
+  background:linear-gradient(145deg,#171512,#0B0B0D);
+  box-shadow:0 24px 60px -15px rgba(0,0,0,0.85), 0 0 25px rgba(214,186,130,0.12);
+}
+.house-frame{
+  position:relative;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border-radius:6px;
+  border:1px solid rgba(214,186,130,0.35);
+}
+.house-frame img{
   width:100%;
-  height:420px;
+  height:100%;
+  object-fit:cover;
+  transition:opacity .4s ease, transform .6s ease;
+}
+.house-caption{
+  position:absolute;
+  left:0;right:0;bottom:0;
+  background:linear-gradient(to top, rgba(8,8,9,0.95) 15%, rgba(8,8,9,0.65) 75%, transparent 100%);
+  padding:36px 28px 22px;
+}
+.house-caption h3{
+  font-family:var(--font-display);
+  color:var(--gold);
+  font-size:clamp(18px,2.4vw,24px);
+  margin-bottom:6px;
+}
+.house-caption p{
+  color:#E5E0D5;
+  font-size:14.5px;
+  max-width:720px;
+}
+.house-nav-btn{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  z-index:5;
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  background:rgba(8,8,9,0.88);
+  border:1.5px solid var(--gold);
+  color:var(--gold);
+  font-size:22px;
+  display:grid;
+  place-items:center;
+  transition:background .25s,color .25s;
+}
+.house-nav-btn:hover{background:var(--gold);color:#080809}
+.house-nav-btn.prev{left:22px}
+.house-nav-btn.next{right:22px}
+
+.house-thumbs{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-top:18px;
+}
+.house-thumb{
+  border:1.5px solid var(--border);
+  border-radius:6px;
+  padding:4px;
+  background:var(--bg-card);
+  cursor:pointer;
+  transition:border-color .25s,transform .25s;
+  opacity:0.65;
+}
+.house-thumb.active,.house-thumb:hover{
+  border-color:var(--gold);
+  opacity:1;
+  transform:translateY(-2px);
+}
+.house-thumb img{
+  width:100%;
+  aspect-ratio:16/10;
   object-fit:cover;
   border-radius:4px;
 }
+.house-thumb span{
+  display:block;
+  font-size:12px;
+  color:var(--gold-light);
+  text-align:center;
+  padding:6px 4px 2px;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
 
+/* FESTAS / AGENDA QUINZENAL */
 .events-grid{
   display:grid;
   grid-template-columns:repeat(auto-fill,minmax(265px,1fr));
@@ -428,7 +597,7 @@ section.sec-alt{background:var(--bg-elevated)}
   position:absolute;
   top:14px;
   left:14px;
-  background:rgba(8,8,9,0.9);
+  background:rgba(8,8,9,0.92);
   border:1px solid var(--gold);
   padding:8px 12px;
   text-align:center;
@@ -446,6 +615,19 @@ section.sec-alt{background:var(--bg-elevated)}
   text-transform:uppercase;
   letter-spacing:0.1em;
   color:var(--text);
+}
+.event-limit-tag{
+  position:absolute;
+  bottom:12px;
+  left:12px;
+  right:12px;
+  background:rgba(8,8,9,0.88);
+  border:1px solid rgba(214,186,130,0.4);
+  color:var(--gold-light);
+  font-size:11.5px;
+  text-align:center;
+  padding:5px 8px;
+  border-radius:4px;
 }
 .event-info{
   padding:20px;
@@ -483,6 +665,7 @@ section.sec-alt{background:var(--bg-elevated)}
   gap:6px;
 }
 
+/* MODAL DO EVENTO (BANNER À ESQUERDA + LÂMINA À DIREITA + CARROSSEL) */
 .modal-backdrop{
   position:fixed;
   inset:0;
@@ -524,7 +707,7 @@ section.sec-alt{background:var(--bg-elevated)}
   padding:28px;
 }
 .modal-poster{
-  border:1px solid var(--border);
+  border:1px solid var(--gold);
   border-radius:6px;
   overflow:hidden;
   background:#050506;
@@ -543,7 +726,7 @@ section.sec-alt{background:var(--bg-elevated)}
 .sheet-meta{
   display:flex;
   flex-wrap:wrap;
-  gap:12px;
+  gap:10px;
   margin-bottom:20px;
   font-size:13px;
   color:var(--text);
@@ -623,6 +806,7 @@ section.sec-alt{background:var(--bg-elevated)}
 .mini-event small{color:var(--gold);font-size:11px;display:block}
 .mini-event strong{font-size:13px;color:var(--text);display:block;line-height:1.3;margin-top:2px}
 
+/* REGRAS */
 .rules-grid{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
@@ -656,6 +840,7 @@ section.sec-alt{background:var(--bg-elevated)}
   top:3px;
 }
 
+/* FAQ */
 .faq-list{
   max-width:840px;
   margin:0 auto;
@@ -696,6 +881,7 @@ details.faq-item p{
   color:#C8C3B8;
 }
 
+/* BLOG */
 .blog-grid{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
@@ -735,6 +921,7 @@ details.faq-item p{
   padding-top:14px;
 }
 
+/* CONTATO */
 .contact-box{
   background:var(--bg-card);
   border:1px solid var(--border-strong);
@@ -747,6 +934,7 @@ details.faq-item p{
 .contact-details{display:grid;gap:14px;margin-top:18px;font-size:15px;color:#D2CEC4}
 .contact-details strong{color:var(--gold)}
 
+/* RODAPÉ */
 footer.site-footer{
   position:relative;
   background:#050506;
@@ -824,6 +1012,7 @@ footer.site-footer{
 }
 .footer-bottom strong{color:var(--gold)}
 
+/* WHATSAPP FLUTUANTE */
 .wa-float{
   position:fixed;
   right:22px;
@@ -855,7 +1044,7 @@ footer.site-footer{
     display:flex;
     flex-direction:column;
     position:absolute;
-    top:82px;
+    top:86px;
     left:0;
     right:0;
     background:#080809;
@@ -863,17 +1052,13 @@ footer.site-footer{
     padding:24px;
     gap:16px;
   }
+  .house-thumbs{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
 <body>
 
-<div class="topbar">
-  <div class="wrap topbar-inner">
-    <span>Atendimento Oficial: <strong id="topPhone"></strong></span>
-    <span>Funcionamento: <strong id="topHours"></strong></span>
-  </div>
-</div>
+<div class="recess-banner" id="recessBanner"></div>
 
 <header class="navbar">
   <div class="wrap nav-inner">
@@ -882,186 +1067,236 @@ footer.site-footer{
     <nav class="nav-menu" id="navMenu">
       <a href="#home">Home</a>
       <a href="#quem-somos">Quem Somos</a>
-      <a href="#eventos">Festas e Agenda</a>
+      <a href="#ambientes">A Casa</a>
+      <a href="#eventos">Agenda 2027</a>
       <a href="#regras">Regras</a>
-      <a href="#faq">Perguntas e Respostas</a>
+      <a href="#faq">Dúvidas</a>
       <a href="#blog">Blog</a>
       <a href="#contato">Contato</a>
     </nav>
 
     <div style="display:flex;align-items:center;gap:12px">
-      <a class="btn-gold" data-wa target="_blank" rel="noopener">Lista & Info</a>
+      <a class="btn-gold" data-wa target="_blank" rel="noopener">Solicitar Convite</a>
       <button class="mobile-toggle" id="menuBtn" aria-label="Abrir menu">☰</button>
     </div>
   </div>
 </header>
 
 <main>
+  <!-- HERO / HOME -->
   <section class="hero" id="home">
     <div class="wrap">
       <div class="hero-content">
-        <div class="eyebrow">Casa de Swing & Balada Liberal</div>
-        <h1>Elegância, mistério e liberdade na <span>House Swing</span></h1>
-        <p>Um clube liberal sofisticado, discreto e seguro, projetado para casais e solteiros viverem fantasias, conexões reais e noites inesquecíveis em clima de baile de máscaras.</p>
+        <div class="eyebrow">Encontros Privados & Quinzenais</div>
+        <h1>Exclusividade, intimidade e liberdade na <span>House Swing</span></h1>
+        <p>Uma residência privada adaptada pelo casal anfitrião para encontros liberais fechados apenas para convidados. Um ambiente seletivo, elegante e seguro para casais e mulheres solteiras.</p>
+
+        <div class="hero-badges">
+          <span>✦ Limite de 10 Casais</span>
+          <span>✦ Limite de 5 Solteiras</span>
+          <span>✦ Encontros Quinzenais</span>
+          <span>✦ Somente Convidados</span>
+        </div>
+
         <div class="hero-actions">
-          <a href="#eventos" class="btn-gold">Ver Agenda de Festas</a>
-          <a href="#quem-somos" class="btn-outline">Conhecer a Casa</a>
+          <a href="#eventos" class="btn-gold">Agenda 2027</a>
+          <a href="#ambientes" class="btn-outline">Conhecer os Ambientes</a>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- QUEM SOMOS -->
   <section class="sec" id="quem-somos">
     <div class="wrap">
       <div class="sec-head">
         <h2>Quem Somos</h2>
-        <p>Uma nova referência em entretenimento adulto de alto padrão, unindo arquitetura intimista, coquetelaria autoral e discrição absoluta.</p>
+        <p>Não somos uma casa noturna aberta ao público. Somos um clube residencial privado criado para encontros quinzenais íntimos e selecionados.</p>
       </div>
 
       <div class="about-grid">
         <div class="about-text">
-          <h3>Uma experiência liberal com alma de baile clássico</h3>
-          <p>A <strong>House Swing</strong> nasceu para elevar o padrão das casas de swing e baladas liberais. Inspirada na atmosfera sedutora dos bailes de máscaras, nossa casa oferece ambientes planejados para que casais liberais, iniciantes e solteiros selecionados explorem seus desejos com conforto e segurança.</p>
-          <p>Do lounge acolhedor para os primeiros drinks à pista com iluminação cênica e cabines privativas higienizadas continuamente, cada detalhe favorece a troca de olhares, o respeito mútuo e a liberdade sem julgamentos.</p>
+          <h3>O acolhimento de uma residência particular com a elegância de um baile privado</h3>
+          <p>A <strong>House Swing</strong> nasceu do desejo de um casal anfitrião de reunir casais liberais e mulheres solteiras em um ambiente verdadeiramente reservado, longe da impessoalidade e da lotação das casas noturnas convencionais.</p>
+          <p>Nossa casa residencial foi cuidadosamente adaptada para receber com conforto um grupo restrito de convidados a cada quinzena. Aqui, todos se conhecem pelo nome, conversam no american bar, se divertem no pole dance da sala e desfrutam de total privacidade.</p>
 
           <div class="pillars">
             <div class="pillar">
-              <h4>Discrição Total</h4>
-              <p>Sigilo absoluto sobre a identidade dos frequentadores e proibição rigorosa de fotos nas áreas internas.</p>
+              <h4>Acesso Restrito</h4>
+              <p>Encontros fechados apenas para casais e mulheres solteiras previamente aprovados, sem entrada de homens desacompanhados.</p>
             </div>
             <div class="pillar">
-              <h4>Consentimento</h4>
-              <p>Ambiente livre de pressões: na House Swing tudo é permitido entre adultos, mas nada é obrigatório.</p>
+              <h4>Lotação Íntima</h4>
+              <p>Limite rigoroso de 10 casais e 5 solteiras por encontro para garantir conforto, sintonia e zero superlotação.</p>
             </div>
             <div class="pillar">
-              <h4>Alta Coquetelaria</h4>
-              <p>Carta de drinks clássicos e autorais preparada por bartenders especializados para aquecer a noite.</p>
+              <h4>Sigilo Residencial</h4>
+              <p>Endereço revelado somente aos convidados confirmados e proibição total de fotos ou vídeos internos.</p>
             </div>
           </div>
         </div>
 
-        <div class="about-visual">
-          <img src="https://unsplash.com" alt="Ambiente sofisticado e lounge da House Swing" loading="lazy">
+        <div class="about-specs">
+          <h4>Estrutura da Residência</h4>
+          <ul class="spec-list">
+            <li><span>◆</span><div><strong>Ampla Sala de Convivência:</strong> Espaço climatizado com som envolvente e iluminação intimista para integração.</div></li>
+            <li><span>◆</span><div><strong>American Bar Completo:</strong> Balcão exclusivo para drinks, coquetéis e conversas descontraídas.</div></li>
+            <li><span>◆</span><div><strong>Pole Dance na Sala:</strong> Palco central dedicado ao entretenimento e performances dos convidados.</div></li>
+            <li><span>◆</span><div><strong>03 Quartos Privativos:</strong> Ambientes reservados, confortáveis e higienizados continuamente.</div></li>
+            <li><span>◆</span><div><strong>Área Externa Reservada:</strong> Espaço ao ar livre discreto para respirar, fumar e socializar.</div></li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="sec sec-alt" id="eventos">
+  <!-- CARROSSEL DE FOTOS DA CASA COM BORDAS DOURADAS -->
+  <section class="sec sec-alt" id="ambientes">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Festas & Agenda</h2>
-        <p>Clique em qualquer flyer abaixo para ampliar o banner e ler a lâmina completa com informações sobre traje, programação e atendimento.</p>
+        <h2>Conheça a Casa</h2>
+        <p>Navegue pelos ambientes da nossa residência adaptada: sala com pole dance, american bar, três quartos privativos e área externa.</p>
+      </div>
+
+      <div class="house-carousel-wrap">
+        <div class="house-stage">
+          <div class="house-frame">
+            <img id="houseMainImg" src="" alt="">
+            <button class="house-nav-btn prev" id="housePrev" aria-label="Foto anterior">‹</button>
+            <button class="house-nav-btn next" id="houseNext" aria-label="Próxima foto">›</button>
+            <div class="house-caption">
+              <h3 id="houseMainTitle"></h3>
+              <p id="houseMainDesc"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="house-thumbs" id="houseThumbs"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA QUINZENAL 2027 -->
+  <section class="sec" id="eventos">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Agenda Quinzenal 2027</h2>
+        <p>Estamos em recesso até <strong>09/01/2027</strong>. Confira abaixo os próximos encontros confirmados e clique no flyer para ler a lâmina completa.</p>
       </div>
 
       <div class="events-grid" id="eventsGrid"></div>
     </div>
   </section>
 
-  <section class="sec" id="regras">
+  <!-- REGRAS -->
+  <section class="sec sec-alt" id="regras">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Regras & Código de Conduta</h2>
-        <p>Nossas normas existem para preservar a elegância do ambiente, o conforto dos casais e a segurança de todos os convidados.</p>
+        <h2>Regras & Etiqueta da Residência</h2>
+        <p>Por ser uma residência particular fechada apenas para convidados, prezamos pela harmonia, discrição e elegância absoluta.</p>
       </div>
 
       <div class="rules-grid">
         <div class="rule-card">
-          <h3>Código de Vestimenta</h3>
+          <h3>Público e Lotação</h3>
           <ul>
-            <li>Traje esporte fino ou social obrigatório para todos os frequentadores.</li>
-            <li>Proibida a entrada com chinelos, rasteirinhas, bermudas, regatas, moletons ou camisas de time.</li>
-            <li>Não é permitido o uso de bonés, gorros, toucas ou mochilas grandes na pista.</li>
-            <li>Em noites temáticas, consulte a lâmina do evento para detalhes de cores ou máscaras.</li>
+            <li>Encontros exclusivos para casais (ele e ela) e mulheres solteiras convidadas.</li>
+            <li>Não recebemos homens solteiros em nenhuma edição.</li>
+            <li>Limite máximo de 10 casais e 5 mulheres solteiras por encontro quinzenal.</li>
+            <li>A presença depende de convite aprovado antecipadamente pelo casal anfitrião.</li>
           </ul>
         </div>
 
         <div class="rule-card">
-          <h3>Respeito e Convivência</h3>
+          <h3>Conduta e Privacidade</h3>
           <ul>
-            <li>O não é sempre não. Nenhuma abordagem insistente ou toque sem consentimento é tolerado.</li>
-            <li>Proibido o uso de câmeras ou gravação de vídeos em qualquer espaço interno do clube.</li>
-            <li>Entrada estritamente proibida para menores de 18 anos (documento original obrigatório).</li>
-            <li>Nossa equipe de segurança e recepção circula discretamente para auxiliar sempre que necessário.</li>
+            <li>O não é sempre não. Respeito absoluto ao ritmo e aos limites de cada convidado.</li>
+            <li>Uso de celulares e câmeras estritamente proibido nas áreas sociais e nos 03 quartos.</li>
+            <li>O endereço da residência é confidencial e não deve ser compartilhado com terceiros.</li>
+            <li>Entrada permitida somente para maiores de 18 anos.</li>
           </ul>
         </div>
 
         <div class="rule-card">
-          <h3>Acesso e Valores</h3>
+          <h3>Traje e Contribuição</h3>
           <ul>
-            <li>A casa recebe casais (ele e ela), mulheres solteiras e homens solteiros conforme a programação da noite.</li>
-            <li>Os valores de entrada e condições de lista VIP variam conforme o dia e o evento temático.</li>
-            <li>Para informações sobre valores atualizados, entre em contato diretamente com a casa pelo WhatsApp oficial.</li>
+            <li>Traje esporte fino ou social elegante obrigatório (evite roupas esportivas ou chinelos).</li>
+            <li>Os valores de contribuição do encontro e detalhes do american bar são informados diretamente pelo WhatsApp oficial.</li>
+            <li>Em noites temáticas, como o Baile de Máscaras de Carnaval, o uso de máscara é altamente recomendado.</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="sec sec-alt" id="faq">
+  <!-- PERGUNTAS E RESPOSTAS -->
+  <section class="sec" id="faq">
     <div class="wrap">
       <div class="sec-head">
         <h2>Perguntas e Respostas</h2>
-        <p>Tire suas principais dúvidas antes de visitar a House Swing pela primeira vez.</p>
+        <p>Esclareça suas dúvidas sobre como participar dos nossos encontros privados.</p>
       </div>
 
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary>Nunca fomos a uma casa de swing. Somos obrigados a interagir com outros casais?</summary>
-          <p>De forma alguma. Muitos casais frequentam a House Swing apenas para dançar, beber bons drinks, observar e apimentar a relação a dois. Toda interação acontece apenas se houver vontade e consentimento mútuo.</p>
+          <summary>Posso ir sem convite ou decidir na hora?</summary>
+          <p>Não. Como a House Swing funciona em uma residência particular com limite de 10 casais e 5 solteiras, o acesso é exclusivo para convidados previamente confirmados pelo WhatsApp, quando então enviamos a localização exata.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Como funciona a entrada de solteiros e solteiras?</summary>
-          <p>Mulheres solteiras são bem-vindas em todas as noites da programação. Homens solteiros têm acesso em dias específicos e sob critérios rigorosos de elegância e comportamento. Consulte nossa equipe no WhatsApp antes de vir.</p>
+          <summary>Nunca participamos de um encontro liberal. Podemos ir apenas para conhecer e conversar?</summary>
+          <p>Sim! Nossa ampla sala com american bar e área externa foi pensada justamente para que casais e solteiras conversem sem pressa. Toda interação nos 03 quartos acontece apenas se houver vontade e consentimento mútuo.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Preciso colocar o nome na lista com antecedência?</summary>
-          <p>Recomendamos enviar os nomes pelo nosso canal oficial de WhatsApp para agilizar o atendimento na recepção e garantir as condições especiais válidas até o horário limite da noite.</p>
+          <summary>Como funciona o pole dance na sala?</summary>
+          <p>O pole dance fica integrado à sala principal como um elemento de descontração e entretenimento. Convidados e convidadas que desejarem se apresentar ou brincar no palco têm total liberdade durante a noite.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Como faço para saber os valores de entrada da festa de hoje?</summary>
-          <p>Para garantir informações sempre corretas de acordo com a temática da noite, os valores são informados diretamente pela nossa equipe de atendimento oficial no WhatsApp.</p>
+          <summary>Como consultar os valores de contribuição e reservar vaga para os encontros de 2027?</summary>
+          <p>Basta clicar em qualquer botão de WhatsApp do site e conversar diretamente com o casal anfitrião para solicitar seu convite e receber as informações completas da data escolhida.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="blog">
+  <!-- BLOG SEO -->
+  <section class="sec sec-alt" id="blog">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Conteúdo & Guia Liberal</h2>
-        <p>Artigos preparados para orientar casais e solteiros sobre etiqueta, comportamento e cultura liberal.</p>
+        <h2>Conteúdo & Cultura Liberal</h2>
+        <p>Leituras sobre etiqueta em encontros privados, comportamento e dicas para casais e solteiras.</p>
       </div>
 
       <div class="blog-grid" id="blogGrid"></div>
     </div>
   </section>
 
-  <section class="sec sec-alt" id="contato">
+  <!-- CONTATO -->
+  <section class="sec" id="contato">
     <div class="wrap">
       <div class="contact-box">
         <div>
-          <span class="eyebrow">Atendimento Discreto</span>
-          <h2 class="font-display" style="font-size:32px;color:var(--gold);margin-bottom:14px">Fale com a House Swing</h2>
-          <p style="color:#C8C3B8">Quer tirar dúvidas sobre a programação da semana, comemorar seu aniversário em camarote reservado ou consultar os valores de entrada? Nossa equipe responde rapidamente.</p>
+          <span class="eyebrow">Lista de Convidados 2027</span>
+          <h2 class="font-display" style="font-size:32px;color:var(--gold);margin-bottom:14px">Solicite seu Convite</h2>
+          <p style="color:#C8C3B8">Estamos em recesso até 09/01/2027, mas já estamos organizando a lista de convidados para a reabertura em 16/01, 30/01 e o Baile de Máscaras de Carnaval em 09/02. Fale conosco pelo WhatsApp.</p>
           <div class="contact-details">
-            <div><strong>Região:</strong> <span id="contactCity"></span></div>
-            <div><strong>Acesso:</strong> <span id="contactAddress"></span></div>
-            <div><strong>Horários:</strong> <span id="contactHours"></span></div>
+            <div><strong>Formato:</strong> <span id="contactCity"></span></div>
+            <div><strong>Localização:</strong> <span id="contactAddress"></span></div>
+            <div><strong>Calendário:</strong> <span id="contactHours"></span></div>
           </div>
         </div>
         <div style="display:flex;flex-direction:column;gap:14px">
-          <a class="btn-gold" data-wa target="_blank" rel="noopener">Chamar no WhatsApp Oficial</a>
-          <a href="#eventos" class="btn-outline">Ver Programação Completa</a>
+          <a class="btn-gold" data-wa target="_blank" rel="noopener">Falar com os Anfitriões no WhatsApp</a>
+          <a href="#eventos" class="btn-outline">Ver Datas de 2027</a>
         </div>
       </div>
     </div>
   </section>
 </main>
 
+<!-- RODAPÉ -->
 <footer class="site-footer">
   <div class="footer-watermark" aria-hidden="true">HOUSE SWING</div>
 
@@ -1069,61 +1304,59 @@ footer.site-footer{
     <div class="footer-grid">
       <div class="footer-about">
         <a href="#home" class="brand-logo" id="footerLogo"></a>
-        <p>Casa de swing e balada liberal sofisticada. Uma experiência discreta, segura e elegante para viver o universo liberal com respeito e liberdade.</p>
+        <p>Residência privada adaptada para encontros liberais quinzenais. Exclusivo para até 10 casais e 5 mulheres solteiras convidados.</p>
         <div class="social-links" id="footerSocial"></div>
       </div>
 
       <div class="footer-col">
-        <h4>A Casa</h4>
+        <h4>A Residência</h4>
         <ul>
           <li><a href="#home">Início</a></li>
           <li><a href="#quem-somos">Quem Somos</a></li>
-          <li><a href="#eventos">Festas e Agenda</a></li>
-          <li><a href="#contato">Comemore seu Aniversário</a></li>
+          <li><a href="#ambientes">Fotos da Casa</a></li>
+          <li><a href="#eventos">Agenda 2027</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Guia Primeira Vez</h4>
+        <h4>Guia do Convidado</h4>
         <ul>
-          <li><a href="#faq">Guia para Iniciantes</a></li>
-          <li><a href="#regras">Como se Vestir</a></li>
-          <li><a href="#regras">Regras da Casa</a></li>
-          <li><a href="#regras">Código de Conduta</a></li>
+          <li><a href="#regras">Limite de Lotação</a></li>
+          <li><a href="#regras">Traje e Etiqueta</a></li>
+          <li><a href="#regras">Privacidade e Regras</a></li>
           <li><a href="#faq">Perguntas Frequentes</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Conteúdo Liberal</h4>
+        <h4>Encontros Temáticos</h4>
         <ul>
-          <li><a href="#blog">Casa de Swing para Casais</a></li>
-          <li><a href="#blog">Balada Liberal</a></li>
-          <li><a href="#blog">Troca de Casais</a></li>
-          <li><a href="#blog">Como Funciona uma Casa de Swing</a></li>
-          <li><a href="#blog">Guia para Mulheres e Homens</a></li>
+          <li><a href="#eventos">Reabertura 16/01/2027</a></li>
+          <li><a href="#eventos">Encontro Quinzenal 30/01</a></li>
+          <li><a href="#eventos">Carnaval Baile de Máscaras</a></li>
+          <li><a href="#eventos">Pós-Carnaval Folia</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Informações</h4>
+        <h4>Atendimento</h4>
         <ul>
-          <li><a href="#contato">Contato Oficial</a></li>
-          <li><a data-wa target="_blank" rel="noopener">Lista VIP WhatsApp</a></li>
-          <li><a href="#regras">Política de Privacidade</a></li>
-          <li><a href="#regras">Termos de Uso</a></li>
+          <li><a href="#contato">Solicitar Convite</a></li>
+          <li><a data-wa target="_blank" rel="noopener">WhatsApp dos Anfitriões</a></li>
+          <li><a href="#regras">Discrição e Sigilo</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <span>Copyright © <span id="yearNow"></span> <strong>HOUSE SWING</strong>. Todos os direitos reservados.</span>
-      <span>Conteúdo destinado a maiores de 18 anos.</span>
+      <span>Conteúdo destinado a maiores de 18 anos • Projeto demonstrativo.</span>
       <span>Desenvolvido por <a href="https://sgrdigital.com.br" target="_blank" rel="noopener"><strong>SGRDigital</strong></a></span>
     </div>
   </div>
 </footer>
 
+<!-- MODAL DE EVENTO -->
 <div class="modal-backdrop" id="eventModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal-box">
     <button class="modal-close" id="closeModal" aria-label="Fechar janela">×</button>
@@ -1138,20 +1371,21 @@ footer.site-footer{
         <h2 id="modalTitle"></h2>
         <div class="sheet-meta">
           <span id="modalTime"></span>
+          <span id="modalLimit"></span>
           <span id="modalDress"></span>
         </div>
 
         <div class="lamina-box" id="modalLamina"></div>
 
         <div style="display:flex;flex-wrap:wrap;gap:12px">
-          <a class="btn-gold" id="modalWaBtn" target="_blank" rel="noopener">Consultar Valores e Lista no WhatsApp</a>
+          <a class="btn-gold" id="modalWaBtn" target="_blank" rel="noopener">Solicitar Convite e Valores no WhatsApp</a>
         </div>
       </div>
     </div>
 
     <div class="modal-carousel-sec">
       <div class="carousel-head">
-        <h4>Outros Eventos na House Swing</h4>
+        <h4>Próximos Encontros Quinzenais</h4>
         <div class="carousel-controls">
           <button class="carousel-btn" id="prevCarousel" aria-label="Anterior">‹</button>
           <button class="carousel-btn" id="nextCarousel" aria-label="Próximo">›</button>
@@ -1162,6 +1396,7 @@ footer.site-footer{
   </div>
 </div>
 
+<!-- BOTÃO FLUTUANTE WHATSAPP -->
 <a class="wa-float" data-wa target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.33-2 1.38-.53.05-1.03.24-3.46-.72-2.92-1.15-4.77-4.14-4.91-4.33-.14-.2-1.17-1.56-1.17-2.97 0-1.42.74-2.11 1-2.4.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.6.84 2.04.91 2.19.08.14.12.31.03.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.5-.14.15-.29.3-.12.6.17.29.75 1.24 1.6 2 1.1.98 2.03 1.28 2.32 1.43.29.14.46.12.63-.08.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.26.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.18 1.38Z"/></svg>
 </a>
@@ -1170,142 +1405,4 @@ footer.site-footer{
 (function(){
   const HS_SVG = `
     <svg viewBox="0 0 200 200" fill="none" aria-hidden="true">
-      <path d="M100 14L22 58L32 62L100 26L168 62L178 58L100 14Z" fill="#D6BA82"/>
-      <path d="M52 58H68V154H52V58Z" fill="#D6BA82"/>
-      <path d="M132 58H148V154H132V58Z" fill="#D6BA82"/>
-      <path d="M64 98H102V112H64V98Z" fill="#D6BA82"/>
-      <path d="M128 54C118 46 105 42 92 44C74 47 64 60 66 76C68 92 84 99 102 107C119 115 129 122 128 136C127 149 114 157 98 156C83 155 71 147 64 136L58 148C68 160 83 166 100 166C124 166 142 152 142 132C142 113 127 104 108 95C91 87 80 81 80 69C80 58 90 52 103 53C113 54 121 59 126 65L128 54Z" fill="#E8D3A7" stroke="#080809" stroke-width="3"/>
-    </svg>
-  `;
-
-  const logoMarkup = HOUSE_CONFIG.logoImg
-    ? `<img src="${HOUSE_CONFIG.logoImg}" alt="${HOUSE_CONFIG.nome}">`
-    : `${HS_SVG}<span class="brand-title">${HOUSE_CONFIG.nome}</span>`;
-
-  document.getElementById("headerLogo").innerHTML = logoMarkup;
-  document.getElementById("footerLogo").innerHTML = logoMarkup;
-
-  const formatPhone = num => num.replace(/^55(\d{2})(\d{5})(\d{4})$/, "($1) $2-$3");
-  document.getElementById("topPhone").textContent = formatPhone(HOUSE_CONFIG.whatsapp.numero);
-  document.getElementById("topHours").textContent = HOUSE_CONFIG.horarios;
-  document.getElementById("contactCity").textContent = HOUSE_CONFIG.cidade;
-  document.getElementById("contactAddress").textContent = HOUSE_CONFIG.endereco;
-  document.getElementById("contactHours").textContent = HOUSE_CONFIG.horarios;
-  document.getElementById("yearNow").textContent = new Date().getFullYear();
-
-  const defaultWaUrl = `https://wa.me{HOUSE_CONFIG.whatsapp.numero}?text=${encodeURIComponent(HOUSE_CONFIG.whatsapp.mensagem)}`;
-  document.querySelectorAll("[data-wa]").forEach(el => el.href = defaultWaUrl);
-
-  const socialWrap = document.getElementById("footerSocial");
-  if(HOUSE_CONFIG.redes.instagram){
-    socialWrap.innerHTML += `<a href="${HOUSE_CONFIG.redes.instagram}" target="_blank" rel="noopener" aria-label="Instagram">IG</a>`;
-  }
-  if(HOUSE_CONFIG.redes.x){
-    socialWrap.innerHTML += `<a href="${HOUSE_CONFIG.redes.x}" target="_blank" rel="noopener" aria-label="X">X</a>`;
-  }
-
-  const menuBtn = document.getElementById("menuBtn");
-  const navMenu = document.getElementById("navMenu");
-  menuBtn.addEventListener("click", () => navMenu.classList.toggle("open"));
-  navMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => navMenu.classList.remove("open")));
-
-  const eventsGrid = document.getElementById("eventsGrid");
-  HOUSE_CONFIG.eventos.forEach((ev, idx) => {
-    const card = document.createElement("article");
-    card.className = "event-card";
-    card.innerHTML = `
-      <div class="event-poster">
-        <img src="${ev.banner}" alt="Flyer ${ev.titulo} - House Swing" loading="lazy">
-        <div class="event-date-badge">
-          <strong>${ev.dia}</strong>
-          <span>${ev.mes}</span>
-        </div>
-      </div>
-      <div class="event-info">
-        <div>
-          <small>${ev.diaSemana}</small>
-          <h3>${ev.titulo}</h3>
-          <p>${ev.subtitulo}</p>
-        </div>
-        <span class="event-cta">Ver lâmina completa →</span>
-      </div>
-    `;
-    card.addEventListener("click", () => openEventModal(idx));
-    eventsGrid.appendChild(card);
-  });
-
-  const blogGrid = document.getElementById("blogGrid");
-  HOUSE_CONFIG.artigos.forEach(art => {
-    const item = document.createElement("article");
-    item.className = "blog-card";
-    item.innerHTML = `
-      <div>
-        <span>${art.categoria}</span>
-        <h3>${art.titulo}</h3>
-        <p>${art.resumo}</p>
-      </div>
-      <div class="blog-foot">
-        <em>${art.leitura}</em>
-        <a href="#faq" style="font-weight:600">Ler guia →</a>
-      </div>
-    `;
-    blogGrid.appendChild(item);
-  });
-
-  const modal = document.getElementById("eventModal");
-  const carouselTrack = document.getElementById("modalCarousel");
-
-  function openEventModal(index){
-    const ev = HOUSE_CONFIG.eventos[index];
-    document.getElementById("modalImg").src = ev.banner;
-    document.getElementById("modalImg").alt = `Banner ${ev.titulo}`;
-    document.getElementById("modalDate").textContent = `${ev.dia} de ${ev.mes} • ${ev.diaSemana}`;
-    document.getElementById("modalTitle").textContent = ev.titulo;
-    document.getElementById("modalTime").textContent = `🕒 ${ev.horario}`;
-    document.getElementById("modalDress").textContent = `👔 ${ev.traje}`;
-
-    const laminaEl = document.getElementById("modalLamina");
-    laminaEl.innerHTML = ev.lamina.map(paragrafo => `<p>${paragrafo}</p>`).join("");
-
-    const msgEvento = `Olá! Gostaria de consultar os valores e colocar nome na lista para o evento "${ev.titulo}" (${ev.dia}/${ev.mes}) na House Swing.`;
-    document.getElementById("modalWaBtn").href = `https://wa.me{HOUSE_CONFIG.whatsapp.numero}?text=${encodeURIComponent(msgEvento)}`;
-
-    carouselTrack.innerHTML = "";
-    HOUSE_CONFIG.eventos.forEach((other, i) => {
-      const mini = document.createElement("div");
-      mini.className = `mini-event ${i === index ? "active" : ""}`;
-      mini.innerHTML = `
-        <img src="${other.banner}" alt="${other.titulo}">
-        <div>
-          <small>${other.dia}/${other.mes} • ${other.diaSemana}</small>
-          <strong>${other.titulo}</strong>
-        </div>
-      `;
-      mini.addEventListener("click", () => openEventModal(i));
-      carouselTrack.appendChild(mini);
-    });
-
-    modal.classList.add("open");
-    modal.scrollTop = 0;
-    document.body.style.overflow = "hidden";
-  }
-
-  function closeEventModal(){
-    modal.classList.remove("open");
-    document.body.style.overflow = "";
-  }
-
-  document.getElementById("closeModal").addEventListener("click", closeEventModal);
-  modal.addEventListener("click", e => { if(e.target === modal) closeEventModal(); });
-  document.addEventListener("keydown", e => { if(e.key === "Escape") closeEventModal(); });
-
-  document.getElementById("prevCarousel").addEventListener("click", () => {
-    carouselTrack.scrollBy({ left: -240, behavior: "smooth" });
-  });
-  document.getElementById("nextCarousel").addEventListener("click", () => {
-    carouselTrack.scrollBy({ left: 240, behavior: "smooth" });
-  });
-})();
-</script>
-</body>
-</html>
+      <path d="M100 14L22 

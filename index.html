@@ -5,1079 +5,150 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>House Swing | Encontros Liberais Privados no Tatuapé - ZL</title>
 <meta name="description" content="House Swing é uma residência privada no Tatuapé - ZL adaptada para encontros liberais exclusivos e quinzenais, restritos a até 10 casais e 5 mulheres solteiras convidados.">
-<meta name="keywords" content="encontro liberal privado, festa privada casais, house swing, tatuape zl, baile de máscaras liberal, encontro quinzenal swing">
 <meta name="theme-color" content="#080809">
 <link rel="icon" type="image/png" href="/logo-hs.png">
-<link rel="apple-touch-icon" href="/logo-hs.png">
-<meta property="og:title" content="House Swing | Encontros Privados para Convidados">
-<meta property="og:description" content="Residência privada no Tatuapé - ZL com 3 quartos, american bar, pole dance e área externa para encontros quinzenais de até 10 casais e 5 solteiras.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pt_BR">
-
 <link rel="preconnect" href="https://googleapis.com">
 <link rel="preconnect" href="https://gstatic.com" crossorigin>
 <link href="https://googleapis.com" rel="stylesheet">
-
-<script>
-const HOUSE_CONFIG = {
-  nome: "HOUSE SWING",
-  logoImg: "/logo-hs.png",
-  avisoRecesso: "✨ Em recesso até 09/01/2027 • Reservas e convites abertos para a temporada 2027 (Limite: 10 casais e 5 solteiras)",
-  whatsapp: {
-    numero: "551186558346",
-    mensagem: "Olá! Vim pelo site da House Swing e gostaria de solicitar convite e informações sobre os encontros privados."
-  },
-  cidade: "Residência Privada • Limite de 10 casais e 5 solteiras",
-  endereco: "Tatuapé - ZL, São Paulo - SP (endereço exato enviado após confirmação)",
-  horarios: "Encontros quinzenais aos sábados e datas especiais • A partir das 22h00",
-  redes: {
-    instagram: "https://instagram.com",
-    x: "https://x.com"
-  },
-
-  ambientes: [
-    {
-      titulo: "Ampla Sala de Convivência (Ambiente 01)",
-      descricao: "Sala principal climatizada com iluminação intimista, som ambiente envolvente e espaço ideal para integração.",
-      foto: "/sala 01.jpg"
-    },
-    {
-      titulo: "Sala de Estar & Pole Dance (Ambiente 02)",
-      descricao: "Segundo ambiente integrado da sala com palco e pole dance central para entreter os convidados.",
-      foto: "/sala 02.jpg"
-    },
-    {
-      titulo: "Cozinha & American Bar",
-      descricao: "Balcão exclusivo integrado à área social para drinks, coquetéis e conversas descontraídas.",
-      foto: "/cozinha - bar.jpg"
-    },
-    {
-      titulo: "Suíte Master (Quarto 01)",
-      descricao: "Primeiro quarto privativo amplo, climatizado e preparado com total conforto e discrição.",
-      foto: "/quarto 01.jpg"
-    },
-    {
-      titulo: "Quarto Privativo 02",
-      descricao: "Segundo ambiente íntimo reservado para casais e solteiras com higienização contínua.",
-      foto: "/quarto 02.jpg"
-    },
-    {
-      titulo: "Quarto Privativo 03",
-      descricao: "Terceiro quarto reservado e silencioso, garantindo total privacidade durante os encontros.",
-      foto: "/quarto 03.jpg"
-    },
-    {
-      titulo: "Banheiro & Hidromassagem",
-      descricao: "Toalete completo com banheira de hidromassagem e acabamentos sofisticados à disposição dos convidados.",
-      foto: "/banheiro-hidro.jpg"
-    },
-    {
-      titulo: "Área de Lazer Externa",
-      descricao: "Espaço externo reservado e discreto para relaxar entre um drink e outro.",
-      foto: "/área lazer.jpg"
-    },
-    {
-      titulo: "Área Gourmet & Churrasqueira",
-      descricao: "Ambiente coberto na área externa para socializar com conforto e privacidade.",
-      foto: "/área churrasqueira.jpg"
-    },
-    {
-      titulo: "Garagem Privativa",
-      descricao: "Acesso discreto e seguro dentro da residência para total sigilo dos veículos dos convidados.",
-      foto: "/garagem.png"
-    }
-  ],
-
-  eventos: [
-    {
-      id: "reabertura-janeiro",
-      dia: "16",
-      mes: "JAN",
-      ano: "2027",
-      diaSemana: "Sábado",
-      titulo: "Reabertura 2027: Encontro Privado",
-      subtitulo: "Primeiro encontro quinzenal do ano após o recesso da casa",
-      traje: "Esporte fino ou social elegante.",
-      horario: "A partir das 22h00",
-      lotacao: "Restrito a 10 casais e 5 solteiras",
-      banner: "/flyer-16jan.jpg",
-      lamina: [
-        "🥂 REABERTURA DA TEMPORADA 2027 — HOUSE SWING 🥂",
-        "Após nosso recesso até 09/01/2027, abrimos novamente as portas da nossa residência no Tatuapé - ZL para um encontro íntimo, selecionado e acolhedor.",
-        "🏡 O Espaço: Casa residencial adaptada pelo casal anfitrião com ampla sala, american bar, pole dance para entreter os convidados, 03 quartos privativos e área externa.",
-        "👥 Lotação Exclusiva: Evento fechado apenas para convidados, rigorosamente limitado a 10 casais e 5 mulheres solteiras.",
-        "👗 Dress Code: Esporte fino elegante. Não é permitida a entrada com trajes esportivos ou chinelos.",
-        "🎟️ Convites e Lista: Fale diretamente com o casal anfitrião pelo WhatsApp oficial para confirmar sua presença."
-      ]
-    },
-    {
-      id: "encontro-quinzenal-jan",
-      dia: "30",
-      mes: "JAN",
-      ano: "2027",
-      diaSemana: "Sábado",
-      titulo: "Encontro Quinzenal: Velvet & Pole",
-      subtitulo: "Noite de integração no american bar e apresentações no pole dance",
-      traje: "Social ou esporte fino em tons escuros.",
-      horario: "A partir das 22h00",
-      lotacao: "Restrito a 10 casais e 5 solteiras",
-      banner: "/flyer-30jan.jpg",
-      lamina: [
-        "🔥 ENCONTRO QUINZENAL: VELVET & POLE — HOUSE SWING 🔥",
-        "Uma noite pensada para quem prefere o clima acolhedor de uma reunião privada entre amigos liberais em vez de grandes casas noturnas.",
-        "🍸 American Bar & Sala: Drinks preparados na hora e palco central com pole dance liberado para performances espontâneas dos convidados.",
-        "🛏️ Privacidade: 03 quartos climatizados à disposição dos casais e solteiras com total discrição.",
-        "🔒 Acesso Restrito: Apenas 10 casais e 5 mulheres solteiras previamente confirmados.",
-        "🎟️ Convites e Lista: Consulte disponibilidade de vagas diretamente com a casa pelo WhatsApp."
-      ]
-    },
-    {
-      id: "carnaval-mascaras",
-      dia: "09",
-      mes: "FEV",
-      ano: "2027",
-      diaSemana: "Terça de Carnaval",
-      titulo: "Carnaval: Baile de Máscaras Elegante",
-      subtitulo: "O mistério dos bailes venezianos em nosso encontro especial de Carnaval",
-      traje: "Esporte fino ou gala sensual + máscara veneziana.",
-      horario: "A partir das 22h00",
-      lotacao: "Restrito a 10 casais e 5 solteiras",
-      banner: "/flyer-09fev.jpg",
-      lamina: [
-        "🎭 CARNAVAL: BAILE DE MÁSCARAS ELEGANTE — HOUSE SWING 🎭",
-        "Fuja da agitação tradicional e viva uma noite de Carnaval sofisticada, sensual e repleta de mistério em nossa residência privada no Tatuapé - ZL.",
-        "✨ Clima Veneziano: Iluminação dourada, máscaras elegantes, drinks especiais no american bar e música envolvente na sala principal.",
-        "💃 Pole Dance & Integração: Entretenimento na sala e acesso livre aos 03 quartos privativos e área externa.",
-        "👥 Vagas Limitadíssimas: Apenas 10 casais e 5 solteiras convidados.",
-        "🎟️ Convites e Lista: Entre em contato diretamente pelo WhatsApp oficial para reservar sua vaga."
-      ]
-    },
-    {
-      id: "pos-carnaval-folia",
-      dia: "20",
-      mes: "FEV",
-      ano: "2027",
-      diaSemana: "Sábado",
-      titulo: "Pós-Carnaval: Folia Privada",
-      subtitulo: "A ressaca mais desejada da temporada em clima descontraído e sensual",
-      traje: "Esporte fino com toque festivo ou brilho.",
-      horario: "A partir das 22h00",
-      lotacao: "Restrito a 10 casais e 5 solteiras",
-      banner: "/flyer-20fev.jpg",
-      lamina: [
-        "✨ PÓS-CARNAVAL: FOLIA PRIVADA — HOUSE SWING ✨",
-        "Para encerrar o mês de fevereiro em grande estilo, preparamos nossa edição Pós-Carnaval Folia com clima leve, elegante e muito envolvente.",
-        "🍹 Coquetelaria & Área Externa: Drinks refrescantes no american bar, bate-papo na área externa e animação garantida no pole dance da sala.",
-        "🤝 Respeito e Discrição: Proibido o uso de celulares nas áreas de convivência e quartos.",
-        "👥 Lotação Máxima: 10 casais e 5 mulheres solteiras mediante convite.",
-        "🎟️ Convites e Lista: Fale diretamente com o casal anfitrião pelo WhatsApp para confirmar presença."
-      ]
-    }
-  ],
-
-  artigos: [
-    {
-      categoria: "Encontros Privados",
-      titulo: "Casa aberta ou encontro privado em residência: qual a diferença na experiência liberal?",
-      resumo: "Entenda por que encontros limitados a poucos casais e solteiras em ambiente residencial oferecem mais acolhimento, segurança e conexões genuínas.",
-      leitura: "5 min de leitura"
-    },
-    {
-      categoria: "Etiqueta & Convites",
-      titulo: "Como funciona a aprovação de convites e a etiqueta em reuniões liberais fechadas",
-      resumo: "Saiba como se apresentar aos anfitriões, respeitar o limite de convidados e manter a discrição absoluta em encontros residenciais.",
-      leitura: "4 min de leitura"
-    },
-    {
-      categoria: "Guia da Primeira Vez",
-      titulo: "Primeira vez em um encontro liberal privado: dicas para casais e mulheres solteiras",
-      resumo: "Descubra como aproveitar o american bar para conversar sem pressa, entender os sinais de consentimento e curtir a noite no seu próprio ritmo.",
-      leitura: "6 min de leitura"
-    }
-  ]
-};
-</script>
-
 <style>
-:root{
-  --bg:#080809;
-  --bg-elevated:#101013;
-  --bg-card:#141418;
-  --gold:#D6BA82;
-  --gold-light:#E8D3A7;
-  --gold-dark:#A88B52;
-  --text:#F5F2EB;
-  --muted:#A39E93;
-  --border:rgba(214,186,130,0.25);
-  --border-strong:rgba(214,186,130,0.55);
-  --font-display:"Cinzel",Georgia,serif;
-  --font-body:"Plus Jakarta Sans",system-ui,sans-serif;
-}
-
+:root{--bg:#080809;--bg-elev:#101013;--card:#141418;--gold:#D6BA82;--gold-l:#E8D3A7;--gold-d:#A88B52;--txt:#F5F2EB;--muted:#A39E93;--bdr:rgba(214,186,130,.25);--bdr-s:rgba(214,186,130,.55)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-  background:var(--bg);
-  color:var(--text);
-  font-family:var(--font-body);
-  font-size:16px;
-  line-height:1.7;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-}
+body{background:var(--bg);color:var(--txt);font-family:"Plus Jakarta Sans",sans-serif;font-size:16px;line-height:1.65;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 button{font-family:inherit;cursor:pointer;border:none;background:none}
-
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px;position:relative}
-.gold-text{color:var(--gold)}
-.font-display{font-family:var(--font-display);letter-spacing:0.06em}
-
-.recess-banner{
-  background:linear-gradient(90deg,#120F0A,#1F1910,#120F0A);
-  border-bottom:1px solid var(--border-strong);
-  text-align:center;
-  padding:9px 16px;
-  font-size:13px;
-  color:var(--gold-light);
-  letter-spacing:0.03em;
-}
-
-header.navbar{
-  position:sticky;
-  top:0;
-  z-index:50;
-  background:rgba(8,8,9,0.94);
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--border);
-}
-.nav-inner{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  height:86px;
-}
-.brand-logo{
-  display:inline-flex;
-  align-items:center;
-  gap:14px;
-}
-.brand-logo svg{width:46px;height:46px;flex:none}
-.brand-logo img{height:64px;width:auto;object-fit:contain}
-.brand-title{
-  font-family:var(--font-display);
-  font-size:20px;
-  font-weight:600;
-  letter-spacing:0.16em;
-  color:var(--gold);
-}
-.nav-menu{
-  display:none;
-  align-items:center;
-  gap:22px;
-  font-size:13px;
-  font-weight:500;
-  letter-spacing:0.05em;
-  text-transform:uppercase;
-}
-.nav-menu a{
-  color:var(--text);
-  position:relative;
-  padding:4px 0;
-  transition:color .25s;
-}
-.nav-menu a:hover{color:var(--gold)}
-.nav-menu a::after{
-  content:"";
-  position:absolute;
-  left:0;bottom:0;width:100%;height:1px;
-  background:var(--gold);
-  transform:scaleX(0);
-  transform-origin:right;
-  transition:transform .3s;
-}
-.nav-menu a:hover::after{transform:scaleX(1);transform-origin:left}
-
-.btn-gold{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  padding:13px 24px;
-  background:linear-gradient(135deg,var(--gold),var(--gold-dark));
-  color:#080809;
-  font-weight:700;
-  font-size:13px;
-  letter-spacing:0.08em;
-  text-transform:uppercase;
-  border-radius:4px;
-  transition:transform .25s,box-shadow .25s,filter .25s;
-}
-.btn-gold:hover{
-  transform:translateY(-2px);
-  box-shadow:0 12px 30px -8px rgba(214,186,130,0.45);
-  filter:brightness(1.06);
-}
-.btn-outline{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  padding:13px 24px;
-  border:1px solid var(--gold);
-  color:var(--gold);
-  font-weight:600;
-  font-size:13px;
-  letter-spacing:0.08em;
-  text-transform:uppercase;
-  border-radius:4px;
-  transition:background .25s,color .25s;
-}
-.btn-outline:hover{
-  background:var(--gold);
-  color:#080809;
-}
-
-.mobile-toggle{
-  display:flex;
-  color:var(--gold);
-  font-size:26px;
-  padding:6px;
-}
-
-.hero{
-  position:relative;
-  min-height:82vh;
-  display:flex;
-  align-items:center;
-  padding:80px 0;
-  background:
-    radial-gradient(circle at 75% 35%, rgba(214,186,130,0.16) 0%, rgba(8,8,9,0.95) 60%),
-    linear-gradient(135deg, #080809 35%, #16120B 100%);
-  border-bottom:1px solid var(--border);
-}
-.hero-content{max-width:680px}
-.eyebrow{
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  font-size:12px;
-  font-weight:600;
-  letter-spacing:0.2em;
-  text-transform:uppercase;
-  color:var(--gold);
-  margin-bottom:18px;
-}
-.eyebrow::before{
-  content:"";
-  width:32px;
-  height:1px;
-  background:var(--gold);
-}
-.hero h1{
-  font-family:var(--font-display);
-  font-size:clamp(32px,5vw,54px);
-  font-weight:600;
-  line-height:1.15;
-  color:var(--text);
-  margin-bottom:22px;
-}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px;position:relative}
+.recess{background:#16120B;border-bottom:1px solid var(--bdr-s);text-align:center;padding:9px 16px;font-size:13px;color:var(--gold-l)}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(8,8,9,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--bdr)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:82px}
+.logo{display:inline-flex;align-items:center;gap:12px}
+.logo img{height:60px;width:auto}
+.logo span{font-family:"Cinzel",serif;font-size:19px;font-weight:600;letter-spacing:.15em;color:var(--gold)}
+.menu{display:none;gap:20px;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em}
+.menu a:hover{color:var(--gold)}
+.btn-g{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#080809;font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;transition:.2s}
+.btn-g:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-o{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border:1px solid var(--gold);color:var(--gold);font-weight:600;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;transition:.2s}
+.btn-o:hover{background:var(--gold);color:#080809}
+.mob-btn{color:var(--gold);font-size:26px}
+.hero{min-height:78vh;display:flex;align-items:center;padding:76px 0;background:radial-gradient(circle at 75% 35%,rgba(214,186,130,.15),rgba(8,8,9,.96) 62%),linear-gradient(135deg,#080809 35%,#17130B);border-bottom:1px solid var(--bdr)}
+.hero-box{max-width:670px}
+.eye{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.eye::before{content:"";width:28px;height:1px;background:var(--gold)}
+.hero h1{font-family:"Cinzel",serif;font-size:clamp(30px,5vw,52px);line-height:1.15;margin-bottom:20px}
 .hero h1 span{color:var(--gold)}
-.hero p{
-  font-size:clamp(16px,1.9vw,18px);
-  color:#D2CEC4;
-  margin-bottom:26px;
-  font-weight:300;
-}
-.hero-badges{
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-bottom:32px;
-}
-.hero-badges span{
-  background:rgba(20,20,24,0.85);
-  border:1px solid var(--border-strong);
-  color:var(--gold-light);
-  font-size:12.5px;
-  padding:6px 14px;
-  border-radius:999px;
-}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
-
-section.sec{padding:92px 0;border-bottom:1px solid rgba(214,186,130,0.12)}
-section.sec-alt{background:var(--bg-elevated)}
-.sec-head{
-  text-align:center;
-  max-width:740px;
-  margin:0 auto 54px;
-}
-.sec-head h2{
-  font-family:var(--font-display);
-  font-size:clamp(26px,3.8vw,38px);
-  color:var(--gold);
-  margin-bottom:14px;
-}
-.sec-head p{color:var(--muted);font-size:16px}
-
-.about-grid{
-  display:grid;
-  gap:44px;
-  align-items:center;
-}
-.about-text h3{
-  font-family:var(--font-display);
-  font-size:24px;
-  color:var(--text);
-  margin-bottom:16px;
-}
-.about-text p{color:#C8C3B8;margin-bottom:18px}
-.pillars{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-  gap:18px;
-  margin-top:28px;
-}
-.pillar{
-  background:var(--bg-card);
-  border:1px solid var(--border);
-  padding:22px;
-  border-radius:6px;
-}
-.pillar h4{
-  font-family:var(--font-display);
-  color:var(--gold);
-  font-size:16px;
-  margin-bottom:8px;
-}
-.pillar p{font-size:14px;color:var(--muted);margin:0}
-.about-specs{
-  background:var(--bg-card);
-  border:1px solid var(--border-strong);
-  border-radius:8px;
-  padding:32px;
-}
-.about-specs h4{
-  font-family:var(--font-display);
-  color:var(--gold);
-  font-size:19px;
-  margin-bottom:18px;
-  border-bottom:1px solid var(--border);
-  padding-bottom:12px;
-}
-.spec-list{
-  list-style:none;
-  display:grid;
-  gap:14px;
-}
-.spec-list li{
-  display:flex;
-  align-items:flex-start;
-  gap:12px;
-  font-size:14.5px;
-  color:#DFDBD2;
-}
-.spec-list li strong{color:var(--gold)}
-
-.house-carousel-wrap{
-  position:relative;
-  max-width:1040px;
-  margin:0 auto;
-}
-.house-stage{
-  position:relative;
-  border:2px solid var(--gold);
-  border-radius:10px;
-  padding:10px;
-  background:linear-gradient(145deg,#171512,#0B0B0D);
-  box-shadow:0 24px 60px -15px rgba(0,0,0,0.85), 0 0 25px rgba(214,186,130,0.12);
-}
-.house-frame{
-  position:relative;
-  aspect-ratio:16/9;
-  overflow:hidden;
-  border-radius:6px;
-  border:1px solid rgba(214,186,130,0.35);
-  background:#0c0c0e;
-}
-.house-frame img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  transition:opacity .4s ease, transform .6s ease;
-}
-.house-caption{
-  position:absolute;
-  left:0;right:0;bottom:0;
-  background:linear-gradient(to top, rgba(8,8,9,0.95) 15%, rgba(8,8,9,0.65) 75%, transparent 100%);
-  padding:36px 28px 22px;
-}
-.house-caption h3{
-  font-family:var(--font-display);
-  color:var(--gold);
-  font-size:clamp(18px,2.4vw,24px);
-  margin-bottom:6px;
-}
-.house-caption p{
-  color:#E5E0D5;
-  font-size:14.5px;
-  max-width:720px;
-}
-.house-nav-btn{
-  position:absolute;
-  top:50%;
-  transform:translateY(-50%);
-  z-index:5;
-  width:46px;
-  height:46px;
-  border-radius:50%;
-  background:rgba(8,8,9,0.88);
-  border:1.5px solid var(--gold);
-  color:var(--gold);
-  font-size:22px;
-  display:grid;
-  place-items:center;
-  transition:background .25s,color .25s;
-}
-.house-nav-btn:hover{background:var(--gold);color:#080809}
-.house-nav-btn.prev{left:22px}
-.house-nav-btn.next{right:22px}
-
-.house-thumbs{
-  display:grid;
-  grid-template-columns:repeat(5,1fr);
-  gap:14px;
-  margin-top:18px;
-}
-.house-thumb{
-  border:1.5px solid var(--border);
-  border-radius:6px;
-  padding:4px;
-  background:var(--bg-card);
-  cursor:pointer;
-  transition:border-color .25s,transform .25s;
-  opacity:0.65;
-}
-.house-thumb.active,.house-thumb:hover{
-  border-color:var(--gold);
-  opacity:1;
-  transform:translateY(-2px);
-}
-.house-thumb img{
-  width:100%;
-  aspect-ratio:16/10;
-  object-fit:cover;
-  border-radius:4px;
-}
-.house-thumb span{
-  display:block;
-  font-size:12px;
-  color:var(--gold-light);
-  text-align:center;
-  padding:6px 4px 2px;
-  white-space:nowrap;
-  overflow:hidden;
-  text-overflow:ellipsis;
-}
-
-.events-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(265px,1fr));
-  gap:24px;
-}
-.event-card{
-  background:var(--bg-card);
-  border:1px solid var(--border);
-  border-radius:8px;
-  overflow:hidden;
-  transition:transform .3s,border-color .3s,box-shadow .3s;
-  cursor:pointer;
-  display:flex;
-  flex-direction:column;
-}
-.event-card:hover{
-  transform:translateY(-6px);
-  border-color:var(--gold);
-  box-shadow:0 20px 40px -15px rgba(0,0,0,0.8);
-}
-.event-poster{
-  position:relative;
-  aspect-ratio:3/4;
-  overflow:hidden;
-  background:#050506;
-}
-.event-poster img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  transition:transform .5s;
-}
-.event-card:hover .event-poster img{transform:scale(1.04)}
-.event-date-badge{
-  position:absolute;
-  top:14px;
-  left:14px;
-  background:rgba(8,8,9,0.92);
-  border:1px solid var(--gold);
-  padding:8px 12px;
-  text-align:center;
-  border-radius:4px;
-}
-.event-date-badge strong{
-  display:block;
-  font-family:var(--font-display);
-  font-size:20px;
-  line-height:1;
-  color:var(--gold);
-}
-.event-date-badge span{
-  font-size:11px;
-  text-transform:uppercase;
-  letter-spacing:0.1em;
-  color:var(--text);
-}
-.event-limit-tag{
-  position:absolute;
-  bottom:12px;
-  left:12px;
-  right:12px;
-  background:rgba(8,8,9,0.88);
-  border:1px solid rgba(214,186,130,0.4);
-  color:var(--gold-light);
-  font-size:11.5px;
-  text-align:center;
-  padding:5px 8px;
-  border-radius:4px;
-}
-.event-info{
-  padding:20px;
-  flex:1;
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-}
-.event-info small{
-  color:var(--gold);
-  text-transform:uppercase;
-  font-size:11.5px;
-  letter-spacing:0.12em;
-  font-weight:600;
-}
-.event-info h3{
-  font-family:var(--font-display);
-  font-size:19px;
-  margin:6px 0 8px;
-  color:var(--text);
-}
-.event-info p{
-  font-size:13.5px;
-  color:var(--muted);
-  margin-bottom:16px;
-}
-.event-cta{
-  font-size:12.5px;
-  font-weight:700;
-  text-transform:uppercase;
-  letter-spacing:0.1em;
-  color:var(--gold);
-  display:inline-flex;
-  align-items:center;
-  gap:6px;
-}
-
-.modal-backdrop{
-  position:fixed;
-  inset:0;
-  z-index:100;
-  background:rgba(4,4,5,0.92);
-  backdrop-filter:blur(8px);
-  display:none;
-  overflow-y:auto;
-  padding:24px 16px;
-}
-.modal-backdrop.open{display:block}
-.modal-box{
-  max-width:1080px;
-  margin:20px auto;
-  background:var(--bg-elevated);
-  border:1px solid var(--border-strong);
-  border-radius:10px;
-  overflow:hidden;
-  position:relative;
-}
-.modal-close{
-  position:absolute;
-  top:16px;
-  right:16px;
-  z-index:10;
-  width:42px;
-  height:42px;
-  border-radius:50%;
-  background:#080809;
-  border:1px solid var(--gold);
-  color:var(--gold);
-  font-size:22px;
-  display:grid;
-  place-items:center;
-}
-.modal-main{
-  display:grid;
-  gap:32px;
-  padding:28px;
-}
-.modal-poster{
-  border:1px solid var(--gold);
-  border-radius:6px;
-  overflow:hidden;
-  background:#050506;
-}
-.modal-poster img{
-  width:100%;
-  height:auto;
-  object-fit:contain;
-}
-.modal-sheet h2{
-  font-family:var(--font-display);
-  font-size:clamp(22px,3vw,30px);
-  color:var(--gold);
-  margin:8px 0 14px;
-}
-.sheet-meta{
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-bottom:20px;
-  font-size:13px;
-  color:var(--text);
-}
-.sheet-meta span{
-  background:var(--bg-card);
-  border:1px solid var(--border);
-  padding:6px 12px;
-  border-radius:4px;
-}
-.lamina-box{
-  background:var(--bg-card);
-  border-left:3px solid var(--gold);
-  padding:20px;
-  border-radius:4px;
-  margin-bottom:24px;
-}
-.lamina-box p{
-  font-size:14.5px;
-  color:#DFDBD2;
-  margin-bottom:12px;
-}
-.lamina-box p:last-child{margin-bottom:0}
-
-.modal-carousel-sec{
-  border-top:1px solid var(--border);
-  padding:24px 28px 32px;
-  background:#0B0B0D;
-}
-.carousel-head{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin-bottom:16px;
-}
-.carousel-head h4{
-  font-family:var(--font-display);
-  color:var(--gold);
-  font-size:16px;
-}
-.carousel-controls{display:flex;gap:8px}
-.carousel-btn{
-  width:36px;
-  height:36px;
-  border:1px solid var(--border-strong);
-  color:var(--gold);
-  border-radius:4px;
-  display:grid;
-  place-items:center;
-}
-.carousel-btn:hover{background:var(--gold);color:#080809}
-.carousel-track{
-  display:flex;
-  gap:16px;
-  overflow-x:auto;
-  scroll-behavior:smooth;
-  padding-bottom:8px;
-}
-.carousel-track::-webkit-scrollbar{height:6px}
-.carousel-track::-webkit-scrollbar-thumb{background:var(--gold-dark);border-radius:3px}
-.mini-event{
-  flex:0 0 185px;
-  background:var(--bg-card);
-  border:1px solid var(--border);
-  border-radius:6px;
-  overflow:hidden;
-  cursor:pointer;
-  transition:border-color .25s;
-}
-.mini-event:hover,.mini-event.active{border-color:var(--gold)}
-.mini-event img{
-  width:100%;
-  aspect-ratio:3/4;
-  object-fit:cover;
-}
-.mini-event div{padding:10px}
-.mini-event small{color:var(--gold);font-size:11px;display:block}
-.mini-event strong{font-size:13px;color:var(--text);display:block;line-height:1.3;margin-top:2px}
-
-.rules-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-  gap:22px;
-}
-.rule-card{
-  background:var(--bg-card);
-  border:1px solid var(--border);
-  padding:28px;
-  border-radius:8px;
-}
-.rule-card h3{
-  font-family:var(--font-display);
-  color:var(--gold);
-  font-size:18px;
-  margin-bottom:12px;
-}
-.rule-card ul{list-style:none;display:grid;gap:10px}
-.rule-card li{
-  font-size:14.5px;
-  color:#C8C3B8;
-  padding-left:18px;
-  position:relative;
-}
-.rule-card li::before{
-  content:"◆";
-  position:absolute;
-  left:0;
-  color:var(--gold);
-  font-size:10px;
-  top:3px;
-}
-
-.faq-list{
-  max-width:840px;
-  margin:0 auto;
-  display:grid;
-  gap:14px;
-}
-details.faq-item{
-  background:var(--bg-card);
-  border:1px solid var(--border);
-  border-radius:6px;
-  padding:20px 24px;
-}
-details.faq-item[open]{border-color:var(--gold)}
-details.faq-item summary{
-  font-weight:600;
-  font-size:16px;
-  color:var(--text);
-  cursor:pointer;
-  list-style:none;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:16px;
-}
-details.faq-item summary::-webkit-details-marker{display:none}
-details.faq-item summary::after{
-  content:"+";
-  color:var(--gold);
-  font-size:22px;
-  font-weight:400;
-}
-details.faq-item[open] summary::after{content:"−"}
-details.faq-item p{
-  margin-top:14px;
-  padding-top:14px;
-  border-top:1px solid rgba(214,186,130,0.14);
-  font-size:14.5px;
-  color:#C8C3B8;
-}
-
-.blog-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-  gap:24px;
-}
-.blog-card{
-  background:var(--bg-card);
-  border:1px solid var(--border);
-  border-radius:8px;
-  padding:28px;
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-}
-.blog-card span{
-  font-size:11.5px;
-  text-transform:uppercase;
-  letter-spacing:0.12em;
-  color:var(--gold);
-  font-weight:600;
-}
-.blog-card h3{
-  font-family:var(--font-display);
-  font-size:19px;
-  color:var(--text);
-  margin:10px 0 12px;
-  line-height:1.35;
-}
-.blog-card p{font-size:14.5px;color:var(--muted);margin-bottom:20px}
-.blog-foot{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  font-size:12.5px;
-  color:var(--gold-light);
-  border-top:1px solid rgba(214,186,130,0.12);
-  padding-top:14px;
-}
-
-.contact-box{
-  background:var(--bg-card);
-  border:1px solid var(--border-strong);
-  border-radius:10px;
-  padding:44px 32px;
-  display:grid;
-  gap:32px;
-  align-items:center;
-}
-.contact-details{display:grid;gap:14px;margin-top:18px;font-size:15px;color:#D2CEC4}
-.contact-details strong{color:var(--gold)}
-
-footer.site-footer{
-  position:relative;
-  background:#050506;
-  border-top:1px solid var(--border);
-  padding:72px 0 32px;
-  overflow:hidden;
-}
-.footer-watermark{
-  position:absolute;
-  left:50%;
-  bottom:38px;
-  transform:translateX(-50%);
-  font-family:var(--font-display);
-  font-size:clamp(54px,13vw,165px);
-  font-weight:700;
-  letter-spacing:0.14em;
-  color:transparent;
-  -webkit-text-stroke:1px rgba(214,186,130,0.08);
-  white-space:nowrap;
-  pointer-events:none;
-  user-select:none;
-}
-.footer-grid{
-  position:relative;
-  z-index:2;
-  display:grid;
-  gap:36px;
-  margin-bottom:56px;
-}
-.footer-about p{
-  font-size:13.5px;
-  color:var(--muted);
-  margin:16px 0 22px;
-  max-width:290px;
-}
-.social-links{display:flex;gap:10px}
-.social-links a{
-  width:36px;
-  height:36px;
-  border:1px solid var(--border-strong);
-  display:grid;
-  place-items:center;
-  color:var(--gold);
-  border-radius:4px;
-  font-size:14px;
-  transition:background .2s,color .2s;
-}
-.social-links a:hover{background:var(--gold);color:#080809}
-.footer-col h4{
-  font-family:var(--font-display);
-  font-size:13.5px;
-  letter-spacing:0.12em;
-  color:var(--gold);
-  margin-bottom:16px;
-  text-transform:uppercase;
-}
-.footer-col ul{list-style:none;display:grid;gap:9px}
-.footer-col a{
-  font-size:13.5px;
-  color:var(--muted);
-  transition:color .2s;
-}
-.footer-col a:hover{color:var(--gold)}
-.footer-bottom{
-  position:relative;
-  z-index:2;
-  border-top:1px solid rgba(214,186,130,0.14);
-  padding-top:22px;
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  gap:12px;
-  font-size:12.5px;
-  color:var(--muted);
-}
-.footer-bottom strong{color:var(--gold)}
-
-.wa-float{
-  position:fixed;
-  right:22px;
-  bottom:22px;
-  z-index:90;
-  width:58px;
-  height:58px;
-  border-radius:50%;
-  background:#25D366;
-  color:#fff;
-  display:grid;
-  place-items:center;
-  box-shadow:0 12px 28px rgba(0,0,0,0.65);
-  transition:transform .25s;
-}
-.wa-float:hover{transform:scale(1.08)}
-.wa-float svg{width:30px;height:30px}
-
+.hero p{font-size:17px;color:#D2CEC4;margin-bottom:24px;font-weight:300}
+.badges{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:30px}
+.badges span{background:var(--card);border:1px solid var(--bdr-s);color:var(--gold-l);font-size:12px;padding:6px 13px;border-radius:99px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+section.sec{padding:86px 0;border-bottom:1px solid rgba(214,186,130,.12)}
+section.alt{background:var(--bg-elev)}
+.head{text-align:center;max-width:720px;margin:0 auto 48px}
+.head h2{font-family:"Cinzel",serif;font-size:clamp(25px,3.6vw,36px);color:var(--gold);margin-bottom:12px}
+.head p{color:var(--muted)}
+.about-grid{display:grid;gap:36px;align-items:center}
+.about-txt h3{font-family:"Cinzel",serif;font-size:23px;margin-bottom:14px}
+.about-txt p{color:#C8C3B8;margin-bottom:16px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+.pillar{background:var(--card);border:1px solid var(--bdr);padding:20px;border-radius:6px}
+.pillar h4{font-family:"Cinzel",serif;color:var(--gold);font-size:15px;margin-bottom:6px}
+.pillar p{font-size:13.5px;color:var(--muted);margin:0}
+.specs{background:var(--card);border:1px solid var(--bdr-s);border-radius:8px;padding:28px}
+.specs h4{font-family:"Cinzel",serif;color:var(--gold);font-size:18px;margin-bottom:16px;border-bottom:1px solid var(--bdr);padding-bottom:10px}
+.specs ul{list-style:none;display:grid;gap:12px;font-size:14px;color:#DFDBD2}
+.specs li strong{color:var(--gold)}
+.stage{max-width:1000px;margin:0 auto;border:2px solid var(--gold);border-radius:10px;padding:8px;background:#12100D;box-shadow:0 20px 50px rgba(0,0,0,.85)}
+.frame{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:6px;background:#0a0a0c}
+.frame img{width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(to top,rgba(8,8,9,.96) 20%,transparent);padding:32px 24px 18px}
+.cap h3{font-family:"Cinzel",serif;color:var(--gold);font-size:21px;margin-bottom:4px}
+.cap p{font-size:14px;color:#E5E0D5}
+.c-btn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:rgba(8,8,9,.88);border:1px solid var(--gold);color:var(--gold);font-size:20px;display:grid;place-items:center}
+.c-btn:hover{background:var(--gold);color:#080809}
+.c-prev{left:16px}.c-next{right:16px}
+.thumbs{max-width:1000px;margin:16px auto 0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.thumb{border:1px solid var(--bdr);border-radius:5px;padding:3px;background:var(--card);opacity:.65;transition:.2s}
+.thumb.act,.thumb:hover{border-color:var(--gold);opacity:1}
+.thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px}
+.thumb span{display:block;font-size:11px;color:var(--gold-l);text-align:center;padding:4px 2px 1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:22px}
+.ev-card{background:var(--card);border:1px solid var(--bdr);border-radius:8px;overflow:hidden;cursor:pointer;transition:.25s;display:flex;flex-direction:column}
+.ev-card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.ev-img{position:relative;aspect-ratio:3/4;background:#050506}
+.ev-img img{width:100%;height:100%;object-fit:cover}
+.ev-date{position:absolute;top:12px;left:12px;background:rgba(8,8,9,.92);border:1px solid var(--gold);padding:6px 10px;text-align:center;border-radius:4px}
+.ev-date strong{display:block;font-family:"Cinzel",serif;font-size:18px;line-height:1;color:var(--gold)}
+.ev-date span{font-size:10px;text-transform:uppercase}
+.ev-lim{position:absolute;bottom:10px;left:10px;right:10px;background:rgba(8,8,9,.9);border:1px solid var(--bdr-s);color:var(--gold-l);font-size:11px;text-align:center;padding:4px;border-radius:4px}
+.ev-body{padding:18px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.ev-body small{color:var(--gold);font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:600}
+.ev-body h3{font-family:"Cinzel",serif;font-size:18px;margin:6px 0 8px}
+.ev-body p{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+.ev-cta{font-size:12px;font-weight:700;text-transform:uppercase;color:var(--gold)}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(4,4,5,.93);display:none;overflow-y:auto;padding:20px 14px}
+.modal.open{display:block}
+.m-box{max-width:1040px;margin:16px auto;background:var(--bg-elev);border:1px solid var(--bdr-s);border-radius:8px;overflow:hidden;position:relative}
+.m-close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:#080809;border:1px solid var(--gold);color:var(--gold);font-size:22px}
+.m-main{display:grid;gap:28px;padding:26px}
+.m-poster{border:1px solid var(--gold);border-radius:6px;overflow:hidden}
+.m-sheet h2{font-family:"Cinzel",serif;font-size:26px;color:var(--gold);margin:6px 0 12px}
+.m-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;font-size:12.5px}
+.m-meta span{background:var(--card);border:1px solid var(--bdr);padding:5px 10px;border-radius:4px}
+.lamina{background:var(--card);border-left:3px solid var(--gold);padding:18px;border-radius:4px;margin-bottom:20px;font-size:14px;color:#DFDBD2}
+.lamina p{margin-bottom:10px}
+.m-car{border-top:1px solid var(--bdr);padding:20px 26px 28px;background:#0B0B0D}
+.m-car h4{font-family:"Cinzel",serif;color:var(--gold);font-size:15px;margin-bottom:12px}
+.m-track{display:flex;gap:14px;overflow-x:auto;padding-bottom:6px}
+.mini{flex:0 0 165px;background:var(--card);border:1px solid var(--bdr);border-radius:5px;overflow:hidden;cursor:pointer}
+.mini.act,.mini:hover{border-color:var(--gold)}
+.mini img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.mini div{padding:8px}
+.mini small{color:var(--gold);font-size:10.5px;display:block}
+.mini strong{font-size:12px;display:block;line-height:1.25}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box-c{background:var(--card);border:1px solid var(--bdr);padding:26px;border-radius:8px}
+.box-c h3{font-family:"Cinzel",serif;color:var(--gold);font-size:17px;margin-bottom:12px}
+.box-c ul{list-style:none;display:grid;gap:9px;font-size:14px;color:#C8C3B8}
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+details{background:var(--card);border:1px solid var(--bdr);border-radius:6px;padding:18px 22px}
+details[open]{border-color:var(--gold)}
+summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+details p{margin-top:12px;padding-top:12px;border-top:1px solid rgba(214,186,130,.14);font-size:14px;color:#C8C3B8}
+.c-box{background:var(--card);border:1px solid var(--bdr-s);border-radius:10px;padding:40px 28px;display:grid;gap:28px;align-items:center}
+.c-det{display:grid;gap:10px;margin-top:16px;font-size:14.5px;color:#D2CEC4}
+.c-det strong{color:var(--gold)}
+footer{position:relative;background:#050506;border-top:1px solid var(--bdr);padding:64px 0 28px;overflow:hidden}
+.wm{position:absolute;left:50%;bottom:36px;transform:translateX(-50%);font-family:"Cinzel",serif;font-size:clamp(48px,12vw,150px);font-weight:700;letter-spacing:.14em;color:transparent;-webkit-text-stroke:1px rgba(214,186,130,.08);white-space:nowrap;pointer-events:none}
+.f-grid{position:relative;z-index:2;display:grid;gap:30px;margin-bottom:46px}
+.f-col h4{font-family:"Cinzel",serif;font-size:13px;letter-spacing:.12em;color:var(--gold);margin-bottom:14px;text-transform:uppercase}
+.f-col ul{list-style:none;display:grid;gap:8px;font-size:13px;color:var(--muted)}
+.f-col a:hover{color:var(--gold)}
+.f-bot{position:relative;z-index:2;border-top:1px solid rgba(214,186,130,.14);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted)}
+.f-bot strong{color:var(--gold)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:90;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.6)}
+.wa svg{width:28px;height:28px}
 @media(min-width:960px){
-  .nav-menu{display:flex}
-  .mobile-toggle{display:none}
-  .about-grid{grid-template-columns:1.15fr 0.85fr}
-  .modal-main{grid-template-columns:0.95fr 1.05fr;padding:36px}
-  .contact-box{grid-template-columns:1.2fr 0.8fr;padding:52px}
-  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr 1fr}
+  .menu{display:flex}.mob-btn{display:none}
+  .about-grid{grid-template-columns:1.15fr .85fr}
+  .m-main{grid-template-columns:.9fr 1.1fr;padding:34px}
+  .c-box{grid-template-columns:1.2fr .8fr;padding:48px}
+  .f-grid{grid-template-columns:1.4fr 1fr 1fr 1fr 1fr}
 }
 @media(max-width:959px){
-  .nav-menu.open{
-    display:flex;
-    flex-direction:column;
-    position:absolute;
-    top:86px;
-    left:0;
-    right:0;
-    background:#080809;
-    border-bottom:1px solid var(--border-strong);
-    padding:24px;
-    gap:16px;
-  }
-  .house-thumbs{grid-template-columns:repeat(2,1fr)}
+  .menu.open{display:flex;flex-direction:column;position:absolute;top:82px;left:0;right:0;background:#080809;border-bottom:1px solid var(--bdr-s);padding:22px}
+  .thumbs{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
 <body>
 
-<div class="recess-banner" id="recessBanner"></div>
+<div class="recess" id="recessBar"></div>
 
-<header class="navbar">
-  <div class="wrap nav-inner">
-    <a href="#home" class="brand-logo" id="headerLogo" aria-label="House Swing"></a>
-
-    <nav class="nav-menu" id="navMenu">
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#home" class="logo" id="topLogo"></a>
+    <nav class="menu" id="navMenu">
       <a href="#home">Home</a>
       <a href="#quem-somos">Quem Somos</a>
       <a href="#ambientes">A Casa</a>
@@ -1087,10 +158,9 @@ footer.site-footer{
       <a href="#blog">Blog</a>
       <a href="#contato">Contato</a>
     </nav>
-
-    <div style="display:flex;align-items:center;gap:12px">
-      <a class="btn-gold" data-wa target="_blank" rel="noopener">Solicitar Convite</a>
-      <button class="mobile-toggle" id="menuBtn" aria-label="Abrir menu">☰</button>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a class="btn-g" data-wa target="_blank" rel="noopener">Solicitar Convite</a>
+      <button class="mob-btn" id="menuBtn" aria-label="Menu">☰</button>
     </div>
   </div>
 </header>
@@ -1098,21 +168,19 @@ footer.site-footer{
 <main>
   <section class="hero" id="home">
     <div class="wrap">
-      <div class="hero-content">
-        <div class="eyebrow">Encontros Privados & Quinzenais</div>
+      <div class="hero-box">
+        <div class="eye">Encontros Privados & Quinzenais</div>
         <h1>Exclusividade, intimidade e liberdade na <span>House Swing</span></h1>
         <p>Uma residência privada no Tatuapé - ZL adaptada pelo casal anfitrião para encontros liberais fechados apenas para convidados. Um ambiente seletivo, elegante e seguro para casais e mulheres solteiras.</p>
-
-        <div class="hero-badges">
+        <div class="badges">
           <span>✦ Limite de 10 Casais</span>
           <span>✦ Limite de 5 Solteiras</span>
           <span>✦ Encontros Quinzenais</span>
           <span>✦ Tatuapé - ZL</span>
         </div>
-
-        <div class="hero-actions">
-          <a href="#eventos" class="btn-gold">Agenda 2027</a>
-          <a href="#ambientes" class="btn-outline">Conhecer os Ambientes</a>
+        <div class="actions">
+          <a href="#eventos" class="btn-g">Agenda 2027</a>
+          <a href="#ambientes" class="btn-o">Conhecer os Ambientes</a>
         </div>
       </div>
     </div>
@@ -1120,313 +188,277 @@ footer.site-footer{
 
   <section class="sec" id="quem-somos">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="head">
         <h2>Quem Somos</h2>
         <p>Não somos uma casa noturna aberta ao público. Somos um clube residencial privado criado para encontros quinzenais íntimos e selecionados.</p>
       </div>
-
       <div class="about-grid">
-        <div class="about-text">
+        <div class="about-txt">
           <h3>O acolhimento de uma residência particular com a elegância de um baile privado</h3>
           <p>A <strong>House Swing</strong> nasceu do desejo de um casal anfitrião de reunir casais liberais e mulheres solteiras em um ambiente verdadeiramente reservado no Tatuapé - ZL, longe da impessoalidade e da lotação das casas noturnas convencionais.</p>
           <p>Nossa casa residencial foi cuidadosamente adaptada para receber com conforto um grupo restrito de convidados a cada quinzena. Aqui, todos se conhecem pelo nome, conversam no american bar, se divertem no pole dance da sala e desfrutam de total privacidade.</p>
-
           <div class="pillars">
-            <div class="pillar">
-              <h4>Acesso Restrito</h4>
-              <p>Encontros fechados apenas para casais e mulheres solteiras previamente aprovados, sem entrada de homens desacompanhados.</p>
-            </div>
-            <div class="pillar">
-              <h4>Lotação Íntima</h4>
-              <p>Limite rigoroso de 10 casais e 5 solteiras por encontro para garantir conforto, sintonia e zero superlotação.</p>
-            </div>
-            <div class="pillar">
-              <h4>Sigilo Residencial</h4>
-              <p>Endereço revelado somente aos convidados confirmados e proibição total de fotos ou vídeos internos.</p>
-            </div>
+            <div class="pillar"><h4>Acesso Restrito</h4><p>Encontros fechados apenas para casais e mulheres solteiras aprovados, sem homens desacompanhados.</p></div>
+            <div class="pillar"><h4>Lotação Íntima</h4><p>Limite rigoroso de 10 casais e 5 solteiras por encontro para garantir conforto e sintonia.</p></div>
+            <div class="pillar"><h4>Sigilo Residencial</h4><p>Endereço revelado somente aos convidados confirmados e proibição total de fotos internas.</p></div>
           </div>
         </div>
-
-        <div class="about-specs">
+        <div class="specs">
           <h4>Estrutura da Residência</h4>
-          <ul class="spec-list">
-            <li><span>◆</span><div><strong>Ampla Sala de Convivência:</strong> Espaço climatizado com som envolvente e iluminação intimista para integração.</div></li>
-            <li><span>◆</span><div><strong>American Bar Completo:</strong> Balcão exclusivo para drinks, coquetéis e conversas descontraídas.</div></li>
-            <li><span>◆</span><div><strong>Pole Dance na Sala:</strong> Palco central dedicado ao entretenimento e performances dos convidados.</div></li>
-            <li><span>◆</span><div><strong>03 Quartos Privativos:</strong> Ambientes reservados, confortáveis e higienizados continuamente.</div></li>
-            <li><span>◆</span><div><strong>Área Externa Reservada:</strong> Espaço ao ar livre discreto para respirar, fumar e socializar.</div></li>
+          <ul>
+            <li>◆ <strong>Ampla Sala de Convivência:</strong> Espaço climatizado com som envolvente e iluminação intimista.</li>
+            <li>◆ <strong>American Bar Completo:</strong> Balcão exclusivo para drinks, coquetéis e conversas descontraídas.</li>
+            <li>◆ <strong>Pole Dance na Sala:</strong> Palco central dedicado ao entretenimento e performances dos convidados.</li>
+            <li>◆ <strong>03 Quartos Privativos:</strong> Ambientes reservados, confortáveis e higienizados continuamente.</li>
+            <li>◆ <strong>Área Externa & Lazer:</strong> Churrasqueira, área ao ar livre e hidromassagem à disposição.</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="sec sec-alt" id="ambientes">
+  <section class="sec alt" id="ambientes">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="head">
         <h2>Conheça a Casa</h2>
-        <p>Navegue pelos ambientes da nossa residência adaptada: sala com pole dance, american bar, três quartos privativos e área externa.</p>
+        <p>Navegue pelos ambientes da nossa residência adaptada: sala com pole dance, american bar, três quartos privativos, hidro e área externa.</p>
       </div>
-
-      <div class="house-carousel-wrap">
-        <div class="house-stage">
-          <div class="house-frame">
-            <img id="houseMainImg" src="" alt="">
-            <button class="house-nav-btn prev" id="housePrev" aria-label="Foto anterior">‹</button>
-            <button class="house-nav-btn next" id="houseNext" aria-label="Próxima foto">›</button>
-            <div class="house-caption">
-              <h3 id="houseMainTitle"></h3>
-              <p id="houseMainDesc"></p>
-            </div>
-          </div>
+      <div class="stage">
+        <div class="frame">
+          <img id="hImg" src="" alt="">
+          <button class="c-btn c-prev" id="hPrev" aria-label="Anterior">‹</button>
+          <button class="c-btn c-next" id="hNext" aria-label="Próxima">›</button>
+          <div class="cap"><h3 id="hTitle"></h3><p id="hDesc"></p></div>
         </div>
-
-        <div class="house-thumbs" id="houseThumbs"></div>
       </div>
+      <div class="thumbs" id="hThumbs"></div>
     </div>
   </section>
 
   <section class="sec" id="eventos">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="head">
         <h2>Agenda Quinzenal 2027</h2>
         <p>Estamos em recesso até <strong>09/01/2027</strong>. Confira abaixo os próximos encontros confirmados e clique no flyer para ler a lâmina completa.</p>
       </div>
-
-      <div class="events-grid" id="eventsGrid"></div>
+      <div class="ev-grid" id="evGrid"></div>
     </div>
   </section>
 
-  <section class="sec sec-alt" id="regras">
+  <section class="sec alt" id="regras">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="head">
         <h2>Regras & Etiqueta da Residência</h2>
         <p>Por ser uma residência particular fechada apenas para convidados, prezamos pela harmonia, discrição e elegância absoluta.</p>
       </div>
-
-      <div class="rules-grid">
-        <div class="rule-card">
-          <h3>Público e Lotação</h3>
-          <ul>
-            <li>Encontros exclusivos para casais (ele e ela) e mulheres solteiras convidadas.</li>
-            <li>Não recebemos homens solteiros em nenhuma edição.</li>
-            <li>Limite máximo de 10 casais e 5 mulheres solteiras por encontro quinzenal.</li>
-            <li>A presença depende de convite aprovado antecipadamente pelo casal anfitrião.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>Conduta e Privacidade</h3>
-          <ul>
-            <li>O não é sempre não. Respeito absoluto ao ritmo e aos limites de cada convidado.</li>
-            <li>Uso de celulares e câmeras estritamente proibido nas áreas sociais e nos 03 quartos.</li>
-            <li>O endereço exato no Tatuapé - ZL é confidencial e não deve ser compartilhado com terceiros.</li>
-            <li>Entrada permitida somente para maiores de 18 anos.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>Traje e Contribuição</h3>
-          <ul>
-            <li>Traje esporte fino ou social elegante obrigatório (evite roupas esportivas ou chinelos).</li>
-            <li>Os valores de contribuição do encontro e detalhes do american bar constam nos flyers e no WhatsApp oficial.</li>
-            <li>Em noites temáticas, como o Baile de Máscaras de Carnaval, o uso de máscara é altamente recomendado.</li>
-          </ul>
-        </div>
+      <div class="grid3">
+        <div class="box-c"><h3>Público e Lotação</h3><ul><li>◆ Encontros exclusivos para casais e mulheres solteiras convidadas.</li><li>◆ Não recebemos homens solteiros em nenhuma edição.</li><li>◆ Limite máximo de 10 casais e 5 mulheres solteiras por encontro.</li><li>◆ Presença mediante convite aprovado antecipadamente.</li></ul></div>
+        <div class="box-c"><h3>Conduta e Privacidade</h3><ul><li>◆ O não é sempre não. Respeito absoluto aos limites de cada convidado.</li><li>◆ Uso de celulares e câmeras estritamente proibido nas áreas sociais e quartos.</li><li>◆ Endereço exato no Tatuapé - ZL confidencial.</li><li>◆ Entrada permitida somente para maiores de 18 anos.</li></ul></div>
+        <div class="box-c"><h3>Traje e Contribuição</h3><ul><li>◆ Traje esporte fino ou social elegante obrigatório.</li><li>◆ Valores de contribuição e detalhes constam nos flyers e no WhatsApp oficial.</li><li>◆ No Baile de Máscaras de Carnaval, o uso de máscara é recomendado.</li></ul></div>
       </div>
     </div>
   </section>
 
   <section class="sec" id="faq">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Perguntas e Respostas</h2>
-        <p>Esclareça suas dúvidas sobre como participar dos nossos encontros privados.</p>
-      </div>
-
-      <div class="faq-list">
-        <details class="faq-item" open>
-          <summary>Posso ir sem convite ou decidir na hora?</summary>
-          <p>Não. Como a House Swing funciona em uma residência particular no Tatuapé - ZL com limite de 10 casais e 5 solteiras, o acesso é exclusivo para convidados previamente confirmados pelo WhatsApp, quando então enviamos a localização exata.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Nunca participamos de um encontro liberal. Podemos ir apenas para conhecer e conversar?</summary>
-          <p>Sim! Nossa ampla sala com american bar e área externa foi pensada justamente para que casais e solteiras conversem sem pressa. Toda interação nos 03 quartos acontece apenas se houver vontade e consentimento mútuo.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Como funciona o pole dance na sala?</summary>
-          <p>O pole dance fica integrado à sala principal como um elemento de descontração e entretenimento. Convidados e convidadas que desejarem se apresentar ou brincar no palco têm total liberdade durante a noite.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Como reservar vaga para os encontros de 2027?</summary>
-          <p>Basta clicar em qualquer botão de WhatsApp do site e conversar diretamente com o casal anfitrião para solicitar seu convite e confirmar presença na data escolhida.</p>
-        </details>
+      <div class="head"><h2>Perguntas e Respostas</h2><p>Esclareça suas dúvidas sobre como participar dos nossos encontros privados.</p></div>
+      <div class="faq">
+        <details open><summary>Posso ir sem convite ou decidir na hora? <span>+</span></summary><p>Não. Como a House Swing funciona em uma residência particular no Tatuapé - ZL com limite de 10 casais e 5 solteiras, o acesso é exclusivo para convidados previamente confirmados pelo WhatsApp, quando então enviamos a localização exata.</p></details>
+        <details><summary>Nunca participamos de um encontro liberal. Podemos ir apenas para conhecer? <span>+</span></summary><p>Sim! Nossa ampla sala com american bar e área externa foi pensada justamente para que casais e solteiras conversem sem pressa. Toda interação nos 03 quartos acontece apenas se houver vontade e consentimento mútuo.</p></details>
+        <details><summary>Como funciona o pole dance na sala? <span>+</span></summary><p>O pole dance fica integrado à sala principal como um elemento de descontração e entretenimento. Convidados e convidadas que desejarem se apresentar têm total liberdade durante a noite.</p></details>
+        <details><summary>Como reservar vaga para os encontros de 2027? <span>+</span></summary><p>Basta clicar em qualquer botão de WhatsApp do site e conversar diretamente com o casal anfitrião para solicitar seu convite e confirmar presença.</p></details>
       </div>
     </div>
   </section>
 
-  <section class="sec sec-alt" id="blog">
+  <section class="sec alt" id="blog">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Conteúdo & Cultura Liberal</h2>
-        <p>Leituras sobre etiqueta em encontros privados, comportamento e dicas para casais e solteiras.</p>
-      </div>
-
-      <div class="blog-grid" id="blogGrid"></div>
+      <div class="head"><h2>Conteúdo & Cultura Liberal</h2><p>Leituras sobre etiqueta em encontros privados, comportamento e dicas para casais e solteiras.</p></div>
+      <div class="grid3" id="blogGrid"></div>
     </div>
   </section>
 
   <section class="sec" id="contato">
     <div class="wrap">
-      <div class="contact-box">
+      <div class="c-box">
         <div>
-          <span class="eyebrow">Lista de Convidados 2027</span>
-          <h2 class="font-display" style="font-size:32px;color:var(--gold);margin-bottom:14px">Solicite seu Convite</h2>
+          <div class="eye">Lista de Convidados 2027</div>
+          <h2 style="font-family:'Cinzel',serif;font-size:30px;color:var(--gold);margin-bottom:12px">Solicite seu Convite</h2>
           <p style="color:#C8C3B8">Estamos em recesso até 09/01/2027, mas já estamos organizando a lista de convidados para a reabertura em 16/01, 30/01 e o Baile de Máscaras de Carnaval em 09/02. Fale conosco pelo WhatsApp.</p>
-          <div class="contact-details">
-            <div><strong>Formato:</strong> <span id="contactCity"></span></div>
-            <div><strong>Localização:</strong> <span id="contactAddress"></span></div>
-            <div><strong>Calendário:</strong> <span id="contactHours"></span></div>
+          <div class="c-det">
+            <div><strong>Formato:</strong> <span id="cFmt"></span></div>
+            <div><strong>Localização:</strong> <span id="cLoc"></span></div>
+            <div><strong>Calendário:</strong> <span id="cCal"></span></div>
           </div>
         </div>
-        <div style="display:flex;flex-direction:column;gap:14px">
-          <a class="btn-gold" data-wa target="_blank" rel="noopener">Falar com os Anfitriões no WhatsApp</a>
-          <a href="#eventos" class="btn-outline">Ver Datas de 2027</a>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <a class="btn-g" data-wa target="_blank" rel="noopener">Falar com os Anfitriões no WhatsApp</a>
+          <a href="#eventos" class="btn-o">Ver Datas de 2027</a>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="footer-watermark" aria-hidden="true">HOUSE SWING</div>
-
+<footer>
+  <div class="wm" aria-hidden="true">HOUSE SWING</div>
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-about">
-        <a href="#home" class="brand-logo" id="footerLogo"></a>
-        <p>Residência privada no Tatuapé - ZL adaptada para encontros liberais quinzenais. Exclusivo para até 10 casais e 5 mulheres solteiras convidados.</p>
-        <div class="social-links" id="footerSocial"></div>
-      </div>
-
-      <div class="footer-col">
-        <h4>A Residência</h4>
-        <ul>
-          <li><a href="#home">Início</a></li>
-          <li><a href="#quem-somos">Quem Somos</a></li>
-          <li><a href="#ambientes">Fotos da Casa</a></li>
-          <li><a href="#eventos">Agenda 2027</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4>Guia do Convidado</h4>
-        <ul>
-          <li><a href="#regras">Limite de Lotação</a></li>
-          <li><a href="#regras">Traje e Etiqueta</a></li>
-          <li><a href="#regras">Privacidade e Regras</a></li>
-          <li><a href="#faq">Perguntas Frequentes</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4>Encontros Temáticos</h4>
-        <ul>
-          <li><a href="#eventos">Reabertura 16/01/2027</a></li>
-          <li><a href="#eventos">Encontro Quinzenal 30/01</a></li>
-          <li><a href="#eventos">Carnaval Baile de Máscaras</a></li>
-          <li><a href="#eventos">Pós-Carnaval Folia</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4>Atendimento</h4>
-        <ul>
-          <li><a href="#contato">Solicitar Convite</a></li>
-          <li><a data-wa target="_blank" rel="noopener">WhatsApp dos Anfitriões</a></li>
-          <li><a href="#regras">Discrição e Sigilo</a></li>
-        </ul>
-      </div>
+    <div class="f-grid">
+      <div><a href="#home" class="logo" id="botLogo"></a><p style="font-size:13px;color:var(--muted);margin-top:14px">Residência privada no Tatuapé - ZL adaptada para encontros liberais quinzenais. Exclusivo para até 10 casais e 5 mulheres solteiras.</p></div>
+      <div class="f-col"><h4>A Residência</h4><ul><li><a href="#home">Início</a></li><li><a href="#quem-somos">Quem Somos</a></li><li><a href="#ambientes">Fotos da Casa</a></li><li><a href="#eventos">Agenda 2027</a></li></ul></div>
+      <div class="f-col"><h4>Guia do Convidado</h4><ul><li><a href="#regras">Limite de Lotação</a></li><li><a href="#regras">Traje e Etiqueta</a></li><li><a href="#regras">Privacidade</a></li><li><a href="#faq">Dúvidas Frequentes</a></li></ul></div>
+      <div class="f-col"><h4>Encontros 2027</h4><ul><li><a href="#eventos">Reabertura 16/01</a></li><li><a href="#eventos">Velvet & Pole 30/01</a></li><li><a href="#eventos">Baile de Carnaval 09/02</a></li><li><a href="#eventos">Pós-Carnaval 20/02</a></li></ul></div>
+      <div class="f-col"><h4>Atendimento</h4><ul><li><a href="#contato">Solicitar Convite</a></li><li><a data-wa target="_blank" rel="noopener">WhatsApp Oficial</a></li><li><a href="#regras">Sigilo Residencial</a></li></ul></div>
     </div>
-
-    <div class="footer-bottom">
-      <span>Copyright © <span id="yearNow"></span> <strong>HOUSE SWING</strong>. Todos os direitos reservados.</span>
+    <div class="f-bot">
+      <span>Copyright © <span id="yr"></span> <strong>HOUSE SWING</strong>. Todos os direitos reservados.</span>
       <span>Conteúdo destinado a maiores de 18 anos • Projeto demonstrativo.</span>
       <span>Desenvolvido por <a href="https://sgrdigital.com.br" target="_blank" rel="noopener"><strong>SGRDigital</strong></a></span>
     </div>
   </div>
 </footer>
 
-<div class="modal-backdrop" id="eventModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-box">
-    <button class="modal-close" id="closeModal" aria-label="Fechar janela">×</button>
-
-    <div class="modal-main">
-      <div class="modal-poster">
-        <img id="modalImg" src="" alt="">
-      </div>
-
-      <div class="modal-sheet">
-        <small class="gold-text" id="modalDate" style="text-transform:uppercase;letter-spacing:0.14em;font-weight:700"></small>
-        <h2 id="modalTitle"></h2>
-        <div class="sheet-meta">
-          <span id="modalTime"></span>
-          <span id="modalLimit"></span>
-          <span id="modalDress"></span>
-        </div>
-
-        <div class="lamina-box" id="modalLamina"></div>
-
-        <div style="display:flex;flex-wrap:wrap;gap:12px">
-          <a class="btn-gold" id="modalWaBtn" target="_blank" rel="noopener">Solicitar Convite no WhatsApp</a>
-        </div>
+<div class="modal" id="evModal">
+  <div class="m-box">
+    <button class="m-close" id="mClose">×</button>
+    <div class="m-main">
+      <div class="m-poster"><img id="mImg" src="" alt=""></div>
+      <div class="m-sheet">
+        <small style="color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase" id="mDate"></small>
+        <h2 id="mTitle"></h2>
+        <div class="m-meta"><span id="mTime"></span><span id="mLim"></span><span id="mDress"></span></div>
+        <div class="lamina" id="mLam"></div>
+        <a class="btn-g" id="mWa" target="_blank" rel="noopener">Solicitar Convite no WhatsApp</a>
       </div>
     </div>
-
-    <div class="modal-carousel-sec">
-      <div class="carousel-head">
-        <h4>Próximos Encontros Quinzenais</h4>
-        <div class="carousel-controls">
-          <button class="carousel-btn" id="prevCarousel" aria-label="Anterior">‹</button>
-          <button class="carousel-btn" id="nextCarousel" aria-label="Próximo">›</button>
-        </div>
-      </div>
-      <div class="carousel-track" id="modalCarousel"></div>
-    </div>
+    <div class="m-car"><h4>Próximos Encontros Quinzenais</h4><div class="m-track" id="mTrack"></div></div>
   </div>
 </div>
 
-<a class="wa-float" data-wa target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.33-2 1.38-.53.05-1.03.24-3.46-.72-2.92-1.15-4.77-4.14-4.91-4.33-.14-.2-1.17-1.56-1.17-2.97 0-1.42.74-2.11 1-2.4.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.6.84 2.04.91 2.19.08.14.12.31.03.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.5-.14.15-.29.3-.12.6.17.29.75 1.24 1.6 2 1.1.98 2.03 1.28 2.32 1.43.29.14.46.12.63-.08.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.26.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.18 1.38Z"/></svg>
-</a>
+<a class="wa" data-wa target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.33-2 1.38-.53.05-1.03.24-3.46-.72-2.92-1.15-4.77-4.14-4.91-4.33-.14-.2-1.17-1.56-1.17-2.97 0-1.42.74-2.11 1-2.4.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.6.84 2.04.91 2.19.08.14.12.31.03.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.5-.14.15-.29.3-.12.6.17.29.75 1.24 1.6 2 1.1.98 2.03 1.28 2.32 1.43.29.14.46.12.63-.08.17-.19.73-.85.92-1.14.2-.29.39-.24.66-.14.26.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.18 1.38Z"/></svg></a>
 
 <script>
+const CFG = {
+  tel: "551186558346",
+  msg: "Olá! Vim pelo site da House Swing e gostaria de solicitar convite e informações sobre os encontros privados.",
+  recesso: "✨ Em recesso até 09/01/2027 • Reservas e convites abertos para a temporada 2027 (Limite: 10 casais e 5 solteiras)",
+  fmt: "Residência Privada • Limite de 10 casais e 5 solteiras",
+  loc: "Tatuapé - ZL, São Paulo - SP (endereço exato enviado após confirmação)",
+  cal: "Encontros quinzenais aos sábados e datas especiais • A partir das 22h00",
+  casa: [
+    { t: "Sala de Convivência 01", d: "Sala principal climatizada com iluminação intimista e som ambiente envolvente.", f: "/sala 01.jpg" },
+    { t: "Sala & Pole Dance 02", d: "Segundo ambiente integrado com palco e pole dance central para entreter os convidados.", f: "/sala 02.jpg" },
+    { t: "Cozinha & American Bar", d: "Balcão exclusivo integrado à área social para drinks e coquetéis.", f: "/cozinha - bar.jpg" },
+    { t: "Suíte Master (Quarto 01)", d: "Primeiro quarto privativo amplo, climatizado e preparado com total discrição.", f: "/quarto 01.jpg" },
+    { t: "Quarto Privativo 02", d: "Segundo ambiente íntimo reservado para casais e solteiras.", f: "/quarto 02.jpg" },
+    { t: "Quarto Privativo 03", d: "Terceiro quarto reservado e silencioso para total privacidade.", f: "/quarto 03.jpg" },
+    { t: "Banheiro & Hidromassagem", d: "Toalete completo com banheira de hidromassagem à disposição dos convidados.", f: "/banheiro-hidro.jpg" },
+    { t: "Área de Lazer Externa", d: "Espaço externo reservado e discreto para relaxar entre um drink e outro.", f: "/área lazer.jpg" },
+    { t: "Área Gourmet & Churrasqueira", d: "Ambiente coberto na área externa para socializar com conforto.", f: "/área churrasqueira.jpg" },
+    { t: "Garagem Privativa", d: "Acesso discreto e seguro dentro da residência para sigilo dos veículos.", f: "/garagem.png" }
+  ],
+  eventos: [
+    { d: "16", m: "JAN", a: "2027", sem: "Sábado", tit: "Reabertura 2027: Encontro Privado", sub: "Primeiro encontro quinzenal do ano após o recesso da casa", traje: "Esporte fino ou social elegante.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "/flyer-16jan.jpg", lam: ["🥂 REABERTURA DA TEMPORADA 2027 — HOUSE SWING 🥂", "Após nosso recesso até 09/01/2027, abrimos novamente nossa residência no Tatuapé - ZL para um encontro íntimo e selecionado.", "🏡 O Espaço: Casa residencial adaptada com ampla sala, american bar, pole dance, 03 quartos privativos, hidro e área externa.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível no bar) | Mulheres Solteiras R$ 50,00 (100% consumível no bar).", "👥 Lotação: Restrito a 10 casais e 5 mulheres solteiras convidados. Solicite aprovação pelo WhatsApp oficial."] },
+    { d: "30", m: "JAN", a: "2027", sem: "Sábado", tit: "Encontro Quinzenal: Velvet & Pole", sub: "Noite de integração no american bar e apresentações no pole dance", traje: "Social ou esporte fino em tons escuros.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "/flyer-30jan.jpg", lam: ["🔥 ENCONTRO QUINZENAL: VELVET & POLE — HOUSE SWING 🔥", "Uma noite acolhedora entre amigos liberais longe da lotação das casas noturnas.", "🍸 American Bar & Sala: Drinks preparados na hora e palco com pole dance liberado.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível) | Mulheres Solteiras R$ 50,00 (100% consumível).", "👥 Lotação: Apenas 10 casais e 5 mulheres solteiras previamente confirmados."] },
+    { d: "09", m: "FEV", a: "2027", sem: "Terça de Carnaval", tit: "Carnaval: Baile de Máscaras Elegante", sub: "O mistério dos bailes venezianos em nosso encontro especial de Carnaval", traje: "Esporte fino ou gala sensual + máscara.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "/flyer-09fev.jpg", lam: ["🎭 CARNAVAL: BAILE DE MÁSCARAS ELEGANTE — HOUSE SWING 🎭", "Viva uma noite de Carnaval sofisticada, sensual e repleta de mistério em nossa residência privada no Tatuapé - ZL.", "✨ Clima Veneziano: Iluminação dourada, máscaras elegantes, drinks no american bar e pole dance.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível) | Mulheres Solteiras R$ 50,00 (100% consumível).", "👥 Vagas Limitadas: 10 casais e 5 solteiras convidados."] },
+    { d: "20", m: "FEV", a: "2027", sem: "Sábado", tit: "Pós-Carnaval: Folia Privada", sub: "A ressaca mais desejada da temporada em clima descontraído e sensual", traje: "Esporte fino com toque festivo.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "/flyer-20fev.jpg", lam: ["✨ PÓS-CARNAVAL: FOLIA PRIVADA — HOUSE SWING ✨", "Para encerrar fevereiro em grande estilo, preparamos nossa edição Pós-Carnaval Folia.", "🍹 Coquetelaria & Área Externa: Drinks no american bar, churrasqueira e pole dance na sala.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível) | Mulheres Solteiras R$ 50,00 (100% consumível).", "👥 Lotação Máxima: 10 casais e 5 mulheres solteiras mediante convite."] }
+  ],
+  blog: [
+    { cat: "Encontros Privados", tit: "Casa aberta ou encontro privado em residência: qual a diferença?", res: "Entenda por que encontros limitados a poucos casais e solteiras oferecem mais acolhimento e segurança.", t: "5 min" },
+    { cat: "Etiqueta & Convites", tit: "Como funciona a aprovação de convites em reuniões liberais fechadas", res: "Saiba como se apresentar aos anfitriões e manter a discrição absoluta em encontros residenciais.", t: "4 min" },
+    { cat: "Primeira Vez", tit: "Primeira vez em um encontro liberal privado: dicas para casais e solteiras", res: "Descubra como aproveitar o american bar para conversar sem pressa e curtir no seu ritmo.", t: "6 min" }
+  ]
+};
+
 document.addEventListener("DOMContentLoaded", function(){
-  var HS_SVG = '<svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><path d="M100 14L22 58L32 62L100 26L168 62L178 58L100 14Z" fill="#D6BA82"/><path d="M52 58H68V154H52V58Z" fill="#D6BA82"/><path d="M132 58H148V154H132V58Z" fill="#D6BA82"/><path d="M64 98H102V112H64V98Z" fill="#D6BA82"/><path d="M128 54C118 46 105 42 92 44C74 47 64 60 66 76C68 92 84 99 102 107C119 115 129 122 128 136C127 149 114 157 98 156C83 155 71 147 64 136L58 148C68 160 83 166 100 166C124 166 142 152 142 132C142 113 127 104 108 95C91 87 80 81 80 69C80 58 90 52 103 53C113 54 121 59 126 65L128 54Z" fill="#E8D3A7" stroke="#080809" stroke-width="3"/></svg>';
+  const logoHtml = '<img src="/logo-hs.png" alt="House Swing"><span>HOUSE SWING</span>';
+  document.getElementById("topLogo").innerHTML = logoHtml;
+  document.getElementById("botLogo").innerHTML = logoHtml;
+  document.getElementById("recessBar").textContent = CFG.recesso;
+  document.getElementById("cFmt").textContent = CFG.fmt;
+  document.getElementById("cLoc").textContent = CFG.loc;
+  document.getElementById("cCal").textContent = CFG.cal;
+  document.getElementById("yr").textContent = new Date().getFullYear();
 
-  function renderLogo(containerId){
-    var el = document.getElementById(containerId);
-    if(!el) return;
-    if(HOUSE_CONFIG.logoImg){
-      var img = document.createElement("img");
-      img.src = encodeURI(HOUSE_CONFIG.logoImg);
-      img.alt = HOUSE_CONFIG.nome;
-      img.onerror = function(){
-        el.innerHTML = HS_SVG + '<span class="brand-title">' + HOUSE_CONFIG.nome + '</span>';
-      };
-      el.appendChild(img);
-    } else {
-      el.innerHTML = HS_SVG + '<span class="brand-title">' + HOUSE_CONFIG.nome + '</span>';
-    }
+  const waUrl = "https://wa.me" + CFG.tel + "?text=" + encodeURIComponent(CFG.msg);
+  document.querySelectorAll("[data-wa]").forEach(el => el.href = waUrl);
+
+  const menuBtn = document.getElementById("menuBtn");
+  const navMenu = document.getElementById("navMenu");
+  menuBtn.onclick = () => navMenu.classList.toggle("open");
+  navMenu.querySelectorAll("a").forEach(a => a.onclick = () => navMenu.classList.remove("open"));
+
+  let idx = 0;
+  const hImg = document.getElementById("hImg");
+  const hTitle = document.getElementById("hTitle");
+  const hDesc = document.getElementById("hDesc");
+  const hThumbs = document.getElementById("hThumbs");
+
+  function showSlide(n){
+    idx = (n + CFG.casa.length) % CFG.casa.length;
+    const item = CFG.casa[idx];
+    hImg.src = encodeURI(item.f);
+    hImg.alt = item.t;
+    hTitle.textContent = item.t;
+    hDesc.textContent = item.d;
+    hThumbs.querySelectorAll(".thumb").forEach((b, i) => b.classList.toggle("act", i === idx));
   }
-  renderLogo("headerLogo");
-  renderLogo("footerLogo");
 
-  document.getElementById("recessBanner").textContent = HOUSE_CONFIG.avisoRecesso;
-  document.getElementById("contactCity").textContent = HOUSE_CONFIG.cidade;
-  document.getElementById("contactAddress").textContent = HOUSE_CONFIG.endereco;
-  document.getElementById("contactHours").textContent = HOUSE_CONFIG.horarios;
-  document.getElementById
+  CFG.casa.forEach((c, i) => {
+    const b = document.createElement("button");
+    b.className = "thumb";
+    b.innerHTML = '<img src="' + encodeURI(c.f) + '" alt="' + c.t + '"><span>' + c.t + '</span>';
+    b.onclick = () => showSlide(i);
+    hThumbs.appendChild(b);
+  });
+  showSlide(0);
+  document.getElementById("hPrev").onclick = () => showSlide(idx - 1);
+  document.getElementById("hNext").onclick = () => showSlide(idx + 1);
+
+  const evGrid = document.getElementById("evGrid");
+  const modal = document.getElementById("evModal");
+  const mTrack = document.getElementById("mTrack");
+
+  function openModal(i){
+    const e = CFG.eventos[i];
+    document.getElementById("mImg").src = encodeURI(e.img);
+    document.getElementById("mDate").textContent = e.d + " " + e.m + " " + e.a + " • " + e.sem;
+    document.getElementById("mTitle").textContent = e.tit;
+    document.getElementById("mTime").textContent = "🕒 " + e.hora;
+    document.getElementById("mLim").textContent = "👥 " + e.lim;
+    document.getElementById("mDress").textContent = "👔 " + e.traje;
+    document.getElementById("mLam").innerHTML = e.lam.map(p => "<p>" + p + "</p>").join("");
+    document.getElementById("mWa").href = "https://wa.me" + CFG.tel + "?text=" + encodeURIComponent("Olá! Gostaria de solicitar convite para " + e.tit + " (" + e.d + "/" + e.m + "/" + e.a + ") na House Swing.");
+    mTrack.innerHTML = "";
+    CFG.eventos.forEach((o, j) => {
+      const m = document.createElement("div");
+      m.className = "mini" + (j === i ? " act" : "");
+      m.innerHTML = '<img src="' + encodeURI(o.img) + '"><div><small>' + o.d + '/' + o.m + '</small><strong>' + o.tit + '</strong></div>';
+      m.onclick = () => openModal(j);
+      mTrack.appendChild(m);
+    });
+    modal.classList.add("open");
+  }
+
+  CFG.eventos.forEach((e, i) => {
+    const c = document.createElement("article");
+    c.className = "ev-card";
+    c.innerHTML = '<div class="ev-img"><img src="' + encodeURI(e.img) + '" alt="' + e.tit + '"><div class="ev-date"><strong>' + e.d + '</strong><span>' + e.m + '</span></div><div class="ev-lim">' + e.lim + '</div></div><div class="ev-body"><div><small>' + e.sem + ' • ' + e.a + '</small><h3>' + e.tit + '</h3><p>' + e.sub + '</p></div><span class="ev-cta">Ver lâmina completa →</span></div>';
+    c.onclick = () => openModal(i);
+    evGrid.appendChild(c);
+  });
+
+  document.getElementById("mClose").onclick = () => modal.classList.remove("open");
+  modal.onclick = e => { if(e.target === modal) modal.classList.remove("open"); };
+
+  const blogGrid = document.getElementById("blogGrid");
+  CFG.blog.forEach(b => {
+    const d = document.createElement("article");
+    d.className = "box-c";
+    d.innerHTML = '<small style="color:var(--gold);text-transform:uppercase;font-size:11px;font-weight:700">' + b.cat + '</small><h3 style="margin:8px 0 10px">' + b.tit + '</h3><p style="font-size:14px;color:var(--muted);margin-bottom:14px">' + b.res + '</p><small style="color:var(--gold-l)">Leitura: ' + b.t + '</small>';
+    blogGrid.appendChild(d);
+  });
+});
+</script>
+</body>
+</html>

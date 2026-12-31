@@ -6,10 +6,15 @@
 <title>House Swing | Encontros Liberais Privados no Tatuapé - ZL</title>
 <meta name="description" content="House Swing é uma residência privada no Tatuapé - ZL adaptada para encontros liberais exclusivos e quinzenais, restritos a até 10 casais e 5 mulheres solteiras convidados.">
 <meta name="theme-color" content="#080809">
-<link rel="icon" type="image/png" href="/logo-hs.png">
-<link rel="preconnect" href="https://googleapis.com">
-<link rel="preconnect" href="https://gstatic.com" crossorigin>
-<link href="https://googleapis.com" rel="stylesheet">
+<link rel="icon" type="image/png" href="logo-hs.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="House Swing | Encontros Liberais Privados no Tatuapé">
+<meta property="og:description" content="Residência privada no Tatuapé - ZL. Encontros quinzenais mediante convite. Maiores de 18 anos.">
+<meta name="rating" content="adult">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#080809;--bg-elev:#101013;--card:#141418;--gold:#D6BA82;--gold-l:#E8D3A7;--gold-d:#A88B52;--txt:#F5F2EB;--muted:#A39E93;--bdr:rgba(214,186,130,.25);--bdr-s:rgba(214,186,130,.55)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -139,6 +144,26 @@ footer{position:relative;background:#050506;border-top:1px solid var(--bdr);padd
   .menu.open{display:flex;flex-direction:column;position:absolute;top:82px;left:0;right:0;background:#080809;border-bottom:1px solid var(--bdr-s);padding:22px}
   .thumbs{grid-template-columns:repeat(2,1fr)}
 }
+section[id]{scroll-margin-top:82px}
+.logo span{white-space:nowrap}
+.menu a{white-space:nowrap}
+@media(min-width:960px) and (max-width:1199px){
+  .menu{display:none}.mob-btn{display:block}
+  .menu.open{display:flex;flex-direction:column;position:absolute;top:82px;left:0;right:0;background:#080809;border-bottom:1px solid var(--bdr-s);padding:22px}
+}
+@media(min-width:1200px){.nav .wrap{max-width:1360px}.menu{gap:16px}}
+@media(max-width:640px){
+  .wrap{padding:0 16px}
+  .logo img{height:46px}
+  .nav .logo span{display:none}
+  .nav .btn-g{padding:10px 14px;font-size:11px}
+  .frame{aspect-ratio:auto;overflow:visible}
+  .frame img{aspect-ratio:16/9;height:auto;border-radius:6px}
+  .cap{position:static;background:none;padding:14px 10px 6px}
+  .c-btn{top:28vw;width:36px;height:36px}
+  .c-prev{left:8px}.c-next{right:8px}
+  footer{padding-bottom:90px}
+}
 </style>
 </head>
 <body>
@@ -225,7 +250,7 @@ footer{position:relative;background:#050506;border-top:1px solid var(--bdr);padd
       </div>
       <div class="stage">
         <div class="frame">
-          <img id="hImg" src="" alt="">
+          <img id="hImg" src="ambientes/sala-01.jpg" alt="Sala de Convivência">
           <button class="c-btn c-prev" id="hPrev" aria-label="Anterior">‹</button>
           <button class="c-btn c-next" id="hNext" aria-label="Próxima">›</button>
           <div class="cap"><h3 id="hTitle"></h3><p id="hDesc"></p></div>
@@ -239,7 +264,7 @@ footer{position:relative;background:#050506;border-top:1px solid var(--bdr);padd
     <div class="wrap">
       <div class="head">
         <h2>Agenda Quinzenal 2027</h2>
-        <p>Estamos em recesso até <strong>09/01/2027</strong>. Confira abaixo os próximos encontros confirmados e clique no flyer para ler a lâmina completa.</p>
+        <p><span class="so-recesso">Estamos em recesso até <strong>09/01/2027</strong>. </span>Confira abaixo os próximos encontros confirmados e clique no flyer para ler a lâmina completa.</p>
       </div>
       <div class="ev-grid" id="evGrid"></div>
     </div>
@@ -284,7 +309,7 @@ footer{position:relative;background:#050506;border-top:1px solid var(--bdr);padd
         <div>
           <div class="eye">Lista de Convidados 2027</div>
           <h2 style="font-family:'Cinzel',serif;font-size:30px;color:var(--gold);margin-bottom:12px">Solicite seu Convite</h2>
-          <p style="color:#C8C3B8">Estamos em recesso até 09/01/2027, mas já estamos organizando a lista de convidados para a reabertura em 16/01, 30/01 e o Baile de Máscaras de Carnaval em 09/02. Fale conosco pelo WhatsApp.</p>
+          <p style="color:#C8C3B8"><span class="so-recesso">Estamos em recesso até 09/01/2027. </span>Já estamos organizando a lista de convidados para 16/01, 30/01 e o Baile de Máscaras de Carnaval em 06/02. Fale conosco pelo WhatsApp.</p>
           <div class="c-det">
             <div><strong>Formato:</strong> <span id="cFmt"></span></div>
             <div><strong>Localização:</strong> <span id="cLoc"></span></div>
@@ -307,7 +332,7 @@ footer{position:relative;background:#050506;border-top:1px solid var(--bdr);padd
       <div><a href="#home" class="logo" id="botLogo"></a><p style="font-size:13px;color:var(--muted);margin-top:14px">Residência privada no Tatuapé - ZL adaptada para encontros liberais quinzenais. Exclusivo para até 10 casais e 5 mulheres solteiras.</p></div>
       <div class="f-col"><h4>A Residência</h4><ul><li><a href="#home">Início</a></li><li><a href="#quem-somos">Quem Somos</a></li><li><a href="#ambientes">Fotos da Casa</a></li><li><a href="#eventos">Agenda 2027</a></li></ul></div>
       <div class="f-col"><h4>Guia do Convidado</h4><ul><li><a href="#regras">Limite de Lotação</a></li><li><a href="#regras">Traje e Etiqueta</a></li><li><a href="#regras">Privacidade</a></li><li><a href="#faq">Dúvidas Frequentes</a></li></ul></div>
-      <div class="f-col"><h4>Encontros 2027</h4><ul><li><a href="#eventos">Reabertura 16/01</a></li><li><a href="#eventos">Velvet & Pole 30/01</a></li><li><a href="#eventos">Baile de Carnaval 09/02</a></li><li><a href="#eventos">Pós-Carnaval 20/02</a></li></ul></div>
+      <div class="f-col"><h4>Encontros 2027</h4><ul><li><a href="#eventos">Reabertura 16/01</a></li><li><a href="#eventos">Velvet & Pole 30/01</a></li><li><a href="#eventos">Baile de Carnaval 06/02</a></li><li><a href="#eventos">Pós-Carnaval 20/02</a></li></ul></div>
       <div class="f-col"><h4>Atendimento</h4><ul><li><a href="#contato">Solicitar Convite</a></li><li><a data-wa target="_blank" rel="noopener">WhatsApp Oficial</a></li><li><a href="#regras">Sigilo Residencial</a></li></ul></div>
     </div>
     <div class="f-bot">
@@ -320,9 +345,9 @@ footer{position:relative;background:#050506;border-top:1px solid var(--bdr);padd
 
 <div class="modal" id="evModal">
   <div class="m-box">
-    <button class="m-close" id="mClose">×</button>
+    <button class="m-close" id="mClose" aria-label="Fechar">×</button>
     <div class="m-main">
-      <div class="m-poster"><img id="mImg" src="" alt=""></div>
+      <div class="m-poster"><img id="mImg" alt=""></div>
       <div class="m-sheet">
         <small style="color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase" id="mDate"></small>
         <h2 id="mTitle"></h2>
@@ -339,29 +364,29 @@ footer{position:relative;background:#050506;border-top:1px solid var(--bdr);padd
 
 <script>
 const CFG = {
-  tel: "551186558346",
+  tel: "5511986558346",
   msg: "Olá! Vim pelo site da House Swing e gostaria de solicitar convite e informações sobre os encontros privados.",
   recesso: "✨ Em recesso até 09/01/2027 • Reservas e convites abertos para a temporada 2027 (Limite: 10 casais e 5 solteiras)",
   fmt: "Residência Privada • Limite de 10 casais e 5 solteiras",
   loc: "Tatuapé - ZL, São Paulo - SP (endereço exato enviado após confirmação)",
   cal: "Encontros quinzenais aos sábados e datas especiais • A partir das 22h00",
   casa: [
-    { t: "Sala de Convivência 01", d: "Sala principal climatizada com iluminação intimista e som ambiente envolvente.", f: "/sala 01.jpg" },
-    { t: "Sala & Pole Dance 02", d: "Segundo ambiente integrado com palco e pole dance central para entreter os convidados.", f: "/sala 02.jpg" },
-    { t: "Cozinha & American Bar", d: "Balcão exclusivo integrado à área social para drinks e coquetéis.", f: "/cozinha - bar.jpg" },
-    { t: "Suíte Master (Quarto 01)", d: "Primeiro quarto privativo amplo, climatizado e preparado com total discrição.", f: "/quarto 01.jpg" },
-    { t: "Quarto Privativo 02", d: "Segundo ambiente íntimo reservado para casais e solteiras.", f: "/quarto 02.jpg" },
-    { t: "Quarto Privativo 03", d: "Terceiro quarto reservado e silencioso para total privacidade.", f: "/quarto 03.jpg" },
-    { t: "Banheiro & Hidromassagem", d: "Toalete completo com banheira de hidromassagem à disposição dos convidados.", f: "/banheiro-hidro.jpg" },
-    { t: "Área de Lazer Externa", d: "Espaço externo reservado e discreto para relaxar entre um drink e outro.", f: "/área lazer.jpg" },
-    { t: "Área Gourmet & Churrasqueira", d: "Ambiente coberto na área externa para socializar com conforto.", f: "/área churrasqueira.jpg" },
-    { t: "Garagem Privativa", d: "Acesso discreto e seguro dentro da residência para sigilo dos veículos.", f: "/garagem.png" }
+    { t: "Sala de Convivência 01", d: "Sala principal climatizada com iluminação intimista e som ambiente envolvente.", f: "ambientes/sala-01.jpg" },
+    { t: "Sala & Pole Dance 02", d: "Segundo ambiente integrado com palco e pole dance central para entreter os convidados.", f: "ambientes/sala-02.jpg" },
+    { t: "Cozinha & American Bar", d: "Balcão exclusivo integrado à área social para drinks e coquetéis.", f: "ambientes/cozinha-bar.jpg" },
+    { t: "Suíte Master (Quarto 01)", d: "Primeiro quarto privativo amplo, climatizado e preparado com total discrição.", f: "ambientes/quarto-01.jpg" },
+    { t: "Quarto Privativo 02", d: "Segundo ambiente íntimo reservado para casais e solteiras.", f: "ambientes/quarto-02.jpg" },
+    { t: "Quarto Privativo 03", d: "Terceiro quarto reservado e silencioso para total privacidade.", f: "ambientes/quarto-03.jpg" },
+    { t: "Banheiro & Hidromassagem", d: "Toalete completo com banheira de hidromassagem à disposição dos convidados.", f: "ambientes/banheiro-hidro.jpg" },
+    { t: "Área de Lazer Externa", d: "Espaço externo reservado e discreto para relaxar entre um drink e outro.", f: "ambientes/area-lazer.jpg" },
+    { t: "Área Gourmet & Churrasqueira", d: "Ambiente coberto na área externa para socializar com conforto.", f: "ambientes/area-churrasqueira.jpg" },
+    { t: "Garagem Privativa", d: "Acesso discreto e seguro dentro da residência para sigilo dos veículos.", f: "ambientes/garagem.jpg" }
   ],
   eventos: [
-    { d: "16", m: "JAN", a: "2027", sem: "Sábado", tit: "Reabertura 2027: Encontro Privado", sub: "Primeiro encontro quinzenal do ano após o recesso da casa", traje: "Esporte fino ou social elegante.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "/flyer-16jan.jpg", lam: ["🥂 REABERTURA DA TEMPORADA 2027 — HOUSE SWING 🥂", "Após nosso recesso até 09/01/2027, abrimos novamente nossa residência no Tatuapé - ZL para um encontro íntimo e selecionado.", "🏡 O Espaço: Casa residencial adaptada com ampla sala, american bar, pole dance, 03 quartos privativos, hidro e área externa.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível no bar) | Mulheres Solteiras R$ 50,00 (100% consumível no bar).", "👥 Lotação: Restrito a 10 casais e 5 mulheres solteiras convidados. Solicite aprovação pelo WhatsApp oficial."] },
-    { d: "30", m: "JAN", a: "2027", sem: "Sábado", tit: "Encontro Quinzenal: Velvet & Pole", sub: "Noite de integração no american bar e apresentações no pole dance", traje: "Social ou esporte fino em tons escuros.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "/flyer-30jan.jpg", lam: ["🔥 ENCONTRO QUINZENAL: VELVET & POLE — HOUSE SWING 🔥", "Uma noite acolhedora entre amigos liberais longe da lotação das casas noturnas.", "🍸 American Bar & Sala: Drinks preparados na hora e palco com pole dance liberado.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível) | Mulheres Solteiras R$ 50,00 (100% consumível).", "👥 Lotação: Apenas 10 casais e 5 mulheres solteiras previamente confirmados."] },
-    { d: "09", m: "FEV", a: "2027", sem: "Terça de Carnaval", tit: "Carnaval: Baile de Máscaras Elegante", sub: "O mistério dos bailes venezianos em nosso encontro especial de Carnaval", traje: "Esporte fino ou gala sensual + máscara.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "/flyer-09fev.jpg", lam: ["🎭 CARNAVAL: BAILE DE MÁSCARAS ELEGANTE — HOUSE SWING 🎭", "Viva uma noite de Carnaval sofisticada, sensual e repleta de mistério em nossa residência privada no Tatuapé - ZL.", "✨ Clima Veneziano: Iluminação dourada, máscaras elegantes, drinks no american bar e pole dance.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível) | Mulheres Solteiras R$ 50,00 (100% consumível).", "👥 Vagas Limitadas: 10 casais e 5 solteiras convidados."] },
-    { d: "20", m: "FEV", a: "2027", sem: "Sábado", tit: "Pós-Carnaval: Folia Privada", sub: "A ressaca mais desejada da temporada em clima descontraído e sensual", traje: "Esporte fino com toque festivo.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "/flyer-20fev.jpg", lam: ["✨ PÓS-CARNAVAL: FOLIA PRIVADA — HOUSE SWING ✨", "Para encerrar fevereiro em grande estilo, preparamos nossa edição Pós-Carnaval Folia.", "🍹 Coquetelaria & Área Externa: Drinks no american bar, churrasqueira e pole dance na sala.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível) | Mulheres Solteiras R$ 50,00 (100% consumível).", "👥 Lotação Máxima: 10 casais e 5 mulheres solteiras mediante convite."] }
+    { d: "16", m: "JAN", a: "2027", sem: "Sábado", tit: "Reabertura 2027: Encontro Privado", sub: "Primeiro encontro quinzenal do ano após o recesso da casa", traje: "Esporte fino ou social elegante.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "banners/flyer-16jan.jpg", lam: ["🥂 REABERTURA DA TEMPORADA 2027 — HOUSE SWING 🥂", "Após nosso recesso até 09/01/2027, abrimos novamente nossa residência no Tatuapé - ZL para um encontro íntimo e selecionado.", "🏡 O Espaço: Casa residencial adaptada com ampla sala, american bar, pole dance, 03 quartos privativos, hidro e área externa.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível no bar) | Mulheres Solteiras R$ 50,00 (100% consumível no bar).", "👥 Lotação: Restrito a 10 casais e 5 mulheres solteiras convidados. Solicite aprovação pelo WhatsApp oficial."] },
+    { d: "30", m: "JAN", a: "2027", sem: "Sábado", tit: "Encontro Quinzenal: Velvet & Pole", sub: "Noite de integração no american bar e apresentações no pole dance", traje: "Social ou esporte fino em tons escuros.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "banners/flyer-30jan.jpg", lam: ["🔥 ENCONTRO QUINZENAL: VELVET & POLE — HOUSE SWING 🔥", "Uma noite acolhedora entre amigos liberais longe da lotação das casas noturnas.", "🍸 American Bar & Sala: Drinks preparados na hora e palco com pole dance liberado.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível) | Mulheres Solteiras R$ 50,00 (100% consumível).", "👥 Lotação: Apenas 10 casais e 5 mulheres solteiras previamente confirmados."] },
+    { d: "06", m: "FEV", a: "2027", sem: "Sábado de Carnaval", tit: "Carnaval: Baile de Máscaras Elegante", sub: "O mistério dos bailes venezianos em nosso encontro especial de Carnaval", traje: "Esporte fino ou gala sensual + máscara.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "banners/flyer-06fev.jpg", lam: ["🎭 CARNAVAL: BAILE DE MÁSCARAS ELEGANTE — HOUSE SWING 🎭", "Viva uma noite de Carnaval sofisticada, sensual e repleta de mistério em nossa residência privada no Tatuapé - ZL.", "✨ Clima Veneziano: Iluminação dourada, máscaras elegantes, drinks no american bar e pole dance.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível) | Mulheres Solteiras R$ 50,00 (100% consumível).", "👥 Vagas Limitadas: 10 casais e 5 solteiras convidados."] },
+    { d: "20", m: "FEV", a: "2027", sem: "Sábado", tit: "Pós-Carnaval: Folia Privada", sub: "A ressaca mais desejada da temporada em clima descontraído e sensual", traje: "Esporte fino com toque festivo.", hora: "A partir das 22h00", lim: "Restrito a 10 casais e 5 solteiras", img: "banners/flyer-20fev.jpg", lam: ["✨ PÓS-CARNAVAL: FOLIA PRIVADA — HOUSE SWING ✨", "Para encerrar fevereiro em grande estilo, preparamos nossa edição Pós-Carnaval Folia.", "🍹 Coquetelaria & Área Externa: Drinks no american bar, churrasqueira e pole dance na sala.", "💳 Valores Consumíveis: Casal R$ 150,00 (100% consumível) | Mulheres Solteiras R$ 50,00 (100% consumível).", "👥 Lotação Máxima: 10 casais e 5 mulheres solteiras mediante convite."] }
   ],
   blog: [
     { cat: "Encontros Privados", tit: "Casa aberta ou encontro privado em residência: qual a diferença?", res: "Entenda por que encontros limitados a poucos casais e solteiras oferecem mais acolhimento e segurança.", t: "5 min" },
@@ -371,16 +396,20 @@ const CFG = {
 };
 
 document.addEventListener("DOMContentLoaded", function(){
-  const logoHtml = '<img src="/logo-hs.png" alt="House Swing"><span>HOUSE SWING</span>';
+  const logoHtml = '<img src="logo-hs.png" alt="House Swing"><span>HOUSE SWING</span>';
   document.getElementById("topLogo").innerHTML = logoHtml;
   document.getElementById("botLogo").innerHTML = logoHtml;
   document.getElementById("recessBar").textContent = CFG.recesso;
+  if (new Date() >= new Date("2027-01-10T00:00:00-03:00")) {
+    document.getElementById("recessBar").textContent = "✨ Reservas e convites abertos para a temporada 2027 (Limite: 10 casais e 5 solteiras)";
+    document.querySelectorAll(".so-recesso").forEach(el => el.remove());
+  }
   document.getElementById("cFmt").textContent = CFG.fmt;
   document.getElementById("cLoc").textContent = CFG.loc;
   document.getElementById("cCal").textContent = CFG.cal;
   document.getElementById("yr").textContent = new Date().getFullYear();
 
-  const waUrl = "https://wa.me" + CFG.tel + "?text=" + encodeURIComponent(CFG.msg);
+  const waUrl = "https://wa.me/" + CFG.tel + "?text=" + encodeURIComponent(CFG.msg);
   document.querySelectorAll("[data-wa]").forEach(el => el.href = waUrl);
 
   const menuBtn = document.getElementById("menuBtn");
@@ -407,7 +436,7 @@ document.addEventListener("DOMContentLoaded", function(){
   CFG.casa.forEach((c, i) => {
     const b = document.createElement("button");
     b.className = "thumb";
-    b.innerHTML = '<img src="' + encodeURI(c.f) + '" alt="' + c.t + '"><span>' + c.t + '</span>';
+    b.innerHTML = '<img loading="lazy" src="' + encodeURI(c.f) + '" alt="' + c.t + '"><span>' + c.t + '</span>';
     b.onclick = () => showSlide(i);
     hThumbs.appendChild(b);
   });
@@ -428,28 +457,34 @@ document.addEventListener("DOMContentLoaded", function(){
     document.getElementById("mLim").textContent = "👥 " + e.lim;
     document.getElementById("mDress").textContent = "👔 " + e.traje;
     document.getElementById("mLam").innerHTML = e.lam.map(p => "<p>" + p + "</p>").join("");
-    document.getElementById("mWa").href = "https://wa.me" + CFG.tel + "?text=" + encodeURIComponent("Olá! Gostaria de solicitar convite para " + e.tit + " (" + e.d + "/" + e.m + "/" + e.a + ") na House Swing.");
+    document.getElementById("mWa").href = "https://wa.me/" + CFG.tel + "?text=" + encodeURIComponent("Olá! Gostaria de solicitar convite para " + e.tit + " (" + e.d + "/" + e.m + "/" + e.a + ") na House Swing.");
     mTrack.innerHTML = "";
     CFG.eventos.forEach((o, j) => {
       const m = document.createElement("div");
       m.className = "mini" + (j === i ? " act" : "");
-      m.innerHTML = '<img src="' + encodeURI(o.img) + '"><div><small>' + o.d + '/' + o.m + '</small><strong>' + o.tit + '</strong></div>';
+      m.innerHTML = '<img src="' + encodeURI(o.img) + '" alt="' + o.tit + '"><div><small>' + o.d + '/' + o.m + '</small><strong>' + o.tit + '</strong></div>';
       m.onclick = () => openModal(j);
       mTrack.appendChild(m);
     });
     modal.classList.add("open");
+    modal.scrollTop = 0;
+    document.body.style.overflow = "hidden";
   }
 
   CFG.eventos.forEach((e, i) => {
     const c = document.createElement("article");
     c.className = "ev-card";
-    c.innerHTML = '<div class="ev-img"><img src="' + encodeURI(e.img) + '" alt="' + e.tit + '"><div class="ev-date"><strong>' + e.d + '</strong><span>' + e.m + '</span></div><div class="ev-lim">' + e.lim + '</div></div><div class="ev-body"><div><small>' + e.sem + ' • ' + e.a + '</small><h3>' + e.tit + '</h3><p>' + e.sub + '</p></div><span class="ev-cta">Ver lâmina completa →</span></div>';
+    c.innerHTML = '<div class="ev-img"><img loading="lazy" src="' + encodeURI(e.img) + '" alt="' + e.tit + '"><div class="ev-date"><strong>' + e.d + '</strong><span>' + e.m + '</span></div><div class="ev-lim">' + e.lim + '</div></div><div class="ev-body"><div><small>' + e.sem + ' • ' + e.a + '</small><h3>' + e.tit + '</h3><p>' + e.sub + '</p></div><span class="ev-cta">Ver lâmina completa →</span></div>';
+    c.tabIndex = 0;
     c.onclick = () => openModal(i);
+    c.onkeydown = ev => { if (ev.key === "Enter") openModal(i); };
     evGrid.appendChild(c);
   });
 
-  document.getElementById("mClose").onclick = () => modal.classList.remove("open");
-  modal.onclick = e => { if(e.target === modal) modal.classList.remove("open"); };
+  const closeModal = () => { modal.classList.remove("open"); document.body.style.overflow = ""; };
+  document.getElementById("mClose").onclick = closeModal;
+  modal.onclick = e => { if (e.target === modal) closeModal(); };
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
 
   const blogGrid = document.getElementById("blogGrid");
   CFG.blog.forEach(b => {

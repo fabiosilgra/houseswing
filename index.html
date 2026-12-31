@@ -35,7 +35,6 @@ const HOUSE_CONFIG = {
     x: "https://x.com"
   },
 
-  /* FOTOS DOS AMBIENTES DA CASA — Suba sala.jpg, bar.jpg, quartos.jpg e externa.jpg no GitHub */
   ambientes: [
     {
       titulo: "Ampla Sala de Convivência (Ambiente 01)",
@@ -89,7 +88,6 @@ const HOUSE_CONFIG = {
     }
   ],
 
-  /* AGENDA QUINZENAL 2027 — Trocaremos os banners pelos flyers oficiais assim que você confirmar os valores */
   eventos: [
     {
       id: "reabertura-janeiro",
@@ -354,9 +352,8 @@ header.navbar{
   align-items:center;
   padding:80px 0;
   background:
-    radial-gradient(circle at 75% 35%, rgba(214,186,130,0.14) 0%, rgba(8,8,9,0.93) 55%),
-    linear-gradient(to right, #080809 42%, rgba(8,8,9,0.65) 100%),
-    url('https://unsplash.com') center/cover no-repeat;
+    radial-gradient(circle at 75% 35%, rgba(214,186,130,0.16) 0%, rgba(8,8,9,0.95) 60%),
+    linear-gradient(135deg, #080809 35%, #16120B 100%);
   border-bottom:1px solid var(--border);
 }
 .hero-content{max-width:680px}
@@ -548,7 +545,7 @@ section.sec-alt{background:var(--bg-elevated)}
 
 .house-thumbs{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(5,1fr);
   gap:14px;
   margin-top:18px;
 }
@@ -1407,14 +1404,15 @@ footer.site-footer{
 </a>
 
 <script>
-(function(){
+document.addEventListener("DOMContentLoaded", function(){
   var HS_SVG = '<svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><path d="M100 14L22 58L32 62L100 26L168 62L178 58L100 14Z" fill="#D6BA82"/><path d="M52 58H68V154H52V58Z" fill="#D6BA82"/><path d="M132 58H148V154H132V58Z" fill="#D6BA82"/><path d="M64 98H102V112H64V98Z" fill="#D6BA82"/><path d="M128 54C118 46 105 42 92 44C74 47 64 60 66 76C68 92 84 99 102 107C119 115 129 122 128 136C127 149 114 157 98 156C83 155 71 147 64 136L58 148C68 160 83 166 100 166C124 166 142 152 142 132C142 113 127 104 108 95C91 87 80 81 80 69C80 58 90 52 103 53C113 54 121 59 126 65L128 54Z" fill="#E8D3A7" stroke="#080809" stroke-width="3"/></svg>';
 
   function renderLogo(containerId){
     var el = document.getElementById(containerId);
+    if(!el) return;
     if(HOUSE_CONFIG.logoImg){
       var img = document.createElement("img");
-      img.src = HOUSE_CONFIG.logoImg;
+      img.src = encodeURI(HOUSE_CONFIG.logoImg);
       img.alt = HOUSE_CONFIG.nome;
       img.onerror = function(){
         el.innerHTML = HS_SVG + '<span class="brand-title">' + HOUSE_CONFIG.nome + '</span>';
@@ -1431,8 +1429,4 @@ footer.site-footer{
   document.getElementById("contactCity").textContent = HOUSE_CONFIG.cidade;
   document.getElementById("contactAddress").textContent = HOUSE_CONFIG.endereco;
   document.getElementById("contactHours").textContent = HOUSE_CONFIG.horarios;
-  document.getElementById("yearNow").textContent = new Date().getFullYear();
-
-  var waBase = "https://whatsapp.com" + HOUSE_CONFIG.whatsapp.numero + "&text=";
-  var defaultWaUrl = waBase + encodeURIComponent(HOUSE_CONFIG.whatsapp.mensagem);
-  document.
+  document.getElementById

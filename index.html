@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>House Swing | Encontros Liberais Privados para Casais e Solteiras</title>
-<meta name="description" content="House Swing é uma residência privada adaptada para encontros liberais exclusivos e quinzenais, restritos a até 10 casais e 5 mulheres solteiras convidados. Elegância, discrição e segurança.">
-<meta name="keywords" content="encontro liberal privado, festa privada casais, house swing, clube privado liberal, baile de máscaras liberal, encontro quinzenal swing">
+<title>House Swing | Encontros Liberais Privados no Tatuapé - ZL</title>
+<meta name="description" content="House Swing é uma residência privada no Tatuapé - ZL adaptada para encontros liberais exclusivos e quinzenais, restritos a até 10 casais e 5 mulheres solteiras convidados.">
+<meta name="keywords" content="encontro liberal privado, festa privada casais, house swing, tatuape zl, baile de máscaras liberal, encontro quinzenal swing">
 <meta name="theme-color" content="#080809">
 <link rel="icon" type="image/png" href="/logo-hs.png">
 <link rel="apple-touch-icon" href="/logo-hs.png">
 <meta property="og:title" content="House Swing | Encontros Privados para Convidados">
-<meta property="og:description" content="Residência privada com 3 quartos, american bar, pole dance e área externa para encontros quinzenais de até 10 casais e 5 solteiras.">
+<meta property="og:description" content="Residência privada no Tatuapé - ZL com 3 quartos, american bar, pole dance e área externa para encontros quinzenais de até 10 casais e 5 solteiras.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 
@@ -24,40 +24,72 @@ const HOUSE_CONFIG = {
   logoImg: "/logo-hs.png",
   avisoRecesso: "✨ Em recesso até 09/01/2027 • Reservas e convites abertos para a temporada 2027 (Limite: 10 casais e 5 solteiras)",
   whatsapp: {
-    numero: "5511947485529",
+    numero: "551186558346",
     mensagem: "Olá! Vim pelo site da House Swing e gostaria de solicitar convite e informações sobre os encontros privados."
   },
-  cidade: "Residência Privada • São Paulo, SP",
-  endereco: "Endereço residencial exclusivo enviado apenas aos convidados confirmados",
+  cidade: "Residência Privada • Limite de 10 casais e 5 solteiras",
+  endereco: "Tatuapé - ZL, São Paulo - SP (endereço exato enviado após confirmação)",
   horarios: "Encontros quinzenais aos sábados e datas especiais • A partir das 22h00",
   redes: {
     instagram: "https://instagram.com",
     x: "https://x.com"
   },
 
+  /* FOTOS DOS AMBIENTES DA CASA — Suba sala.jpg, bar.jpg, quartos.jpg e externa.jpg no GitHub */
   ambientes: [
     {
-      titulo: "Ampla Sala & Pole Dance Central",
-      descricao: "Ambiente principal climatizado com iluminação intimista, som ambiente envolvente e palco com pole dance para entreter os convidados.",
-      foto: "https://unsplash.com"
+      titulo: "Ampla Sala de Convivência (Ambiente 01)",
+      descricao: "Sala principal climatizada com iluminação intimista, som ambiente envolvente e espaço ideal para integração.",
+      foto: "/sala 01.jpg"
     },
     {
-      titulo: "American Bar Exclusivo",
-      descricao: "Balcão integrado à sala com coquetelaria selecionada, drinks autorais e espaço perfeito para quebrar o gelo entre os casais.",
-      foto: "https://unsplash.com"
+      titulo: "Sala de Estar & Pole Dance (Ambiente 02)",
+      descricao: "Segundo ambiente integrado da sala com palco e pole dance central para entreter os convidados.",
+      foto: "/sala 02.jpg"
     },
     {
-      titulo: "Suíte & Quartos Privativos (03 Quartos)",
-      descricao: "Três quartos confortáveis, reservados e higienizados continuamente para total privacidade dos casais e solteiras.",
-      foto: "https://unsplash.com"
+      titulo: "Cozinha & American Bar",
+      descricao: "Balcão exclusivo integrado à área social para drinks, coquetéis e conversas descontraídas.",
+      foto: "/cozinha - bar.jpg"
     },
     {
-      titulo: "Área Externa & Lounge ao Ar Livre",
-      descricao: "Espaço externo reservado e discreto para conversar, relaxar entre um drink e outro e aproveitar a noite com tranquilidade.",
-      foto: "https://unsplash.com"
+      titulo: "Suíte Master (Quarto 01)",
+      descricao: "Primeiro quarto privativo amplo, climatizado e preparado com total conforto e discrição.",
+      foto: "/quarto 01.jpg"
+    },
+    {
+      titulo: "Quarto Privativo 02",
+      descricao: "Segundo ambiente íntimo reservado para casais e solteiras com higienização contínua.",
+      foto: "/quarto 02.jpg"
+    },
+    {
+      titulo: "Quarto Privativo 03",
+      descricao: "Terceiro quarto reservado e silencioso, garantindo total privacidade durante os encontros.",
+      foto: "/quarto 03.jpg"
+    },
+    {
+      titulo: "Banheiro & Hidromassagem",
+      descricao: "Toalete completo com banheira de hidromassagem e acabamentos sofisticados à disposição dos convidados.",
+      foto: "/banheiro-hidro.jpg"
+    },
+    {
+      titulo: "Área de Lazer Externa",
+      descricao: "Espaço externo reservado e discreto para relaxar entre um drink e outro.",
+      foto: "/área lazer.jpg"
+    },
+    {
+      titulo: "Área Gourmet & Churrasqueira",
+      descricao: "Ambiente coberto na área externa para socializar com conforto e privacidade.",
+      foto: "/área churrasqueira.jpg"
+    },
+    {
+      titulo: "Garagem Privativa",
+      descricao: "Acesso discreto e seguro dentro da residência para total sigilo dos veículos dos convidados.",
+      foto: "/garagem.png"
     }
   ],
 
+  /* AGENDA QUINZENAL 2027 — Trocaremos os banners pelos flyers oficiais assim que você confirmar os valores */
   eventos: [
     {
       id: "reabertura-janeiro",
@@ -70,14 +102,14 @@ const HOUSE_CONFIG = {
       traje: "Esporte fino ou social elegante.",
       horario: "A partir das 22h00",
       lotacao: "Restrito a 10 casais e 5 solteiras",
-      banner: "https://unsplash.com",
+      banner: "/flyer-16jan.jpg",
       lamina: [
         "🥂 REABERTURA DA TEMPORADA 2027 — HOUSE SWING 🥂",
-        "Após nosso recesso até 09/01/2027, abrimos novamente as portas da nossa residência para um encontro íntimo, selecionado e acolhedor.",
+        "Após nosso recesso até 09/01/2027, abrimos novamente as portas da nossa residência no Tatuapé - ZL para um encontro íntimo, selecionado e acolhedor.",
         "🏡 O Espaço: Casa residencial adaptada pelo casal anfitrião com ampla sala, american bar, pole dance para entreter os convidados, 03 quartos privativos e área externa.",
         "👥 Lotação Exclusiva: Evento fechado apenas para convidados, rigorosamente limitado a 10 casais e 5 mulheres solteiras.",
         "👗 Dress Code: Esporte fino elegante. Não é permitida a entrada com trajes esportivos ou chinelos.",
-        "🎟️ Convites e Valores: Para solicitar aprovação na lista de convidados e consultar os valores de contribuição desta edição, fale diretamente com o casal anfitrião pelo WhatsApp oficial."
+        "🎟️ Convites e Lista: Fale diretamente com o casal anfitrião pelo WhatsApp oficial para confirmar sua presença."
       ]
     },
     {
@@ -91,14 +123,14 @@ const HOUSE_CONFIG = {
       traje: "Social ou esporte fino em tons escuros.",
       horario: "A partir das 22h00",
       lotacao: "Restrito a 10 casais e 5 solteiras",
-      banner: "https://unsplash.com",
+      banner: "/flyer-30jan.jpg",
       lamina: [
         "🔥 ENCONTRO QUINZENAL: VELVET & POLE — HOUSE SWING 🔥",
         "Uma noite pensada para quem prefere o clima acolhedor de uma reunião privada entre amigos liberais em vez de grandes casas noturnas.",
         "🍸 American Bar & Sala: Drinks preparados na hora e palco central com pole dance liberado para performances espontâneas dos convidados.",
         "🛏️ Privacidade: 03 quartos climatizados à disposição dos casais e solteiras com total discrição.",
         "🔒 Acesso Restrito: Apenas 10 casais e 5 mulheres solteiras previamente confirmados.",
-        "🎟️ Convites e Valores: Consulte disponibilidade de vagas e valores diretamente com a casa pelo WhatsApp."
+        "🎟️ Convites e Lista: Consulte disponibilidade de vagas diretamente com a casa pelo WhatsApp."
       ]
     },
     {
@@ -112,14 +144,14 @@ const HOUSE_CONFIG = {
       traje: "Esporte fino ou gala sensual + máscara veneziana.",
       horario: "A partir das 22h00",
       lotacao: "Restrito a 10 casais e 5 solteiras",
-      banner: "https://unsplash.com",
+      banner: "/flyer-09fev.jpg",
       lamina: [
         "🎭 CARNAVAL: BAILE DE MÁSCARAS ELEGANTE — HOUSE SWING 🎭",
-        "Fuja da agitação tradicional e viva uma noite de Carnaval sofisticada, sensual e repleta de mistério em nossa residência privada.",
+        "Fuja da agitação tradicional e viva uma noite de Carnaval sofisticada, sensual e repleta de mistério em nossa residência privada no Tatuapé - ZL.",
         "✨ Clima Veneziano: Iluminação dourada, máscaras elegantes, drinks especiais no american bar e música envolvente na sala principal.",
         "💃 Pole Dance & Integração: Entretenimento na sala e acesso livre aos 03 quartos privativos e área externa.",
         "👥 Vagas Limitadíssimas: Apenas 10 casais e 5 solteiras convidados.",
-        "🎟️ Convites e Valores: Entre em contato diretamente pelo WhatsApp oficial para reservar sua vaga e consultar os valores."
+        "🎟️ Convites e Lista: Entre em contato diretamente pelo WhatsApp oficial para reservar sua vaga."
       ]
     },
     {
@@ -133,14 +165,14 @@ const HOUSE_CONFIG = {
       traje: "Esporte fino com toque festivo ou brilho.",
       horario: "A partir das 22h00",
       lotacao: "Restrito a 10 casais e 5 solteiras",
-      banner: "https://unsplash.com",
+      banner: "/flyer-20fev.jpg",
       lamina: [
         "✨ PÓS-CARNAVAL: FOLIA PRIVADA — HOUSE SWING ✨",
         "Para encerrar o mês de fevereiro em grande estilo, preparamos nossa edição Pós-Carnaval Folia com clima leve, elegante e muito envolvente.",
         "🍹 Coquetelaria & Área Externa: Drinks refrescantes no american bar, bate-papo na área externa e animação garantida no pole dance da sala.",
         "🤝 Respeito e Discrição: Proibido o uso de celulares nas áreas de convivência e quartos.",
         "👥 Lotação Máxima: 10 casais e 5 mulheres solteiras mediante convite.",
-        "🎟️ Convites e Valores: Fale diretamente com o casal anfitrião pelo WhatsApp para consultar valores e confirmar presença."
+        "🎟️ Convites e Lista: Fale diretamente com o casal anfitrião pelo WhatsApp para confirmar presença."
       ]
     }
   ],
@@ -469,6 +501,7 @@ section.sec-alt{background:var(--bg-elevated)}
   overflow:hidden;
   border-radius:6px;
   border:1px solid rgba(214,186,130,0.35);
+  background:#0c0c0e;
 }
 .house-frame img{
   width:100%;
@@ -1071,13 +1104,13 @@ footer.site-footer{
       <div class="hero-content">
         <div class="eyebrow">Encontros Privados & Quinzenais</div>
         <h1>Exclusividade, intimidade e liberdade na <span>House Swing</span></h1>
-        <p>Uma residência privada adaptada pelo casal anfitrião para encontros liberais fechados apenas para convidados. Um ambiente seletivo, elegante e seguro para casais e mulheres solteiras.</p>
+        <p>Uma residência privada no Tatuapé - ZL adaptada pelo casal anfitrião para encontros liberais fechados apenas para convidados. Um ambiente seletivo, elegante e seguro para casais e mulheres solteiras.</p>
 
         <div class="hero-badges">
           <span>✦ Limite de 10 Casais</span>
           <span>✦ Limite de 5 Solteiras</span>
           <span>✦ Encontros Quinzenais</span>
-          <span>✦ Somente Convidados</span>
+          <span>✦ Tatuapé - ZL</span>
         </div>
 
         <div class="hero-actions">
@@ -1098,7 +1131,7 @@ footer.site-footer{
       <div class="about-grid">
         <div class="about-text">
           <h3>O acolhimento de uma residência particular com a elegância de um baile privado</h3>
-          <p>A <strong>House Swing</strong> nasceu do desejo de um casal anfitrião de reunir casais liberais e mulheres solteiras em um ambiente verdadeiramente reservado, longe da impessoalidade e da lotação das casas noturnas convencionais.</p>
+          <p>A <strong>House Swing</strong> nasceu do desejo de um casal anfitrião de reunir casais liberais e mulheres solteiras em um ambiente verdadeiramente reservado no Tatuapé - ZL, longe da impessoalidade e da lotação das casas noturnas convencionais.</p>
           <p>Nossa casa residencial foi cuidadosamente adaptada para receber com conforto um grupo restrito de convidados a cada quinzena. Aqui, todos se conhecem pelo nome, conversam no american bar, se divertem no pole dance da sala e desfrutam de total privacidade.</p>
 
           <div class="pillars">
@@ -1190,7 +1223,7 @@ footer.site-footer{
           <ul>
             <li>O não é sempre não. Respeito absoluto ao ritmo e aos limites de cada convidado.</li>
             <li>Uso de celulares e câmeras estritamente proibido nas áreas sociais e nos 03 quartos.</li>
-            <li>O endereço da residência é confidencial e não deve ser compartilhado com terceiros.</li>
+            <li>O endereço exato no Tatuapé - ZL é confidencial e não deve ser compartilhado com terceiros.</li>
             <li>Entrada permitida somente para maiores de 18 anos.</li>
           </ul>
         </div>
@@ -1199,7 +1232,7 @@ footer.site-footer{
           <h3>Traje e Contribuição</h3>
           <ul>
             <li>Traje esporte fino ou social elegante obrigatório (evite roupas esportivas ou chinelos).</li>
-            <li>Os valores de contribuição do encontro e detalhes do american bar são informados diretamente pelo WhatsApp oficial.</li>
+            <li>Os valores de contribuição do encontro e detalhes do american bar constam nos flyers e no WhatsApp oficial.</li>
             <li>Em noites temáticas, como o Baile de Máscaras de Carnaval, o uso de máscara é altamente recomendado.</li>
           </ul>
         </div>
@@ -1217,7 +1250,7 @@ footer.site-footer{
       <div class="faq-list">
         <details class="faq-item" open>
           <summary>Posso ir sem convite ou decidir na hora?</summary>
-          <p>Não. Como a House Swing funciona em uma residência particular com limite de 10 casais e 5 solteiras, o acesso é exclusivo para convidados previamente confirmados pelo WhatsApp, quando então enviamos a localização exata.</p>
+          <p>Não. Como a House Swing funciona em uma residência particular no Tatuapé - ZL com limite de 10 casais e 5 solteiras, o acesso é exclusivo para convidados previamente confirmados pelo WhatsApp, quando então enviamos a localização exata.</p>
         </details>
 
         <details class="faq-item">
@@ -1231,8 +1264,8 @@ footer.site-footer{
         </details>
 
         <details class="faq-item">
-          <summary>Como consultar os valores de contribuição e reservar vaga para os encontros de 2027?</summary>
-          <p>Basta clicar em qualquer botão de WhatsApp do site e conversar diretamente com o casal anfitrião para solicitar seu convite e receber as informações completas da data escolhida.</p>
+          <summary>Como reservar vaga para os encontros de 2027?</summary>
+          <p>Basta clicar em qualquer botão de WhatsApp do site e conversar diretamente com o casal anfitrião para solicitar seu convite e confirmar presença na data escolhida.</p>
         </details>
       </div>
     </div>
@@ -1278,7 +1311,7 @@ footer.site-footer{
     <div class="footer-grid">
       <div class="footer-about">
         <a href="#home" class="brand-logo" id="footerLogo"></a>
-        <p>Residência privada adaptada para encontros liberais quinzenais. Exclusivo para até 10 casais e 5 mulheres solteiras convidados.</p>
+        <p>Residência privada no Tatuapé - ZL adaptada para encontros liberais quinzenais. Exclusivo para até 10 casais e 5 mulheres solteiras convidados.</p>
         <div class="social-links" id="footerSocial"></div>
       </div>
 
@@ -1351,7 +1384,7 @@ footer.site-footer{
         <div class="lamina-box" id="modalLamina"></div>
 
         <div style="display:flex;flex-wrap:wrap;gap:12px">
-          <a class="btn-gold" id="modalWaBtn" target="_blank" rel="noopener">Solicitar Convite e Valores no WhatsApp</a>
+          <a class="btn-gold" id="modalWaBtn" target="_blank" rel="noopener">Solicitar Convite no WhatsApp</a>
         </div>
       </div>
     </div>
@@ -1375,12 +1408,12 @@ footer.site-footer{
 
 <script>
 (function(){
-  const HS_SVG = '<svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><path d="M100 14L22 58L32 62L100 26L168 62L178 58L100 14Z" fill="#D6BA82"/><path d="M52 58H68V154H52V58Z" fill="#D6BA82"/><path d="M132 58H148V154H132V58Z" fill="#D6BA82"/><path d="M64 98H102V112H64V98Z" fill="#D6BA82"/><path d="M128 54C118 46 105 42 92 44C74 47 64 60 66 76C68 92 84 99 102 107C119 115 129 122 128 136C127 149 114 157 98 156C83 155 71 147 64 136L58 148C68 160 83 166 100 166C124 166 142 152 142 132C142 113 127 104 108 95C91 87 80 81 80 69C80 58 90 52 103 53C113 54 121 59 126 65L128 54Z" fill="#E8D3A7" stroke="#080809" stroke-width="3"/></svg>';
+  var HS_SVG = '<svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><path d="M100 14L22 58L32 62L100 26L168 62L178 58L100 14Z" fill="#D6BA82"/><path d="M52 58H68V154H52V58Z" fill="#D6BA82"/><path d="M132 58H148V154H132V58Z" fill="#D6BA82"/><path d="M64 98H102V112H64V98Z" fill="#D6BA82"/><path d="M128 54C118 46 105 42 92 44C74 47 64 60 66 76C68 92 84 99 102 107C119 115 129 122 128 136C127 149 114 157 98 156C83 155 71 147 64 136L58 148C68 160 83 166 100 166C124 166 142 152 142 132C142 113 127 104 108 95C91 87 80 81 80 69C80 58 90 52 103 53C113 54 121 59 126 65L128 54Z" fill="#E8D3A7" stroke="#080809" stroke-width="3"/></svg>';
 
   function renderLogo(containerId){
-    const el = document.getElementById(containerId);
+    var el = document.getElementById(containerId);
     if(HOUSE_CONFIG.logoImg){
-      const img = document.createElement("img");
+      var img = document.createElement("img");
       img.src = HOUSE_CONFIG.logoImg;
       img.alt = HOUSE_CONFIG.nome;
       img.onerror = function(){
@@ -1400,4 +1433,6 @@ footer.site-footer{
   document.getElementById("contactHours").textContent = HOUSE_CONFIG.horarios;
   document.getElementById("yearNow").textContent = new Date().getFullYear();
 
-  const defaultWaUrl = "https://wa.me
+  var waBase = "https://whatsapp.com" + HOUSE_CONFIG.whatsapp.numero + "&text=";
+  var defaultWaUrl = waBase + encodeURIComponent(HOUSE_CONFIG.whatsapp.mensagem);
+  document.
